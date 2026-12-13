@@ -51,7 +51,7 @@ export default function HomePage() {
       <MistoryHeroBanner />
 
       {/* 1.1 INTRO HERITAGE HIGHLIGHT (ĐƯA XUỐNG DƯỚI BANNER) */}
-      <section id="gioi-thieu" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 pt-4 relative">
+      <section id="gioi-thieu" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 pt-4 relative">
         {/* Mây Ngũ Sắc Khảm Sành Sứ trang trí hai bên */}
         <img
           src="/images/may-ngu-sac/m6-tim-hong.png"
@@ -62,13 +62,6 @@ export default function HomePage() {
           src="/images/may-ngu-sac/m4-cam-nhat.png"
           alt=""
           className="absolute -bottom-6 -right-8 xl:-right-16 w-36 sm:w-44 opacity-45 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
-        />
-
-        {/* Cô gái múa chén cung đình Huế chào đón */}
-        <img
-          src="/images/hue-girl.png"
-          alt="Thiếu nữ múa chén cung đình Huế"
-          className="hidden lg:block absolute -bottom-10 right-0 xl:-right-6 w-40 xl:w-48 h-auto pointer-events-none select-none drop-shadow-[0_12px_20px_rgba(96,39,111,0.18)] animate-cloud-float"
         />
 
         {/* UNESCO Badge */}

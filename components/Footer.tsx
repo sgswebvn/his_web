@@ -8,16 +8,16 @@ import { Phone, Mail, MapPin, Clock, ShieldCheck, Ticket, ExternalLink, Heart } 
 export const Footer: React.FC = () => {
   return (
     <footer className="bg-[#312048] text-stone-200 border-t-4 border-[#F7C8D0] pt-16 pb-12 relative overflow-hidden">
-      {/* Decorative background cloud watermark */}
+      {/* Mây Ngũ Sắc Khảm Sành Sứ trang trí chân trang */}
       <img
-        src="/wp-content/themes/gnws/assets/images/may-1.svg"
+        src="/images/may-ngu-sac/m5-tim-hong.png"
         alt=""
-        className="absolute -top-12 -right-16 w-80 opacity-10 pointer-events-none select-none"
+        className="absolute -top-10 -right-12 w-72 opacity-20 pointer-events-none select-none"
       />
       <img
-        src="/wp-content/themes/gnws/assets/images/may-2.svg"
+        src="/images/may-ngu-sac/m6-nga.png"
         alt=""
-        className="absolute -bottom-16 -left-16 w-80 opacity-10 pointer-events-none select-none scale-x-[-1]"
+        className="absolute -bottom-12 -left-12 w-72 opacity-15 pointer-events-none select-none"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

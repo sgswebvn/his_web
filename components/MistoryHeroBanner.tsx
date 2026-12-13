@@ -8,8 +8,8 @@ export const MistoryHeroBanner: React.FC = () => {
   const [svgContent, setSvgContent] = useState<string>("");
 
   useEffect(() => {
-    // 1. Fetch animated SVG banner
-    fetch("/images/mistory/mistory-hero.svg")
+    // 1. Fetch animated SVG banner (Ngọ Môn Khảm Sành Sứ + Cô gái + Con công)
+    fetch("/images/mistory/mistory-hero-hue.svg")
       .then((res) => res.text())
       .then((data) => setSvgContent(data))
       .catch((err) => console.error("Could not load hero SVG:", err));
@@ -108,7 +108,7 @@ export const MistoryHeroBanner: React.FC = () => {
             /* Fallback while loading */
             <object
               type="image/svg+xml"
-              data="/images/mistory/mistory-hero.svg"
+              data="/images/mistory/mistory-hero-hue.svg"
               className="w-full h-full object-cover"
               aria-label="Cố đô Huế - Mistory Animated Banner"
             />
