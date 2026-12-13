@@ -257,7 +257,7 @@
         </g>
 
         <g id="may-giua-tren-trai-2">
-            <image href="/images/may-ngu-sac/m3-cam-nhat.png" x="265" y="298" width="165" height="125" opacity="0.96" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-xanh-ngoc.png" x="205" y="348" width="115" height="102" opacity="0.95" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-hong.png" x="375" y="342" width="115" height="102" opacity="0.95" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-nga.png" x="298" y="365" width="105" height="82" opacity="0.98" preserveAspectRatio="xMidYMid meet" /></g>
+            <image href="/images/may-ngu-sac/m3-cam-nhat.png" x="245" y="286" width="185" height="140" opacity="0.96" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-xanh-ngoc.png" x="175" y="340" width="130" height="115" opacity="0.95" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-hong.png" x="375" y="336" width="128" height="114" opacity="0.95" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-vang-nhat.png" x="125" y="390" width="102" height="80" opacity="0.94" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-nga.png" x="285" y="362" width="118" height="92" opacity="0.98" preserveAspectRatio="xMidYMid meet" /></g>
 
         
         <g id="cung-dien-ngo-mon"><image href="/images/hero/ngo-mon-flat.png" x="286" y="375" width="940" height="529" preserveAspectRatio="xMidYMid meet" /></g><g id="song-2">
@@ -337,11 +337,15 @@
 
         
         <g id="may-giua-tren-phai-2">
-            <image href="/images/may-ngu-sac/m3-nga.png" x="1065" y="298" width="165" height="125" opacity="0.96" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-hong.png" x="1010" y="342" width="115" height="102" opacity="0.95" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m3-cam-nhat.png" x="1165" y="344" width="128" height="96" opacity="0.95" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-tim-hong.png" x="1095" y="365" width="105" height="82" opacity="0.98" preserveAspectRatio="xMidYMid meet" /></g>
+            <image href="/images/may-ngu-sac/m3-nga.png" x="1065" y="292" width="175" height="132" opacity="0.96" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-hong.png" x="1005" y="340" width="122" height="108" opacity="0.95" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m3-cam-nhat.png" x="1170" y="342" width="136" height="102" opacity="0.95" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-tim-hong.png" x="1095" y="364" width="112" height="88" opacity="0.98" preserveAspectRatio="xMidYMid meet" /></g>
 
         
         <g id="may-giua-duoi-phai-2">
             <image href="/images/may-ngu-sac/m3-cam-nhat.png" x="1235" y="458" width="145" height="110" opacity="0.94" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-hong.png" x="1175" y="495" width="102" height="90" opacity="0.94" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-nga.png" x="1322" y="502" width="94" height="74" opacity="0.95" preserveAspectRatio="xMidYMid meet" /></g>
+
+        
+        <g id="may-giua-duoi-trai-1">
+            <image href="/images/may-ngu-sac/m3-nga.png" x="26" y="454" width="132" height="100" opacity="0.92" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-tim-hong.png" x="112" y="486" width="88" height="68" opacity="0.93" preserveAspectRatio="xMidYMid meet" /></g>
 
         
         <g id="la-sen-phai">
@@ -418,11 +422,11 @@
 
         
         <g id="may-top-trai">
-            <image href="/images/may-ngu-sac/m1-nga.png" x="18" y="238" width="105" height="82" opacity="0.92" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-vang-nhat.png" x="82" y="268" width="82" height="64" opacity="0.92" preserveAspectRatio="xMidYMid meet" /></g>
+            <image href="/images/may-ngu-sac/m3-nga.png" x="12" y="228" width="128" height="98" opacity="0.93" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-vang-nhat.png" x="88" y="264" width="95" height="74" opacity="0.93" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-tim-hong.png" x="40" y="286" width="84" height="66" opacity="0.94" preserveAspectRatio="xMidYMid meet" /></g>
 
         
         <g id="may-top-phai">
-            <image href="/images/may-ngu-sac/m3-nga.png" x="1378" y="234" width="118" height="90" opacity="0.92" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-xanh-ngoc.png" x="1322" y="266" width="84" height="75" opacity="0.92" preserveAspectRatio="xMidYMid meet" /></g>
+            <image href="/images/may-ngu-sac/m3-nga.png" x="1372" y="228" width="128" height="98" opacity="0.93" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-xanh-ngoc.png" x="1312" y="264" width="92" height="82" opacity="0.93" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-vang-nhat.png" x="1395" y="288" width="84" height="66" opacity="0.94" preserveAspectRatio="xMidYMid meet" /></g>
 
         <path d="M1441.3 933.614C1444.61 933.614 1447.3 930.928 1447.3 927.615C1447.3 924.302 1444.61 921.616 1441.3 921.616C1437.99 921.616 1435.31 924.302 1435.31 927.615C1435.31 930.928 1437.99 933.614 1441.3 933.614Z" fill="#B3D8F2" stroke="#CA9764" stroke-width="5.43" stroke-miterlimit="10" />
         <defs>
