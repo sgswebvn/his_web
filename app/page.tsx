@@ -51,17 +51,24 @@ export default function HomePage() {
       <MistoryHeroBanner />
 
       {/* 1.1 INTRO HERITAGE HIGHLIGHT (ĐƯA XUỐNG DƯỚI BANNER) */}
-      <section id="gioi-thieu" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 pt-4 relative">
-        {/* Tasteful Decorative Imperial Clouds */}
+      <section id="gioi-thieu" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 pt-4 relative">
+        {/* Mây Ngũ Sắc Khảm Sành Sứ trang trí hai bên */}
         <img
-          src="/wp-content/themes/gnws/assets/images/may-1.svg"
+          src="/images/may-ngu-sac/m6-tim-hong.png"
           alt=""
-          className="absolute -top-10 -left-16 sm:-left-24 w-52 sm:w-64 opacity-25 pointer-events-none select-none animate-cloud-float"
+          className="absolute -top-6 -left-10 xl:-left-20 w-44 sm:w-56 opacity-45 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
         <img
-          src="/wp-content/themes/gnws/assets/images/may-2.svg"
+          src="/images/may-ngu-sac/m4-cam-nhat.png"
           alt=""
-          className="absolute -bottom-8 -right-16 sm:-right-24 w-44 sm:w-56 opacity-20 pointer-events-none select-none scale-x-[-1] animate-cloud-reverse"
+          className="absolute -bottom-6 -right-8 xl:-right-16 w-36 sm:w-44 opacity-45 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
+        />
+
+        {/* Cô gái múa chén cung đình Huế chào đón */}
+        <img
+          src="/images/hue-girl.png"
+          alt="Thiếu nữ múa chén cung đình Huế"
+          className="hidden lg:block absolute -bottom-10 right-0 xl:-right-6 w-40 xl:w-48 h-auto pointer-events-none select-none drop-shadow-[0_12px_20px_rgba(96,39,111,0.18)] animate-cloud-float"
         />
 
         {/* UNESCO Badge */}
@@ -107,19 +114,19 @@ export default function HomePage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-30">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
           <div className="bg-white/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-5 shadow-xl hover:shadow-2xl transition-all">
-            <div className="text-2xl sm:text-3xl font-serif font-black text-red-900">1993</div>
+            <div className="text-2xl sm:text-3xl font-serif font-black text-[#83291A]">1993</div>
             <div className="text-xs text-stone-600 mt-1 font-medium">UNESCO Công nhận Di sản đầu tiên của VN</div>
           </div>
           <div className="bg-white/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-5 shadow-xl hover:shadow-2xl transition-all">
-            <div className="text-2xl sm:text-3xl font-serif font-black text-amber-700">14+</div>
+            <div className="text-2xl sm:text-3xl font-serif font-black text-[#83291A]">14+</div>
             <div className="text-xs text-stone-600 mt-1 font-medium">Quần thể Di tích & Lăng tẩm Hoàng gia</div>
           </div>
           <div className="bg-white/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-5 shadow-xl hover:shadow-2xl transition-all">
-            <div className="text-2xl sm:text-3xl font-serif font-black text-emerald-800">100%</div>
+            <div className="text-2xl sm:text-3xl font-serif font-black text-[#83291A]">100%</div>
             <div className="text-xs text-stone-600 mt-1 font-medium">Vé điện tử QR quét tại cổng vào ngay</div>
           </div>
           <div className="bg-white/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-5 shadow-xl hover:shadow-2xl transition-all">
-            <div className="text-2xl sm:text-3xl font-serif font-black text-red-950">8 Tuyến</div>
+            <div className="text-2xl sm:text-3xl font-serif font-black text-[#83291A]">8 Tuyến</div>
             <div className="text-xs text-stone-600 mt-1 font-medium">Vé tuyến ưu đãi tiết kiệm tới 120.000 đ</div>
           </div>
         </div>
@@ -128,9 +135,9 @@ export default function HomePage() {
       {/* 2. GIỚI THIỆU DI SẢN HUẾ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/wp-content/themes/gnws/assets/images/may-2.svg"
+          src="/images/may-ngu-sac/m5-vang.png"
           alt=""
-          className="absolute -top-10 -right-12 w-56 opacity-20 pointer-events-none select-none animate-cloud-float hidden md:block"
+          className="absolute -top-10 -right-10 w-48 opacity-40 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
         <div className="bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-amber-200/70 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6">
@@ -193,10 +200,7 @@ export default function HomePage() {
         <div className="bg-[#2B1233] text-white rounded-3xl overflow-hidden shadow-xl border border-[#FECCB9]/20">
           <div className="p-6 sm:p-9 border-b border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <span className="text-xs font-semibold text-[#E99F24] uppercase tracking-widest">
-                Phim Ngắn Nghệ Thuật
-              </span>
-              <h2 className="font-serif font-bold text-2xl sm:text-3xl text-[#FDF8F2] mt-1">
+              <h2 className="font-serif font-bold text-2xl sm:text-3xl text-[#FDF8F2]">
                 TVC Quảng Bá Di Sản Cố Đô Huế
               </h2>
             </div>
@@ -222,11 +226,11 @@ export default function HomePage() {
                 aria-label="Phát TVC Quảng Bá Di Sản Cố Đô Huế"
               >
                 <img
-                  src="/images/hue/dai-noi/img_0595.png"
+                  src="/images/tvc-poster.jpg"
                   alt="TVC Di sản Huế"
-                  className="w-full h-full object-cover opacity-80 group-hover:scale-[1.03] transition-transform duration-700"
+                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-[#2B1233]/35 group-hover:bg-[#2B1233]/20 transition-colors" />
+                <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors" />
 
                 {/* Play Button */}
                 <div className="absolute inset-0 flex items-center justify-center">
@@ -248,7 +252,7 @@ export default function HomePage() {
               <video
                 className="w-full h-full object-contain bg-black"
                 src="/videos/tvc-web.mp4"
-                poster="/images/hue/dai-noi/img_0595.png"
+                poster="/images/tvc-poster.jpg"
                 controls
                 autoPlay
                 playsInline
@@ -266,26 +270,26 @@ export default function HomePage() {
 
       {/* 5. TOÀN BỘ 14 DI TÍCH VỚI BỘ LỌC CHI TIẾT */}
       <section id="di-tich" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 relative">
-        {/* Subtle decorative clouds */}
+        {/* Mây Ngũ Sắc trang trí */}
         <img
-          src="/wp-content/themes/gnws/assets/images/may-1.svg"
+          src="/images/may-ngu-sac/m6-tim.png"
           alt=""
-          className="absolute top-2 -left-16 sm:-left-24 w-56 opacity-20 pointer-events-none select-none animate-cloud-float hidden md:block"
+          className="absolute -top-4 -left-12 xl:-left-20 w-48 opacity-35 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
         <img
-          src="/wp-content/themes/gnws/assets/images/may-2.svg"
+          src="/images/may-ngu-sac/m5-nga.png"
           alt=""
-          className="absolute top-28 -right-16 sm:-right-24 w-52 opacity-20 pointer-events-none select-none scale-x-[-1] animate-cloud-reverse hidden md:block"
+          className="absolute top-12 -right-12 xl:-right-20 w-44 opacity-45 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
         />
 
-        <div className="text-center max-w-3xl mx-auto space-y-3">
+        <div className="text-center max-w-5xl mx-auto space-y-3">
           <span className="text-xs font-bold uppercase tracking-widest text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
             Quần Thể Di Tích
           </span>
-          <h2 className="font-serif font-black text-3xl sm:text-4xl text-stone-900">
+          <h2 className="font-serif font-black text-2xl sm:text-3xl lg:text-[34px] text-stone-900 lg:whitespace-nowrap">
             Khám Phá Toàn Bộ 14 Điểm Đến Di Tích Cố Đô
           </h2>
-          <p className="text-sm text-stone-600">
+          <p className="text-sm text-stone-600 max-w-3xl mx-auto">
             Tìm hiểu chi tiết từng công trình lịch sử tráng lệ, từ Đại Nội uy nghiêm, hệ thống lăng tẩm hoàng gia đến các cung điện giao thoa văn hóa Đông – Tây.
           </p>
         </div>
@@ -379,18 +383,23 @@ export default function HomePage() {
       {/* 5. KHÁM PHÁ GIÁ TRỊ VĂN HÓA */}
       <section id="gia-tri-van-hoa" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 relative">
         <img
-          src="/wp-content/themes/gnws/assets/images/may-2.svg"
+          src="/images/may-ngu-sac/m7-tim-do.png"
           alt=""
-          className="absolute -top-10 -left-16 w-56 opacity-20 pointer-events-none select-none animate-cloud-float hidden md:block"
+          className="absolute -top-8 -left-10 xl:-left-16 w-28 opacity-45 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
-        <div className="text-center max-w-3xl mx-auto space-y-3">
+        <img
+          src="/images/may-ngu-sac/m8-tim-xanh.png"
+          alt=""
+          className="absolute -top-6 -right-12 xl:-right-20 w-48 opacity-40 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
+        />
+        <div className="text-center max-w-5xl mx-auto space-y-3">
           <span className="text-xs font-bold uppercase tracking-widest text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
             Giá Trị Văn Hóa Nghệ Thuật
           </span>
-          <h2 className="font-serif font-black text-3xl sm:text-4xl text-stone-900">
+          <h2 className="font-serif font-black text-2xl sm:text-3xl lg:text-[34px] text-stone-900 lg:whitespace-nowrap">
             Kiến Trúc Cung Đình & Nghệ Thuật Khảm Sành Sứ
           </h2>
-          <p className="text-sm text-stone-600">
+          <p className="text-sm text-stone-600 max-w-3xl mx-auto">
             Nơi hội tụ những giá trị thẩm mỹ, tư tưởng trật tự vương triều và bàn tay tài hoa của nghệ nhân xứ kinh kỳ.
           </p>
         </div>
@@ -433,9 +442,9 @@ export default function HomePage() {
       {/* 6. SỰ KIỆN RA MẮT BỘ NHẬN DIỆN MỚI: KHẢM SẮC CỐ ĐÔ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/wp-content/themes/gnws/assets/images/may-1.svg"
+          src="/images/may-ngu-sac/m5-vang.png"
           alt=""
-          className="absolute -top-8 -right-16 w-60 opacity-20 pointer-events-none select-none scale-x-[-1] animate-cloud-reverse hidden md:block"
+          className="absolute -top-10 -right-10 w-48 opacity-45 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
         />
         <div className="bg-gradient-to-br from-stone-950 via-red-950 to-stone-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl border border-amber-500/40 space-y-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-6">
@@ -540,9 +549,9 @@ export default function HomePage() {
       {/* 7. HERITAGE EXPLORATION BANNER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/wp-content/themes/gnws/assets/images/may-3.svg"
+          src="/images/may-ngu-sac/m6-tim-hong.png"
           alt=""
-          className="absolute -top-12 -left-16 w-64 opacity-20 pointer-events-none select-none animate-cloud-float hidden md:block"
+          className="absolute -top-12 -left-12 w-52 opacity-45 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
         <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-red-950 via-stone-900 to-amber-950 text-white p-8 sm:p-12 shadow-2xl border border-amber-400/40 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="space-y-3 max-w-2xl text-center lg:text-left">
