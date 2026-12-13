@@ -8,8 +8,8 @@ interface SeasonStatusBarProps {
 }
 
 const dotOffsets = [0, 367.5, 735, 1099];
-const dotColors = ["#F7C8D0", "#748163", "#FEF0A7", "#B3E0FD"];
-const dotInnerColors = ["#312048", "#312048", "#312048", "#312048"];
+const dotColors = ["#C16BA3", "#83291A", "#E99F24", "#FECCB9"];
+const dotInnerColors = ["#60276F", "#60276F", "#60276F", "#60276F"];
 
 export default function SeasonStatusBar({ activeIndex, onSelectSeason }: SeasonStatusBarProps) {
   return (

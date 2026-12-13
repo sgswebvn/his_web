@@ -190,61 +190,72 @@ export default function HomePage() {
 
       {/* 3. TVC QUẢNG BÁ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <img
-          src="/wp-content/themes/gnws/assets/images/may-3.svg"
-          alt=""
-          className="absolute -top-14 -left-16 w-64 opacity-20 pointer-events-none select-none animate-cloud-reverse hidden md:block"
-        />
-        <div className="bg-stone-950 text-white rounded-3xl overflow-hidden shadow-2xl border border-amber-500/30">
-          <div className="p-8 sm:p-10 border-b border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="bg-[#2B1233] text-white rounded-3xl overflow-hidden shadow-xl border border-[#FECCB9]/20">
+          <div className="p-6 sm:p-9 border-b border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <span className="text-xs font-bold text-amber-400 uppercase tracking-widest">
+              <span className="text-xs font-semibold text-[#E99F24] uppercase tracking-widest">
                 Phim Ngắn Nghệ Thuật
               </span>
-              <h2 className="font-serif font-bold text-2xl sm:text-3xl text-amber-100 mt-1">
+              <h2 className="font-serif font-bold text-2xl sm:text-3xl text-[#FDF8F2] mt-1">
                 TVC Quảng Bá Di Sản Cố Đô Huế
               </h2>
             </div>
-            <p className="text-xs text-stone-400 max-w-md">
-              Thưởng thức những thước phim sống động khắc họa vẻ đẹp trầm mặc của thành quách, cung điện và tinh hoa khảm sành sứ xứ Huế qua lăng kính điện ảnh hiện đại.
+            <p className="text-xs sm:text-sm text-[#FECCB9]/80 max-w-md leading-relaxed">
+              Thưởng thức những thước phim khắc họa vẻ đẹp trầm mặc của thành quách, cung điện và tinh hoa di sản xứ Huế.
             </p>
           </div>
 
           {/* Video Player Container */}
-          <div className="relative aspect-video w-full bg-stone-900 flex items-center justify-center overflow-hidden">
+          <div className="relative aspect-video w-full bg-black flex items-center justify-center overflow-hidden">
             {!isPlayingVideo ? (
-              <div className="relative w-full h-full group cursor-pointer" onClick={() => setIsPlayingVideo(true)}>
+              <div
+                className="relative w-full h-full group cursor-pointer"
+                onClick={() => setIsPlayingVideo(true)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    setIsPlayingVideo(true);
+                  }
+                }}
+                aria-label="Phát TVC Quảng Bá Di Sản Cố Đô Huế"
+              >
                 <img
                   src="/images/hue/dai-noi/img_0595.png"
                   alt="TVC Di sản Huế"
-                  className="w-full h-full object-cover opacity-70 group-hover:scale-105 transition-all duration-700"
+                  className="w-full h-full object-cover opacity-80 group-hover:scale-[1.03] transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-stone-950/40 group-hover:bg-stone-950/20 transition-colors" />
+                <div className="absolute inset-0 bg-[#2B1233]/35 group-hover:bg-[#2B1233]/20 transition-colors" />
 
-                {/* Big Play Button */}
+                {/* Play Button */}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-r from-red-900 to-amber-600 text-white flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform border-4 border-amber-300/80">
-                    <Play className="w-8 h-8 sm:w-10 sm:h-10 ml-1 text-white fill-white" />
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#60276F]/90 group-hover:bg-[#83291A] text-[#FDF8F2] flex items-center justify-center shadow-xl group-hover:scale-105 transition-all border-2 border-[#FECCB9]/80">
+                    <Play className="w-7 h-7 sm:w-8 sm:h-8 ml-1 text-[#FDF8F2] fill-[#FDF8F2]" />
                   </div>
                 </div>
 
-                <div className="absolute bottom-6 left-6 right-6 flex items-center justify-between text-xs text-stone-300">
-                  <span className="bg-black/60 px-3 py-1.5 rounded-full backdrop-blur-md">
-                    ▶ Nhấn để phát video giới thiệu Quần thể Di tích Cố đô Huế
+                <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-xs text-[#FDF8F2]/90">
+                  <span className="bg-black/55 px-3.5 py-1.5 rounded-full backdrop-blur-sm">
+                    Nhấn để phát TVC giới thiệu Quần thể Di tích Cố đô Huế
                   </span>
-                  <span className="bg-amber-600/80 text-white font-bold px-2.5 py-1 rounded-md">
-                    Full HD
+                  <span className="bg-[#E99F24] text-[#2B1233] font-semibold px-2.5 py-1 rounded-md">
+                    TVC
                   </span>
                 </div>
               </div>
             ) : (
-              <iframe
-                className="w-full h-full"
-                src="https://www.youtube.com/embed/6iKj9_b4-sA?autoplay=1"
-                title="TVC Di sản Huế"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
+              <video
+                className="w-full h-full object-contain bg-black"
+                src="/videos/tvc-web.mp4"
+                poster="/images/hue/dai-noi/img_0595.png"
+                controls
+                autoPlay
+                playsInline
+                preload="metadata"
+              >
+                Trình duyệt của bạn không hỗ trợ phát video trực tiếp.
+              </video>
             )}
           </div>
         </div>

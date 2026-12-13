@@ -2,8 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { HERITAGE_SITES, HeritageSite } from "@/data/heritageData";
-import SeasonStatusBar from "./SeasonStatusBar";
-import { ChevronLeft, ChevronRight, Sparkles, MapPin, Clock } from "lucide-react";
+import { ChevronLeft, ChevronRight, MapPin, Clock, ArrowRight } from "lucide-react";
 
 interface SeasonalMonumentsSectionProps {
   onSelectSite: (site: HeritageSite) => void;
@@ -12,78 +11,87 @@ interface SeasonalMonumentsSectionProps {
 interface SeasonData {
   id: string;
   seasonKey: "xuan" | "ha" | "thu" | "dong";
+  shortLabel: string;
   seasonName: string;
   seasonSlogan: string;
   siteId: string;
-  dotColor: string;
-  colorName: string;
+  swatchColor: string;
+  accentColor: string;
   backgroundGradient: string;
   features: string[];
   poeticVerse: string;
 }
 
-// Bảng màu chuẩn theo hình ảnh:
-// - Màu chính/nền: #312048
-// - Mùa xuân: Blush Petal (#F7C8D0)
-// - Mùa hạ: Reseda green (#748163)
-// - Mùa thu: Sunny Citron (#FEF0A7)
-// - Mùa đông: Soft Blue (#B3E0FD)
+/**
+ * Bảng màu theo Brand Guideline — Di Sản Văn Hóa Huế:
+ * - #60276F : Tím Cố Đô (Chủ đạo)
+ * - #C16BA3 : Hồng Tím Sen
+ * - #FECCB9 : Hồng Đào Phấn
+ * - #E99F24 : Vàng Hoàng Kim
+ * - #83291A : Đỏ Son Cung Đình
+ */
 const SEASONS: SeasonData[] = [
   {
     id: "xuan",
     seasonKey: "xuan",
+    shortLabel: "Xuân",
     seasonName: "Mùa Xuân",
     seasonSlogan: "Sắc Xuân Hoàng Cung — Đại Nội Uy Nghiêm",
     siteId: "dai-noi",
-    dotColor: "#F7C8D0",
-    colorName: "Blush Petal • Sắc Đào Hoàng Cung",
+    swatchColor: "#C16BA3",
+    accentColor: "#FECCB9",
     backgroundGradient:
-      "linear-gradient(180deg, #312048 0%, #683854 35%, #F7C8D0 75%, #FDF4F6 100%)",
-    features: ["Ngọ Môn Uy Nghiêm", "Điện Thái Hòa", "Tử Cấm Thành", "Nhã Nhạc Cung Đình"],
+      "linear-gradient(180deg, #60276F 0%, #8A4684 46%, #C16BA3 78%, #F8E6DF 100%)",
+    features: ["Ngọ Môn", "Điện Thái Hòa", "Tử Cấm Thành", "Nhã Nhạc Cung Đình"],
     poeticVerse: "Mai vàng khoe sắc bờ thành cổ • Sắc xuân rạng ngời chốn hoàng cung"
   },
   {
     id: "ha",
     seasonKey: "ha",
+    shortLabel: "Hạ",
     seasonName: "Mùa Hạ",
     seasonSlogan: "Sắc Hạ Thâm Nghiêm — Lăng Minh Mạng Tĩnh Mặc",
     siteId: "lang-minh-mang",
-    dotColor: "#748163",
-    colorName: "Reseda Green • Sắc Xanh Non Cố Đô",
+    swatchColor: "#83291A",
+    accentColor: "#E99F24",
     backgroundGradient:
-      "linear-gradient(180deg, #312048 0%, #464E3F 35%, #748163 75%, #EFF3EB 100%)",
-    features: ["Cửa Đại Hồng Môn", "Hồ Tân Nguyệt", "Đăng Đối Phong Thủy", "Rừng Thông Bạt Ngàn"],
+      "linear-gradient(180deg, #60276F 0%, #74283A 44%, #83291A 78%, #F4DFD5 100%)",
+    features: ["Cửa Đại Hồng Môn", "Hồ Tân Nguyệt", "Đăng Đối Phong Thủy", "Rừng Thông"],
     poeticVerse: "Gió hạ thông reo hồ tĩnh mặc • Đăng đối nghiêm trang thế núi sông"
   },
   {
     id: "thu",
     seasonKey: "thu",
+    shortLabel: "Thu",
     seasonName: "Mùa Thu",
     seasonSlogan: "Sắc Thu Trầm Mặc — Lăng Tự Đức Thi Vị",
     siteId: "lang-tu-duc",
-    dotColor: "#FEF0A7",
-    colorName: "Sunny Citron • Sắc Vàng Trầm Mặc",
+    swatchColor: "#E99F24",
+    accentColor: "#FECCB9",
     backgroundGradient:
-      "linear-gradient(180deg, #312048 0%, #6D5634 35%, #FEF0A7 75%, #FFFDF2 100%)",
-    features: ["Hồ Lưu Khiêm", "Minh Khiêm Đường", "Xung Khiêm Tạ", "Tâm Hồn Thi Sĩ"],
+      "linear-gradient(180deg, #60276F 0%, #8E563B 45%, #C98628 78%, #FAF0DD 100%)",
+    features: ["Hồ Lưu Khiêm", "Minh Khiêm Đường", "Xung Khiêm Tạ", "Kiến Trúc Thi Ca"],
     poeticVerse: "Lá thu vàng rụng hồ Lưu Khiêm • Cung đàn xưa vọng khúc êm đềm"
   },
   {
     id: "dong",
     seasonKey: "dong",
+    shortLabel: "Đông",
     seasonName: "Mùa Đông",
     seasonSlogan: "Sắc Đông Kiêu Sa — Lăng Khải Định Tuyệt Mỹ",
     siteId: "lang-khai-dinh",
-    dotColor: "#B3E0FD",
-    colorName: "Soft Blue • Sắc Lam Sương Khói",
+    swatchColor: "#FECCB9",
+    accentColor: "#E99F24",
     backgroundGradient:
-      "linear-gradient(180deg, #312048 0%, #3D4E6D 35%, #B3E0FD 75%, #F2F8FE 100%)",
-    features: ["Cung Thiên Định", "Khảm Sành Sứ Độc Bản", "Cửu Long Ẩn Vân", "Giao Thoa Đông – Tây"],
+      "linear-gradient(180deg, #4B1D57 0%, #60276F 48%, #98528B 80%, #F4E6EC 100%)",
+    features: ["Cung Thiên Định", "Khảm Sành Sứ", "Cửu Long Ẩn Vân", "Giao Thoa Đông – Tây"],
     poeticVerse: "Sương giăng xứ Huế đông huyền ảo • Tinh hoa khảm sứ ánh vàng son"
   }
 ];
 
-export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonumentsSectionProps) {
+export default function SeasonalMonumentsSection({
+  onSelectSite
+}: SeasonalMonumentsSectionProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [cardHover, setCardHover] = useState(false);
   const trackRef = useRef<HTMLDivElement>(null);
@@ -91,44 +99,53 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
   const lastWheelTimeRef = useRef(0);
   const activeIndexRef = useRef(0);
 
-  // Keep ref synchronized with state for event listeners
   useEffect(() => {
     activeIndexRef.current = activeIndex;
   }, [activeIndex]);
 
   const currentSeason = SEASONS[activeIndex];
-  const currentSite = HERITAGE_SITES.find((s) => s.id === currentSeason.siteId) || HERITAGE_SITES[0];
+  const currentSite =
+    HERITAGE_SITES.find((s) => s.id === currentSeason.siteId) || HERITAGE_SITES[0];
 
-  // Helper to change season and smoothly sync track scroll
   const goToSeason = (idx: number, smoothScroll = true) => {
-    const clamped = Math.max(0, Math.min(3, idx));
+    const clamped = Math.max(0, Math.min(SEASONS.length - 1, idx));
     setActiveIndex(clamped);
     activeIndexRef.current = clamped;
 
-    if (smoothScroll && trackRef.current && typeof window !== "undefined") {
+    if (
+      smoothScroll &&
+      trackRef.current &&
+      typeof window !== "undefined" &&
+      window.innerWidth >= 768
+    ) {
       const rect = trackRef.current.getBoundingClientRect();
+      const maxScroll = Math.max(1, rect.height - window.innerHeight);
       const trackAbsoluteTop = window.scrollY + rect.top;
-      const targetY = trackAbsoluteTop + clamped * window.innerHeight;
+      const targetY = trackAbsoluteTop + (clamped / (SEASONS.length - 1)) * maxScroll;
+
       isAnimatingRef.current = true;
       window.scrollTo({ top: targetY, behavior: "smooth" });
       setTimeout(() => {
         isAnimatingRef.current = false;
-      }, 700);
+      }, 650);
     }
   };
 
-  // Synchronize native scroll progress with active season
+  // Đồng bộ vị trí cuộn với mùa đang hiển thị trên màn hình lớn
   useEffect(() => {
     const handleScroll = () => {
-      if (isAnimatingRef.current || !trackRef.current) return;
+      if (isAnimatingRef.current || !trackRef.current || window.innerWidth < 768) return;
       const rect = trackRef.current.getBoundingClientRect();
       const windowH = window.innerHeight;
       const scrolled = -rect.top;
       const maxScroll = rect.height - windowH;
 
-      if (scrolled >= 0 && scrolled <= maxScroll) {
+      if (maxScroll > 0 && scrolled >= 0 && scrolled <= maxScroll) {
         const rawProgress = scrolled / maxScroll;
-        const targetIndex = Math.min(3, Math.max(0, Math.round(rawProgress * 3)));
+        const targetIndex = Math.min(
+          SEASONS.length - 1,
+          Math.max(0, Math.round(rawProgress * (SEASONS.length - 1)))
+        );
         if (targetIndex !== activeIndexRef.current) {
           setActiveIndex(targetIndex);
           activeIndexRef.current = targetIndex;
@@ -140,51 +157,36 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Lăn chuột để chuyển cảnh (1 -> 2 -> 3 -> 4) khi khung hình đang được ghim (pinned)
+  // Lăn chuột mượt theo từng mùa khi khung hình đang ghim trên desktop
   useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
 
     const handleWheel = (e: WheelEvent) => {
+      if (window.innerWidth < 768) return;
       const rect = track.getBoundingClientRect();
       const windowH = window.innerHeight;
 
-      // Kiểm tra xem khung hình đã khựng vào viewport chưa (gần chạm top)
-      const isPinnedInView = rect.top <= 15 && rect.bottom >= windowH - 15;
+      const isPinnedInView = rect.top <= 16 && rect.bottom >= windowH - 16;
       if (!isPinnedInView) return;
 
       const currentIdx = activeIndexRef.current;
       const delta = e.deltaY;
-
-      // Bỏ qua rung lắc trackpad nhỏ
       if (Math.abs(delta) < 22) return;
 
       const now = Date.now();
       const timeSinceLast = now - lastWheelTimeRef.current;
 
-      // LĂN XUỐNG (delta > 0)
-      if (delta > 0) {
-        if (currentIdx < 3) {
-          // Chưa hết 4 mùa: Chặn cuộn trang web xuống dưới, chỉ chuyển mùa tiếp theo!
-          e.preventDefault();
-          if (timeSinceLast < 600 || isAnimatingRef.current) return;
-
-          lastWheelTimeRef.current = now;
-          goToSeason(currentIdx + 1, true);
-        }
-        // Nếu đã ở mùa Đông (currentIdx === 3), để trình duyệt lăn chuột bình thường xuống nội dung bên dưới!
-      }
-      // LĂN LÊN (delta < 0)
-      else if (delta < 0) {
-        if (currentIdx > 0) {
-          // Chưa về mùa đầu: Chặn cuộn trang web lên trên, chỉ lùi về mùa trước!
-          e.preventDefault();
-          if (timeSinceLast < 600 || isAnimatingRef.current) return;
-
-          lastWheelTimeRef.current = now;
-          goToSeason(currentIdx - 1, true);
-        }
-        // Nếu đã ở mùa Xuân (currentIdx === 0), để trình duyệt lăn chuột bình thường lên nội dung bên trên!
+      if (delta > 0 && currentIdx < SEASONS.length - 1) {
+        e.preventDefault();
+        if (timeSinceLast < 550 || isAnimatingRef.current) return;
+        lastWheelTimeRef.current = now;
+        goToSeason(currentIdx + 1, true);
+      } else if (delta < 0 && currentIdx > 0) {
+        e.preventDefault();
+        if (timeSinceLast < 550 || isAnimatingRef.current) return;
+        lastWheelTimeRef.current = now;
+        goToSeason(currentIdx - 1, true);
       }
     };
 
@@ -192,16 +194,16 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
     return () => window.removeEventListener("wheel", handleWheel);
   }, []);
 
+  const progressPercent = (activeIndex / (SEASONS.length - 1)) * 100;
+
   return (
-    // Outer scroll track: 400vh (100vh cho mỗi mùa, giúp lăn chuột khựng và chuyển cảnh)
     <div
       ref={trackRef}
       id="di-tich-tieu-bieu"
-      className="relative h-[400vh] w-full"
+      className="relative w-full md:h-[340vh]"
     >
-      {/* Pinned Viewport Container (Ghim cố định toàn màn hình khi lướt tới) */}
-      <section className="sticky top-0 h-screen w-full overflow-hidden flex flex-col justify-between select-none">
-        {/* Dynamic Background Gradients chuyển đổi mượt mà theo bảng màu */}
+      <section className="relative md:sticky md:top-0 md:min-h-screen w-full flex flex-col justify-center py-12 sm:py-16 md:py-14 px-4 sm:px-6 lg:px-8 overflow-x-clip">
+        {/* Nền chuyển sắc mượt theo bảng màu nhận diện Di Sản Văn Hóa Huế */}
         {SEASONS.map((season, idx) => (
           <div
             key={season.id}
@@ -212,222 +214,216 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
           />
         ))}
 
-        {/* Subtle royal pattern overlay */}
-        <div
-          className="absolute inset-0 opacity-10 pointer-events-none mix-blend-overlay"
-          style={{
-            backgroundImage:
-              "radial-gradient(circle at 25px 25px, rgba(255, 255, 255, 0.4) 2%, transparent 0%), radial-gradient(circle at 75px 75px, rgba(255, 255, 255, 0.4) 2%, transparent 0%)",
-            backgroundSize: "100px 100px"
-          }}
-        />
+        {/* Nội dung chính — bố cục luồng tự nhiên, không bao giờ đè chữ */}
+        <div className="relative z-10 w-full max-w-5xl mx-auto flex flex-col gap-6 sm:gap-7">
+          {/* 1. Phần đầu: Nhãn mục + Thanh chọn 4 mùa giản đơn + Tiêu đề */}
+          <div className="flex flex-col items-center text-center gap-4">
+            <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.22em] text-[#FECCB9]">
+              Di Tích Tiêu Biểu Bốn Mùa Cố Đô
+            </span>
 
-        {/* Floating Misty Clouds (Hai bên mạn thuyền) */}
-        <div className="absolute top-1/4 -left-12 w-64 sm:w-80 opacity-40 pointer-events-none animate-pulse">
-          <img
-            src="/wp-content/themes/gnws/assets/images/may-khoi-san-pham.svg"
-            alt=""
-            className="w-full h-auto object-contain filter drop-shadow-md"
-          />
-        </div>
-        <div className="absolute top-1/3 -right-16 w-72 sm:w-96 opacity-40 pointer-events-none transform -scale-x-100 animate-pulse">
-          <img
-            src="/wp-content/themes/gnws/assets/images/may-khoi-san-pham.svg"
-            alt=""
-            className="w-full h-auto object-contain filter drop-shadow-md"
-          />
-        </div>
-
-        {/* 1. TOP HEADER & STATUS BAR (Cây tre trượt ngọc & chữ thư pháp) */}
-        <div className="relative z-10 w-full pt-4 sm:pt-6 md:pt-8 px-4 flex flex-col items-center flex-shrink-0">
-          {/* Badge Section */}
-          <div className="flex items-center gap-2 px-3.5 py-1 rounded-full bg-stone-900/60 backdrop-blur-md border border-amber-300/40 text-amber-200 text-[11px] sm:text-xs uppercase tracking-widest font-semibold shadow-lg mb-2 sm:mb-3">
-            <Sparkles className="w-3 h-3 text-amber-300 animate-spin" style={{ animationDuration: "8s" }} />
-            <span>Di Tích Tiêu Biểu Bốn Mùa Cố Đô</span>
-          </div>
-
-          {/* Desktop/Tablet Authentic SVG Bamboo Status Bar */}
-          <div className="hidden md:flex justify-center w-full max-w-4xl py-1">
-            <SeasonStatusBar activeIndex={activeIndex} onSelectSeason={(idx) => goToSeason(idx, true)} />
-          </div>
-
-          {/* Mobile Friendly Season Tabs */}
-          <div className="flex md:hidden items-center justify-center gap-1.5 w-full max-w-sm px-2 py-1 bg-stone-900/60 backdrop-blur-md rounded-2xl border border-amber-400/30">
-            {SEASONS.map((season, idx) => (
-              <button
-                key={season.id}
-                onClick={() => goToSeason(idx, true)}
-                className={`flex-1 py-1 px-2 rounded-xl text-[11px] font-bold transition-all text-center ${
-                  idx === activeIndex
-                    ? "bg-amber-300 text-stone-950 shadow-md font-black"
-                    : "text-amber-100/70 hover:text-white"
-                }`}
-              >
-                {season.seasonName}
-              </button>
-            ))}
-          </div>
-
-          {/* Season Title & Poetic Slogan */}
-          <div className="text-center mt-2 sm:mt-3 max-w-2xl px-4">
-            <h2 className="font-serif italic text-xl sm:text-3xl lg:text-4xl text-[#FFF1D9] font-bold tracking-wide drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] transition-all duration-500">
-              {currentSeason.seasonSlogan}
-            </h2>
-            <p className="text-[11px] sm:text-xs text-amber-100/90 font-serif italic mt-1 tracking-wide drop-shadow hidden sm:block">
-              "{currentSeason.poeticVerse}"
-            </p>
-          </div>
-        </div>
-
-        {/* 2. CENTER SHOWCASE: 3D ROYAL BOX PRESENTATION */}
-        <div className="relative z-10 w-full max-w-4xl mx-auto px-4 py-2 sm:py-3 flex flex-col items-center flex-1 justify-center min-h-0">
-          <div className="relative w-full max-w-lg group">
-            {/* Outer Royal Frame with Gold Trim */}
-            <div
-              className="relative rounded-2xl sm:rounded-3xl p-2.5 sm:p-3.5 bg-gradient-to-b from-amber-400/30 via-stone-900/60 to-stone-950/90 backdrop-blur-xl border-2 border-amber-300/60 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.7)] transition-all duration-500 hover:scale-[1.01] cursor-pointer"
-              onMouseEnter={() => setCardHover(true)}
-              onMouseLeave={() => setCardHover(false)}
-              onClick={() => onSelectSite(currentSite)}
-            >
-              {/* Corner traditional flourishes */}
-              <div className="absolute top-2 left-2 w-3.5 h-3.5 border-t-2 border-l-2 border-amber-300 pointer-events-none rounded-tl-sm" />
-              <div className="absolute top-2 right-2 w-3.5 h-3.5 border-t-2 border-r-2 border-amber-300 pointer-events-none rounded-tr-sm" />
-              <div className="absolute bottom-2 left-2 w-3.5 h-3.5 border-b-2 border-l-2 border-amber-300 pointer-events-none rounded-bl-sm" />
-              <div className="absolute bottom-2 right-2 w-3.5 h-3.5 border-b-2 border-r-2 border-amber-300 pointer-events-none rounded-br-sm" />
-
-              {/* Inner Image Container */}
-              <div className="relative h-52 sm:h-64 md:h-72 lg:h-80 w-full rounded-xl sm:rounded-2xl overflow-hidden bg-stone-900 border border-amber-400/40">
-                <img
-                  src={cardHover && currentSite.images[1] ? currentSite.images[1] : currentSite.thumbnail}
-                  alt={currentSite.name}
-                  className="w-full h-full object-cover transition-all duration-700 group-hover:scale-105"
-                />
-
-                {/* Gradient Scrim */}
-                <div className="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/25 to-transparent" />
-
-                {/* Top Pill Badges */}
-                <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5">
-                  <span className="bg-red-950/90 backdrop-blur-md text-amber-300 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border border-amber-400/40 shadow">
-                    {currentSeason.colorName}
-                  </span>
-                  <span className="bg-stone-900/80 backdrop-blur-md text-white text-[9px] font-semibold px-2 py-0.5 rounded-full border border-white/20 hidden sm:inline-block">
-                    UNESCO 1993
-                  </span>
-                </div>
-
-                {/* Top Right Price Tag */}
-                <div className="absolute top-2.5 right-2.5 bg-gradient-to-r from-amber-500 to-amber-600 text-stone-950 text-[11px] sm:text-xs font-black px-3 py-0.5 rounded-full shadow-lg border border-amber-200">
-                  {currentSite.priceAdult.toLocaleString("vi-VN")} đ / vé
-                </div>
-
-                {/* Bottom Card Information */}
-                <div className="absolute bottom-3 left-3 right-3 text-white space-y-1">
-                  <div className="flex items-center gap-2 text-[10px] sm:text-[11px] text-amber-300 font-medium">
-                    <MapPin className="w-3 h-3 text-amber-400 flex-shrink-0" />
-                    <span className="line-clamp-1">{currentSite.address}</span>
-                    <span className="opacity-40">|</span>
-                    <Clock className="w-3 h-3 text-amber-400 flex-shrink-0" />
-                    <span>{currentSite.summerHours}</span>
-                  </div>
-
-                  <h3 className="font-serif font-black text-lg sm:text-xl lg:text-2xl text-amber-100 group-hover:text-amber-200 transition-colors drop-shadow">
-                    {currentSite.name}
-                  </h3>
-
-                  <p className="text-[11px] text-stone-200 line-clamp-1 leading-relaxed opacity-90 hidden sm:block">
-                    {currentSite.shortDesc}
-                  </p>
-
-                  {/* Feature Tags */}
-                  <div className="flex flex-wrap items-center gap-1 pt-0.5">
-                    {currentSeason.features.map((feat, i) => (
-                      <span
-                        key={i}
-                        className="text-[9px] sm:text-[10px] bg-white/10 hover:bg-white/20 backdrop-blur-sm text-amber-200 px-2 py-0.5 rounded-md border border-amber-300/20"
-                      >
-                        {feat}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Hint tag */}
-            <div className="absolute -bottom-2.5 left-1/2 -translate-x-1/2 pointer-events-none">
-              <span className="bg-stone-900/90 text-amber-300 text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-amber-400/50 shadow-md">
-                Nhấp để xem chi tiết di tích
-              </span>
-            </div>
-          </div>
-
-          {/* CTA Button: Authentic Traditional Scroll Button */}
-          <div className="mt-4 sm:mt-5 flex flex-col items-center gap-2 sm:gap-3 flex-shrink-0">
-            <button
-              type="button"
-              onClick={() => onSelectSite(currentSite)}
-              className="group relative inline-flex items-center justify-center transition-transform hover:scale-105 active:scale-95 focus:outline-none"
-              aria-label={`Xem chi tiết ${currentSite.name}`}
-            >
-              <img
-                src="/wp-content/themes/gnws/assets/images/season-cta-btn.svg"
-                alt="Xem chi tiết di tích"
-                className="h-8 sm:h-10 w-auto object-contain filter drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)]"
-              />
-            </button>
-
-            {/* 4 Chấm tròn điều hướng theo màu & Mũi tên Previous / Next */}
-            <div className="flex items-center gap-3 sm:gap-5">
-              <button
-                type="button"
-                onClick={() => goToSeason(activeIndex - 1, true)}
-                className="w-7 h-7 rounded-full bg-stone-900/50 hover:bg-stone-900 text-amber-200 border border-amber-400/30 flex items-center justify-center transition-all"
-                aria-label="Mùa trước"
-              >
-                <ChevronLeft className="w-3.5 h-3.5" />
-              </button>
-
-              <div className="flex items-center gap-2.5">
-                {SEASONS.map((s, idx) => {
+            {/* Thanh điều hướng 4 mùa tinh gọn, đồng bộ bảng màu */}
+            <div className="w-full max-w-lg px-2">
+              <div className="grid grid-cols-4 gap-2 mb-3">
+                {SEASONS.map((season, idx) => {
                   const isActive = idx === activeIndex;
                   return (
                     <button
-                      key={s.id}
+                      key={season.id}
                       type="button"
                       onClick={() => goToSeason(idx, true)}
-                      className={`rounded-full transition-all duration-300 ${
+                      className={`py-1.5 px-2 rounded-lg text-xs sm:text-sm font-serif transition-all ${
                         isActive
-                          ? "w-6 h-6 border-[3px] border-[#FBE196] shadow-[0_0_12px_rgba(251,225,150,0.8)] scale-110"
-                          : "w-4 h-4 bg-white/40 hover:bg-white/70"
+                          ? "text-[#FDFBF7] font-bold"
+                          : "text-[#FECCB9]/70 hover:text-[#FDFBF7] font-medium"
                       }`}
-                      style={isActive ? { backgroundColor: s.dotColor } : {}}
-                      aria-label={`Chuyển tới ${s.seasonName}`}
-                      aria-pressed={isActive}
-                    />
+                    >
+                      {season.shortLabel}
+                    </button>
                   );
                 })}
               </div>
 
-              <button
-                type="button"
-                onClick={() => goToSeason(activeIndex + 1, true)}
-                className="w-7 h-7 rounded-full bg-stone-900/50 hover:bg-stone-900 text-amber-200 border border-amber-400/30 flex items-center justify-center transition-all"
-                aria-label="Mùa tiếp"
-              >
-                <ChevronRight className="w-3.5 h-3.5" />
-              </button>
+              {/* Đường thanh trượt mảnh */}
+              <div className="relative h-1.5 rounded-full bg-[#FDFBF7]/20">
+                <div
+                  className="absolute inset-y-0 left-0 rounded-full transition-all duration-500 ease-out"
+                  style={{
+                    width: `${progressPercent}%`,
+                    backgroundColor: currentSeason.accentColor
+                  }}
+                />
+                {SEASONS.map((season, idx) => {
+                  const isActive = idx === activeIndex;
+                  const leftPct = (idx / (SEASONS.length - 1)) * 100;
+                  return (
+                    <button
+                      key={season.id}
+                      type="button"
+                      onClick={() => goToSeason(idx, true)}
+                      aria-label={`Chọn ${season.seasonName}`}
+                      style={{
+                        left: `${leftPct}%`,
+                        backgroundColor: isActive ? season.swatchColor : "#FDFBF7"
+                      }}
+                      className={`absolute top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full transition-all duration-300 ${
+                        isActive
+                          ? "w-4 h-4 ring-2 ring-[#FDFBF7] shadow-md scale-110"
+                          : "w-2.5 h-2.5 opacity-60 hover:opacity-100"
+                      }`}
+                    />
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Tiêu đề & câu thơ — luôn tách biệt hoàn toàn với thẻ di tích */}
+            <div className="space-y-1.5 max-w-2xl">
+              <h2 className="font-serif font-bold text-2xl sm:text-3xl lg:text-4xl text-[#FDFBF7] leading-snug">
+                {currentSeason.seasonSlogan}
+              </h2>
+              <p className="text-xs sm:text-sm text-[#FECCB9]/90 italic font-serif">
+                “{currentSeason.poeticVerse}”
+              </p>
             </div>
           </div>
-        </div>
 
-        {/* 3. BOTTOM ANIMATED WAVE LAYERS (5 dải sóng dập dềnh chân trang) */}
-        <div className="relative z-0 w-full overflow-hidden pointer-events-none -mb-1 flex-shrink-0">
-          <img
-            src="/images/mistory/season-background.svg"
-            alt=""
-            className="w-full h-auto block object-cover max-h-[100px] sm:max-h-[140px] md:max-h-[170px] opacity-90"
-          />
+          {/* 2. Thẻ di tích — Bố cục 2 cột thoáng nhẹ, dễ đọc, dễ tương tác */}
+          <div
+            className="bg-[#FDFBF7] text-[#2B182E] rounded-2xl sm:rounded-3xl shadow-xl border border-[#FECCB9]/60 overflow-hidden grid grid-cols-1 md:grid-cols-12"
+            onMouseEnter={() => setCardHover(true)}
+            onMouseLeave={() => setCardHover(false)}
+          >
+            {/* Cột trái: Ảnh di tích sạch sẽ, không chữ đè */}
+            <div
+              onClick={() => onSelectSite(currentSite)}
+              className="md:col-span-6 relative aspect-[16/10] md:aspect-auto md:min-h-[320px] lg:min-h-[360px] bg-stone-200 overflow-hidden cursor-pointer group"
+            >
+              <img
+                src={
+                  cardHover && currentSite.images[1]
+                    ? currentSite.images[1]
+                    : currentSite.thumbnail
+                }
+                alt={currentSite.name}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+              />
+            </div>
+
+            {/* Cột phải: Thông tin di tích hài hòa, rõ ràng */}
+            <div className="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between gap-5">
+              <div className="space-y-3.5">
+                {/* Hàng nhãn mùa & giá vé */}
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#60276F]">
+                    <span
+                      className="w-2.5 h-2.5 rounded-full inline-block"
+                      style={{ backgroundColor: currentSeason.swatchColor }}
+                    />
+                    {currentSeason.seasonName} • UNESCO 1993
+                  </span>
+
+                  <span className="text-xs font-semibold text-[#83291A] bg-[#FECCB9]/45 px-3 py-1 rounded-full">
+                    {currentSite.priceAdult > 0
+                      ? `${currentSite.priceAdult.toLocaleString("vi-VN")} đ / vé`
+                      : "Miễn phí"}
+                  </span>
+                </div>
+
+                {/* Tên di tích & mô tả */}
+                <div>
+                  <h3 className="font-serif font-bold text-2xl sm:text-[26px] text-[#60276F] leading-tight">
+                    {currentSite.name}
+                  </h3>
+                  <p className="text-sm text-stone-600 leading-relaxed mt-2 line-clamp-3">
+                    {currentSite.shortDesc}
+                  </p>
+                </div>
+
+                {/* Địa chỉ & Giờ mở cửa */}
+                <div className="space-y-1.5 pt-1 text-xs sm:text-[13px] text-stone-600">
+                  <div className="flex items-start gap-2">
+                    <MapPin className="w-4 h-4 text-[#83291A] flex-shrink-0 mt-0.5" />
+                    <span>{currentSite.address}</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Clock className="w-4 h-4 text-[#E99F24] flex-shrink-0" />
+                    <span>Giờ mở cửa: {currentSite.summerHours}</span>
+                  </div>
+                </div>
+
+                {/* Điểm nổi bật tinh gọn */}
+                <div className="flex flex-wrap gap-1.5 pt-1">
+                  {currentSeason.features.map((feat, i) => (
+                    <span
+                      key={i}
+                      className="text-xs text-[#60276F] bg-[#60276F]/[0.07] px-2.5 py-1 rounded-full"
+                    >
+                      {feat}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Nút hành động cơ bản, dễ bấm */}
+              <div className="pt-2 border-t border-stone-200/80 flex items-center justify-between gap-4">
+                <button
+                  type="button"
+                  onClick={() => onSelectSite(currentSite)}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#60276F] hover:bg-[#83291A] text-[#FDFBF7] text-xs sm:text-sm font-semibold transition-colors"
+                >
+                  <span>Xem chi tiết di tích</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+
+                <span className="text-xs text-stone-400 hidden sm:inline">
+                  {activeIndex + 1} / {SEASONS.length}
+                </span>
+              </div>
+            </div>
+          </div>
+
+          {/* 3. Điều hướng chuyển mùa nhẹ nhàng */}
+          <div className="flex items-center justify-center gap-4">
+            <button
+              type="button"
+              onClick={() => goToSeason(activeIndex - 1, true)}
+              disabled={activeIndex === 0}
+              className="w-9 h-9 rounded-full bg-[#FDFBF7]/85 hover:bg-[#FDFBF7] disabled:opacity-40 text-[#60276F] flex items-center justify-center shadow-sm transition-all"
+              aria-label="Mùa trước"
+            >
+              <ChevronLeft className="w-4 h-4" />
+            </button>
+
+            <div className="flex items-center gap-2">
+              {SEASONS.map((s, idx) => {
+                const isActive = idx === activeIndex;
+                return (
+                  <button
+                    key={s.id}
+                    type="button"
+                    onClick={() => goToSeason(idx, true)}
+                    aria-label={`Chuyển tới ${s.seasonName}`}
+                    aria-pressed={isActive}
+                    className={`h-2.5 rounded-full transition-all duration-300 ${
+                      isActive ? "w-7" : "w-2.5 bg-[#60276F]/30 hover:bg-[#60276F]/55"
+                    }`}
+                    style={isActive ? { backgroundColor: "#60276F" } : {}}
+                  />
+                );
+              })}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => goToSeason(activeIndex + 1, true)}
+              disabled={activeIndex === SEASONS.length - 1}
+              className="w-9 h-9 rounded-full bg-[#FDFBF7]/85 hover:bg-[#FDFBF7] disabled:opacity-40 text-[#60276F] flex items-center justify-center shadow-sm transition-all"
+              aria-label="Mùa tiếp theo"
+            >
+              <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
         </div>
       </section>
     </div>
