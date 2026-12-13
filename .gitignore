@@ -17,6 +17,7 @@
 
 # Large files & media
 *.mp4
+!public/videos/tvc-web.mp4
 *.zip
 *.tar.gz
 
