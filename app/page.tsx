@@ -72,9 +72,9 @@ export default function HomePage() {
 
         {/* Title & Slogan */}
         <div className="space-y-3">
-          <h1 className="font-sans font-bold text-2xl sm:text-4xl lg:text-[42px] tracking-tight leading-snug text-stone-900">
+          <h1 className="font-sans font-bold text-xl sm:text-3xl lg:text-[34px] tracking-tight leading-snug text-stone-900">
             Khám Phá Di Sản
-            <span className="block mt-1.5 font-sans font-bold text-xl sm:text-3xl lg:text-[34px] text-[#83291A]">
+            <span className="block mt-1.5 font-sans font-bold text-lg sm:text-2xl lg:text-[28px] text-[#83291A]">
               Cố Đô Huế – Khảm Sắc Cố Đô
             </span>
           </h1>
