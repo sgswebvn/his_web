@@ -512,50 +512,56 @@ export const DesktopBookingSection: React.FC<DesktopBookingSectionProps> = ({
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-stone-700">
-                    Ngày dự kiến tham quan:
-                  </label>
-                  <div className="relative">
-                    <input
-                      type="date"
-                      value={visitDate}
-                      min={new Date().toISOString().split("T")[0]}
-                      onChange={(e) => setVisitDate(e.target.value)}
+              {/* 2 cột song song: Trái là Thời gian — Phải là Dự báo thời tiết */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
+                {/* Cột trái: Thời gian */}
+                <div className="space-y-3.5 md:pr-5 md:border-r md:border-stone-200/80">
+                  <div className="space-y-1.5">
+                    <label className="block text-xs font-bold text-stone-700">
+                      Ngày dự kiến tham quan:
+                    </label>
+                    <div className="relative">
+                      <input
+                        type="date"
+                        value={visitDate}
+                        min={new Date().toISOString().split("T")[0]}
+                        onChange={(e) => setVisitDate(e.target.value)}
+                        className="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 font-medium text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none"
+                      />
+                      <Calendar className="w-4 h-4 text-stone-400 absolute right-3.5 top-3.5 pointer-events-none" />
+                    </div>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <label className="block text-xs font-bold text-stone-700">
+                      Khung giờ tham quan đề xuất:
+                    </label>
+                    <select
+                      value={timeSlot}
+                      onChange={(e) => setTimeSlot(e.target.value)}
                       className="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 font-medium text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none"
-                    />
-                    <Calendar className="w-4 h-4 text-stone-400 absolute right-3.5 top-3.5 pointer-events-none" />
+                    >
+                      <option value="07:30 - 11:30 (Buổi sáng mát mẻ)">
+                        07:30 – 11:30 (Buổi sáng mát mẻ, nắng dịu)
+                      </option>
+                      <option value="13:30 - 17:30 (Buổi chiều êm đềm)">
+                        13:30 – 17:30 (Buổi chiều êm đềm hoàng hôn)
+                      </option>
+                      <option value="06:30 - 17:30 (Cả ngày mùa hè)">
+                        06:30 – 17:30 (Mở cửa mùa hè)
+                      </option>
+                      <option value="07:00 - 17:00 (Cả ngày mùa đông)">
+                        07:00 – 17:00 (Mở cửa mùa đông)
+                      </option>
+                    </select>
                   </div>
                 </div>
 
-                <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-stone-700">
-                    Khung giờ tham quan đề xuất:
-                  </label>
-                  <select
-                    value={timeSlot}
-                    onChange={(e) => setTimeSlot(e.target.value)}
-                    className="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-stone-50 text-stone-900 font-medium text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none"
-                  >
-                    <option value="07:30 - 11:30 (Buổi sáng mát mẻ)">
-                      07:30 – 11:30 (Buổi sáng mát mẻ, nắng dịu)
-                    </option>
-                    <option value="13:30 - 17:30 (Buổi chiều êm đềm)">
-                      13:30 – 17:30 (Buổi chiều êm đềm hoàng hôn)
-                    </option>
-                    <option value="06:30 - 17:30 (Cả ngày mùa hè)">
-                      06:30 – 17:30 (Mở cửa mùa hè)
-                    </option>
-                    <option value="07:00 - 17:00 (Cả ngày mùa đông)">
-                      07:00 – 17:00 (Mở cửa mùa đông)
-                    </option>
-                  </select>
+                {/* Cột phải: Dự báo thời tiết */}
+                <div className="flex flex-col">
+                  <WeatherWidget selectedDate={visitDate} />
                 </div>
               </div>
-
-              {/* Weather forecast module */}
-              <WeatherWidget selectedDate={visitDate} />
             </div>
 
             {/* Step 3: Quantities */}

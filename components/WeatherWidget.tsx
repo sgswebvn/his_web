@@ -62,18 +62,23 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ selectedDate }) =>
   const IconComponent = weatherInfo.icon;
 
   return (
-    <div className="bg-amber-50/70 border border-amber-200/80 rounded-xl p-3.5 text-xs text-stone-700 shadow-sm transition-all">
-      <div className="flex items-center justify-between mb-1.5">
-        <div className="flex items-center gap-1.5 font-semibold text-stone-800">
-          <IconComponent className={`w-4 h-4 ${weatherInfo.color}`} />
-          <span>Dự báo thời tiết Huế: {weatherInfo.status}</span>
+    <div className="h-full bg-amber-50/70 border border-amber-200/80 rounded-2xl p-4 text-xs text-stone-700 shadow-sm transition-all flex flex-col justify-between gap-2.5">
+      <div className="flex items-start justify-between gap-2">
+        <div className="space-y-1">
+          <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
+            Dự báo thời tiết Huế
+          </div>
+          <div className="flex items-center gap-1.5 font-semibold text-sm text-stone-800">
+            <IconComponent className={`w-4 h-4 flex-shrink-0 ${weatherInfo.color}`} />
+            <span>{weatherInfo.status}</span>
+          </div>
         </div>
-        <div className="flex items-center gap-1 font-bold text-amber-800 bg-amber-100/90 px-2 py-0.5 rounded-full">
-          <Thermometer className="w-3 h-3 text-amber-700" />
+        <div className="flex items-center gap-1 font-bold text-amber-800 bg-amber-100/90 px-2.5 py-1 rounded-full whitespace-nowrap">
+          <Thermometer className="w-3.5 h-3.5 text-amber-700" />
           <span>{weatherInfo.temp}</span>
         </div>
       </div>
-      <p className="text-[11px] leading-relaxed text-stone-600">
+      <p className="text-xs leading-relaxed text-stone-600 pt-2 border-t border-amber-200/60">
         💡 {weatherInfo.recommendation} (Độ ẩm: {weatherInfo.humidity})
       </p>
     </div>

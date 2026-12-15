@@ -72,9 +72,9 @@ export default function HomePage() {
 
         {/* Title & Slogan */}
         <div className="space-y-3">
-          <h1 className="font-serif font-black text-3xl sm:text-5xl lg:text-6xl tracking-tight text-stone-900">
+          <h1 className="font-sans font-bold text-2xl sm:text-4xl lg:text-[42px] tracking-tight leading-snug text-stone-900">
             Khám Phá Di Sản
-            <span className="block mt-2 font-serif text-2xl sm:text-4xl lg:text-5xl text-red-900">
+            <span className="block mt-1.5 font-sans font-bold text-xl sm:text-3xl lg:text-[34px] text-[#83291A]">
               Cố Đô Huế – Khảm Sắc Cố Đô
             </span>
           </h1>
@@ -142,7 +142,7 @@ export default function HomePage() {
               Kinh Đô Triều Nguyễn & Kho Tàng Văn Hóa Vô Giá
             </h2>
             <div className="space-y-4 text-stone-600 text-sm sm:text-base leading-relaxed">
-              <p className="font-serif italic text-base sm:text-lg text-amber-900 bg-amber-50/70 p-4 rounded-2xl border-l-4 border-amber-600">
+              <p className="font-sans not-italic font-medium text-sm sm:text-[15px] text-stone-700 bg-amber-50/70 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
                 “Quần thể di tích Cố đô Huế là kinh đô của triều đại nhà Nguyễn (1802–1945) và là di sản văn hóa thế giới đầu tiên của Việt Nam được UNESCO công nhận vào năm 1993. Tọa lạc dọc bờ sông Hương thơ mộng, quần thể nổi bật với quy hoạch phong thủy đỉnh cao gồm Kinh thành, Hoàng thành, Tử Cấm thành cùng hệ thống lăng tẩm mang kiến trúc độc đáo. Nơi đây là trung tâm lưu giữ kho tàng văn hóa vô giá, tiêu biểu như Nhã nhạc cung đình Huế, Châu bản và Mộc bản triều Nguyễn.”
               </p>
               <p>
@@ -420,7 +420,7 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="p-6 sm:p-8 space-y-4 flex-1 flex flex-col justify-between">
-                <blockquote className="font-serif italic text-sm sm:text-base text-amber-950 bg-amber-50/80 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
+                <blockquote className="font-sans not-italic font-medium text-sm sm:text-[15px] text-stone-700 bg-amber-50/80 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
                   “{val.quote}”
                 </blockquote>
                 <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">

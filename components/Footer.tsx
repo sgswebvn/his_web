@@ -24,11 +24,13 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           {/* Col 1: Brand & Mission */}
           <div className="space-y-4">
-            <div className="flex flex-col">
-              <div className="font-serif font-black text-xl text-[#FFF1D9] tracking-wider uppercase leading-tight">
-                {COMPANY_INFO.brand}
-              </div>
-              <div className="text-[11px] text-[#F7C8D0] font-medium tracking-wider uppercase mt-0.5">
+            <div className="flex flex-col items-start gap-2">
+              <img
+                src="/images/logo-hue-heritage-light.png"
+                alt="Di Sản Văn Hóa Huế - Hue Heritage"
+                className="h-11 sm:h-12 w-auto object-contain"
+              />
+              <div className="text-[11px] text-[#FECCB9]/90 font-medium tracking-wider uppercase">
                 {COMPANY_INFO.name}
               </div>
             </div>

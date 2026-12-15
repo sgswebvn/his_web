@@ -104,23 +104,12 @@ export const Header: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo & Brand */}
-          <Link href="/" className="flex flex-col justify-center group py-1">
-            <div
-              className={`font-serif font-black text-xl sm:text-2xl tracking-wider uppercase leading-none transition-colors ${
-                isTransparent
-                  ? "text-[#312048] group-hover:text-[#180A28] drop-shadow-sm"
-                  : "text-[#FFF1D9] group-hover:text-amber-100"
-              }`}
-            >
-              {COMPANY_INFO.brand}
-            </div>
-            <div
-              className={`text-[10px] sm:text-[11px] font-bold tracking-[0.2em] uppercase mt-1 ${
-                isTransparent ? "text-[#582E5A]" : "text-[#F7C8D0]/90"
-              }`}
-            >
-              Quần thể Di tích Cố đô Huế
-            </div>
+          <Link href="/" className="flex items-center group py-1.5" aria-label="Di Sản Văn Hóa Huế - Trang chủ">
+            <img
+              src={isTransparent ? "/images/logo-hue-heritage.png" : "/images/logo-hue-heritage-light.png"}
+              alt="Di Sản Văn Hóa Huế - Hue Heritage"
+              className="h-10 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+            />
           </Link>
 
           {/* Desktop Navigation Links */}
