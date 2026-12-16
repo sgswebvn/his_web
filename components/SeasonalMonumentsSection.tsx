@@ -288,24 +288,24 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
         </div>
 
         {/* 2. CENTER SHOWCASE: 3D ROYAL BOX PRESENTATION (my-auto tránh tràn ngược lên tiêu đề) */}
-        <div className="relative z-10 w-full max-w-4xl mx-auto px-4 flex flex-col items-center flex-1 min-h-0">
+        <div className="relative z-10 w-full max-w-5xl mx-auto px-4 flex flex-col items-center flex-1 min-h-0">
           <div className="my-auto w-full flex flex-col items-center">
-            <div className="relative w-full max-w-lg group">
+            <div className="relative w-full max-w-2xl xl:max-w-[720px] group">
               {/* Outer Royal Frame with Gold Trim */}
               <div
-                className="relative rounded-2xl sm:rounded-3xl p-2 sm:p-3 bg-gradient-to-b from-amber-400/30 via-stone-900/60 to-stone-950/90 backdrop-blur-xl border-2 border-amber-300/60 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.7)] transition-all duration-500 hover:scale-[1.01] cursor-pointer"
+                className="relative rounded-2xl sm:rounded-3xl p-2.5 sm:p-3.5 bg-gradient-to-b from-amber-400/30 via-stone-900/60 to-stone-950/90 backdrop-blur-xl border-2 border-amber-300/60 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.7)] transition-all duration-500 hover:scale-[1.01] cursor-pointer"
                 onMouseEnter={() => setCardHover(true)}
                 onMouseLeave={() => setCardHover(false)}
                 onClick={() => onSelectSite(currentSite)}
               >
                 {/* Corner traditional flourishes */}
-                <div className="absolute top-2 left-2 w-3.5 h-3.5 border-t-2 border-l-2 border-amber-300 pointer-events-none rounded-tl-sm" />
-                <div className="absolute top-2 right-2 w-3.5 h-3.5 border-t-2 border-r-2 border-amber-300 pointer-events-none rounded-tr-sm" />
-                <div className="absolute bottom-2 left-2 w-3.5 h-3.5 border-b-2 border-l-2 border-amber-300 pointer-events-none rounded-bl-sm" />
-                <div className="absolute bottom-2 right-2 w-3.5 h-3.5 border-b-2 border-r-2 border-amber-300 pointer-events-none rounded-br-sm" />
+                <div className="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-amber-300 pointer-events-none rounded-tl-sm" />
+                <div className="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-amber-300 pointer-events-none rounded-tr-sm" />
+                <div className="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-amber-300 pointer-events-none rounded-bl-sm" />
+                <div className="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-amber-300 pointer-events-none rounded-br-sm" />
 
-                {/* Inner Image Container — tự co giãn theo chiều cao màn hình để không bao giờ che chữ */}
-                <div className="relative h-[clamp(190px,33vh,310px)] w-full rounded-xl sm:rounded-2xl overflow-hidden bg-stone-900 border border-amber-400/40">
+                {/* Inner Image Container — rộng và cao hơn, vẫn tự co giãn theo màn hình để không bao giờ che chữ */}
+                <div className="relative h-[clamp(220px,40vh,400px)] w-full rounded-xl sm:rounded-2xl overflow-hidden bg-stone-900 border border-amber-400/40">
                   <img
                     src={cardHover && currentSite.images[1] ? currentSite.images[1] : currentSite.thumbnail}
                     alt={currentSite.name}
@@ -313,47 +313,51 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
                   />
 
                   {/* Gradient Scrim */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/25 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-stone-950/92 via-stone-950/38 to-transparent" />
 
                   {/* Top Pill Badges */}
-                  <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5">
-                    <span className="bg-[#60276F]/90 backdrop-blur-md text-[#FECCB9] text-[9px] sm:text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border border-[#FECCB9]/40 shadow">
+                  <div className="absolute top-3 left-3 flex items-center gap-2">
+                    <span className="bg-[#60276F]/90 backdrop-blur-md text-[#FECCB9] text-[10px] sm:text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full border border-[#FECCB9]/40 shadow">
                       {currentSeason.colorName}
                     </span>
-                    <span className="bg-stone-900/80 backdrop-blur-md text-white text-[9px] font-semibold px-2 py-0.5 rounded-full border border-white/20 hidden sm:inline-block">
+                    <span className="bg-stone-900/80 backdrop-blur-md text-white text-[10px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-full border border-white/20 hidden sm:inline-block">
                       UNESCO 1993
                     </span>
                   </div>
 
                   {/* Top Right Price Tag */}
-                  <div className="absolute top-2.5 right-2.5 bg-gradient-to-r from-[#E99F24] to-amber-500 text-stone-950 text-[11px] sm:text-xs font-black px-3 py-0.5 rounded-full shadow-lg border border-amber-200">
+                  <div className="absolute top-3 right-3 bg-gradient-to-r from-[#E99F24] to-amber-500 text-stone-950 text-xs sm:text-sm font-black px-3.5 py-1 rounded-full shadow-lg border border-amber-200">
                     {currentSite.priceAdult.toLocaleString("vi-VN")} đ / vé
                   </div>
 
                   {/* Bottom Card Information */}
-                  <div className="absolute bottom-3 left-3 right-3 text-white space-y-1">
-                    <div className="flex items-center gap-2 text-[10px] sm:text-[11px] text-amber-300 font-medium">
-                      <MapPin className="w-3 h-3 text-amber-400 flex-shrink-0" />
-                      <span className="line-clamp-1">{currentSite.address}</span>
+                  <div className="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-5 sm:right-5 text-white space-y-1.5">
+                    <div className="flex flex-wrap items-center gap-2 text-xs sm:text-[13px] text-amber-300 font-medium">
+                      <span className="inline-flex items-center gap-1 min-w-0">
+                        <MapPin className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" />
+                        <span className="line-clamp-1">{currentSite.address}</span>
+                      </span>
                       <span className="opacity-40">|</span>
-                      <Clock className="w-3 h-3 text-amber-400 flex-shrink-0" />
-                      <span className="whitespace-nowrap">{currentSite.summerHours}</span>
+                      <span className="inline-flex items-center gap-1 whitespace-nowrap">
+                        <Clock className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" />
+                        <span>{currentSite.summerHours}</span>
+                      </span>
                     </div>
 
-                    <h3 className="font-serif font-black text-base sm:text-xl lg:text-2xl text-amber-100 group-hover:text-amber-200 transition-colors drop-shadow">
+                    <h3 className="font-serif font-bold text-xl sm:text-2xl lg:text-3xl text-amber-100 group-hover:text-amber-200 transition-colors drop-shadow">
                       {currentSite.name}
                     </h3>
 
-                    <p className="text-[11px] text-stone-200 line-clamp-1 leading-relaxed opacity-90 hidden sm:block">
+                    <p className="text-xs sm:text-sm text-stone-100 line-clamp-2 leading-relaxed opacity-95 hidden sm:block">
                       {currentSite.shortDesc}
                     </p>
 
                     {/* Feature Tags */}
-                    <div className="flex flex-wrap items-center gap-1 pt-0.5">
+                    <div className="flex flex-wrap items-center gap-1.5 pt-1">
                       {currentSeason.features.map((feat, i) => (
                         <span
                           key={i}
-                          className="text-[9px] sm:text-[10px] bg-white/10 hover:bg-white/20 backdrop-blur-sm text-amber-200 px-2 py-0.5 rounded-md border border-amber-300/20"
+                          className="text-[10px] sm:text-xs bg-white/15 hover:bg-white/25 backdrop-blur-sm text-amber-100 px-2.5 py-1 rounded-md border border-amber-300/25"
                         >
                           {feat}
                         </span>
@@ -364,8 +368,8 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
               </div>
 
               {/* Hint tag */}
-              <div className="absolute -bottom-2.5 left-1/2 -translate-x-1/2 pointer-events-none">
-                <span className="bg-stone-900/90 text-amber-300 text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-amber-400/50 shadow-md whitespace-nowrap">
+              <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 pointer-events-none">
+                <span className="bg-stone-900/90 text-amber-300 text-[10px] sm:text-xs font-bold px-3 py-0.5 rounded-full border border-amber-400/50 shadow-md whitespace-nowrap">
                   Nhấp để xem chi tiết di tích
                 </span>
               </div>

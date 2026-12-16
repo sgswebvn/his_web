@@ -78,7 +78,7 @@ export default function HomePage() {
               Cố Đô Huế – Khảm Sắc Cố Đô
             </span>
           </h1>
-          <p className="max-w-3xl mx-auto text-sm sm:text-base text-stone-600 font-normal leading-relaxed">
+          <p className="max-w-3xl mx-auto text-base sm:text-[17px] text-stone-600 font-normal leading-relaxed">
             Hành trình trở về kinh đô vương triều Nguyễn, nơi tinh hoa kiến trúc phong thủy đỉnh cao giao hòa cùng nghệ thuật khảm sành sứ độc bản ngàn năm.
           </p>
         </div>
@@ -108,19 +108,19 @@ export default function HomePage() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
           <div className="bg-white/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-5 shadow-xl hover:shadow-2xl transition-all">
             <div className="text-2xl sm:text-3xl font-serif font-black text-[#83291A]">1993</div>
-            <div className="text-xs text-stone-600 mt-1 font-medium">UNESCO Công nhận Di sản đầu tiên của VN</div>
+            <div className="text-[13px] text-stone-600 mt-1.5 font-medium leading-snug [text-wrap:balance]">UNESCO Công nhận Di sản đầu tiên của VN</div>
           </div>
           <div className="bg-white/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-5 shadow-xl hover:shadow-2xl transition-all">
             <div className="text-2xl sm:text-3xl font-serif font-black text-[#83291A]">14+</div>
-            <div className="text-xs text-stone-600 mt-1 font-medium">Quần thể Di tích & Lăng tẩm Hoàng gia</div>
+            <div className="text-[13px] text-stone-600 mt-1.5 font-medium leading-snug [text-wrap:balance]">Quần thể Di tích &amp; Lăng tẩm Hoàng gia</div>
           </div>
           <div className="bg-white/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-5 shadow-xl hover:shadow-2xl transition-all">
             <div className="text-2xl sm:text-3xl font-serif font-black text-[#83291A]">100%</div>
-            <div className="text-xs text-stone-600 mt-1 font-medium">Vé điện tử QR quét tại cổng vào ngay</div>
+            <div className="text-[13px] text-stone-600 mt-1.5 font-medium leading-snug [text-wrap:balance]">Vé điện tử QR quét tại cổng vào ngay</div>
           </div>
           <div className="bg-white/95 backdrop-blur-md border border-amber-300/80 rounded-2xl p-5 shadow-xl hover:shadow-2xl transition-all">
             <div className="text-2xl sm:text-3xl font-serif font-black text-[#83291A]">8 Tuyến</div>
-            <div className="text-xs text-stone-600 mt-1 font-medium">Vé tuyến ưu đãi tiết kiệm tới 120.000 đ</div>
+            <div className="text-[13px] text-stone-600 mt-1.5 font-medium leading-snug [text-wrap:balance]">Vé tuyến ưu đãi tiết kiệm tới 120.000 đ</div>
           </div>
         </div>
       </div>
@@ -141,8 +141,8 @@ export default function HomePage() {
             <h2 className="font-serif font-black text-3xl sm:text-4xl text-stone-900 leading-tight">
               Kinh Đô Triều Nguyễn & Kho Tàng Văn Hóa Vô Giá
             </h2>
-            <div className="space-y-4 text-stone-600 text-sm sm:text-base leading-relaxed">
-              <p className="font-sans not-italic font-medium text-sm sm:text-[15px] text-stone-700 bg-amber-50/70 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
+            <div className="space-y-4 text-stone-600 text-[15px] sm:text-base leading-relaxed">
+              <p className="font-sans not-italic font-medium text-[15px] sm:text-base text-stone-700 bg-amber-50/70 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
                 “Quần thể di tích Cố đô Huế là kinh đô của triều đại nhà Nguyễn (1802–1945) và là di sản văn hóa thế giới đầu tiên của Việt Nam được UNESCO công nhận vào năm 1993. Tọa lạc dọc bờ sông Hương thơ mộng, quần thể nổi bật với quy hoạch phong thủy đỉnh cao gồm Kinh thành, Hoàng thành, Tử Cấm thành cùng hệ thống lăng tẩm mang kiến trúc độc đáo. Nơi đây là trung tâm lưu giữ kho tàng văn hóa vô giá, tiêu biểu như Nhã nhạc cung đình Huế, Châu bản và Mộc bản triều Nguyễn.”
               </p>
               <p>
@@ -197,7 +197,7 @@ export default function HomePage() {
                 TVC Quảng Bá Di Sản Cố Đô Huế
               </h2>
             </div>
-            <p className="text-xs sm:text-sm text-[#FECCB9]/80 max-w-md leading-relaxed">
+            <p className="text-sm sm:text-[15px] text-[#FECCB9]/85 max-w-md leading-relaxed">
               Thưởng thức những thước phim khắc họa vẻ đẹp trầm mặc của thành quách, cung điện và tinh hoa di sản xứ Huế.
             </p>
           </div>
@@ -282,7 +282,7 @@ export default function HomePage() {
           <h2 className="font-serif font-black text-2xl sm:text-3xl lg:text-[34px] text-stone-900 lg:whitespace-nowrap">
             Khám Phá Toàn Bộ 14 Điểm Đến Di Tích Cố Đô
           </h2>
-          <p className="text-sm text-stone-600 max-w-3xl mx-auto">
+          <p className="text-[15px] sm:text-base text-stone-600 max-w-3xl mx-auto leading-relaxed">
             Tìm hiểu chi tiết từng công trình lịch sử tráng lệ, từ Đại Nội uy nghiêm, hệ thống lăng tẩm hoàng gia đến các cung điện giao thoa văn hóa Đông – Tây.
           </p>
         </div>
@@ -348,11 +348,11 @@ export default function HomePage() {
               {/* Card Body */}
               <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <div className="flex items-start gap-1.5 text-xs text-stone-500">
+                  <div className="flex items-start gap-1.5 text-[13px] text-stone-500">
                     <MapPin className="w-3.5 h-3.5 text-red-700 flex-shrink-0 mt-0.5" />
                     <span className="line-clamp-1">{site.address}</span>
                   </div>
-                  <p className="text-xs text-stone-600 line-clamp-3 leading-relaxed">
+                  <p className="text-[13.5px] text-stone-600 line-clamp-3 leading-relaxed">
                     {site.shortDesc}
                   </p>
                 </div>
@@ -392,7 +392,7 @@ export default function HomePage() {
           <h2 className="font-serif font-black text-2xl sm:text-3xl lg:text-[34px] text-stone-900 lg:whitespace-nowrap">
             Kiến Trúc Cung Đình & Nghệ Thuật Khảm Sành Sứ
           </h2>
-          <p className="text-sm text-stone-600 max-w-3xl mx-auto">
+          <p className="text-[15px] sm:text-base text-stone-600 max-w-3xl mx-auto leading-relaxed">
             Nơi hội tụ những giá trị thẩm mỹ, tư tưởng trật tự vương triều và bàn tay tài hoa của nghệ nhân xứ kinh kỳ.
           </p>
         </div>
@@ -420,10 +420,10 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="p-6 sm:p-8 space-y-4 flex-1 flex flex-col justify-between">
-                <blockquote className="font-sans not-italic font-medium text-sm sm:text-[15px] text-stone-700 bg-amber-50/80 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
+                <blockquote className="font-sans not-italic font-medium text-[15px] sm:text-base text-stone-700 bg-amber-50/80 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
                   “{val.quote}”
                 </blockquote>
-                <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                <p className="text-sm sm:text-[15px] text-stone-600 leading-relaxed">
                   {val.desc}
                 </p>
               </div>
@@ -454,7 +454,7 @@ export default function HomePage() {
                 Thời gian diễn ra: {BRAND_LAUNCH_EVENT.timeframe}
               </p>
             </div>
-            <p className="text-xs text-stone-300 max-w-md leading-relaxed">
+            <p className="text-sm text-stone-300 max-w-md leading-relaxed">
               {BRAND_LAUNCH_EVENT.overview}
             </p>
           </div>
@@ -473,7 +473,7 @@ export default function HomePage() {
                 <div className="text-[11px] text-amber-300 font-semibold">
                   Thời gian: {BRAND_LAUNCH_EVENT.onlineActivity.time}
                 </div>
-                <p className="text-xs text-stone-300 leading-relaxed">
+                <p className="text-sm text-stone-300 leading-relaxed">
                   Chụp ảnh / quay video check-in tại các điểm di tích Huế, đăng bài kèm hashtag trên Fanpage để nhận giải.
                 </p>
               </div>
@@ -494,7 +494,7 @@ export default function HomePage() {
                 <div className="text-[11px] text-amber-300 font-semibold">
                   Thời gian: {BRAND_LAUNCH_EVENT.offlineEvents[0].time}
                 </div>
-                <p className="text-xs text-stone-300 leading-relaxed">
+                <p className="text-sm text-stone-300 leading-relaxed">
                   {BRAND_LAUNCH_EVENT.offlineEvents[0].description}
                 </p>
               </div>
@@ -515,7 +515,7 @@ export default function HomePage() {
                 <div className="text-[11px] text-amber-300 font-semibold">
                   Thời gian: {BRAND_LAUNCH_EVENT.offlineEvents[1].time}
                 </div>
-                <p className="text-xs text-stone-300 leading-relaxed">
+                <p className="text-sm text-stone-300 leading-relaxed">
                   {BRAND_LAUNCH_EVENT.offlineEvents[1].description}
                 </p>
               </div>
@@ -554,7 +554,7 @@ export default function HomePage() {
             <h2 className="font-serif font-black text-3xl sm:text-4xl text-amber-100">
               Khám Phá Toàn Diện 14 Di Tích Tiêu Biểu
             </h2>
-            <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
+            <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
               Tìm hiểu sâu sắc về lịch sử, kiến trúc phong thủy và tinh hoa nghệ thuật khảm sành sứ độc bản của Quần thể Di tích Cố đô Huế.
             </p>
           </div>
