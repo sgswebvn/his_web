@@ -26,17 +26,27 @@ export default function ThongTinHoTroPage() {
   };
 
   return (
-    <div className="space-y-16 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="space-y-16 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative overflow-x-clip">
       {/* Title */}
-      <div className="text-center max-w-3xl mx-auto space-y-4">
-        <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
+      <div className="text-center max-w-4xl mx-auto space-y-4 relative">
+        <img
+          src="/images/may-ngu-sac/m3-cam-nhat.png"
+          alt=""
+          className="hidden md:block absolute -top-4 -left-24 lg:-left-32 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <img
+          src="/images/may-ngu-sac/m2-hong.png"
+          alt=""
+          className="hidden md:block absolute -top-2 -right-20 lg:-right-28 w-28 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+        />
+        <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
           <HelpCircle className="w-4 h-4 text-amber-700" />
           Trung Tâm Hỗ Trợ Khách Tham Quan
         </span>
         <h1 className="font-serif font-black text-3xl sm:text-5xl text-stone-900 tracking-tight">
           Thông Tin & Hỗ Trợ Du Khách
         </h1>
-        <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
+        <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-3xl mx-auto">
           Tất cả thông tin về đơn vị vận hành, hướng dẫn đặt vé, hướng dẫn sử dụng vé điện tử QR, bảng giờ mở cửa và nội quy tham quan di tích Huế.
         </p>
       </div>
@@ -57,11 +67,11 @@ export default function ThongTinHoTroPage() {
             </div>
           </div>
 
-          <p className="text-sm text-stone-600 leading-relaxed">
+          <p className="text-[15px] sm:text-base text-stone-600 leading-relaxed">
             {COMPANY_INFO.aboutMission}
           </p>
 
-          <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 text-xs text-stone-700 space-y-2">
+          <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 text-sm text-stone-700 space-y-2">
             <div className="font-bold text-stone-900">Tầm nhìn & Định hướng:</div>
             <p className="leading-relaxed text-stone-600">
               Chuyển đổi số mạnh mẽ trong trải nghiệm du lịch văn hóa, số hóa quy trình bán vé và soát vé qua mã QR, nâng tầm vẻ đẹp di sản văn hóa Việt Nam vươn xa trên bản đồ quốc tế.
@@ -89,7 +99,7 @@ export default function ThongTinHoTroPage() {
             <h3 className="font-serif font-bold text-xl text-amber-200 border-b border-white/10 pb-3">
               Kênh Liên Hệ & Trợ Giúp
             </h3>
-            <ul className="space-y-4 text-xs">
+            <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5" />
                 <div>
@@ -129,7 +139,7 @@ export default function ThongTinHoTroPage() {
                 Tin nhắn của bạn đã được gửi thành công! Chúng tôi sẽ phản hồi trong thời gian sớm nhất.
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-3 text-xs">
+              <form onSubmit={handleSubmit} className="space-y-3 text-sm">
                 <input
                   type="text"
                   required
@@ -171,7 +181,7 @@ export default function ThongTinHoTroPage() {
               Hướng Dẫn Đặt Vé & Thanh Toán (5 Bước)
             </h3>
           </div>
-          <div className="space-y-3 text-xs text-stone-600 leading-relaxed">
+          <div className="space-y-3 text-sm text-stone-600 leading-relaxed">
             <div><strong>Bước 1. Lựa chọn vé tham quan:</strong> Truy cập mục Đặt vé, chọn vé đơn điểm hoặc vé theo tuyến phù hợp.</div>
             <div><strong>Bước 2. Chọn ngày & số lượng:</strong> Chọn ngày dự kiến tham quan (kèm xem thời tiết), số lượng vé người lớn và trẻ em.</div>
             <div><strong>Bước 3. Nhập thông tin người đặt:</strong> Điền chính xác họ tên, số điện thoại và email để nhận vé điện tử.</div>
@@ -188,7 +198,7 @@ export default function ThongTinHoTroPage() {
               Hướng Dẫn Sử Dụng Vé Điện Tử QR Tại Cổng
             </h3>
           </div>
-          <div className="space-y-3 text-xs text-stone-600 leading-relaxed">
+          <div className="space-y-3 text-sm text-stone-600 leading-relaxed">
             <div><strong>1. Nhận vé:</strong> Kiểm tra email hoặc màn hình xác nhận sau khi đặt vé thành công.</div>
             <div><strong>2. Kiểm tra thông tin:</strong> Đối chiếu mã vé, tên người đặt, địa điểm và ngày sử dụng.</div>
             <div><strong>3. Chuẩn bị mã QR:</strong> Mở vé điện tử trên điện thoại hoặc mang theo bản in vé.</div>
@@ -199,7 +209,12 @@ export default function ThongTinHoTroPage() {
       </div>
 
       {/* Opening Hours & 10 Regulations */}
-      <div className="bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-amber-200/80 space-y-8">
+      <div className="bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-amber-200/80 space-y-8 relative">
+        <img
+          src="/images/kham-su/may-kham-su-2.png"
+          alt=""
+          className="hidden md:block absolute -top-10 -right-6 w-28 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
         <div>
           <span className="text-xs font-bold text-amber-800 uppercase tracking-widest">
             Quy Định Chung
@@ -210,24 +225,24 @@ export default function ThongTinHoTroPage() {
         </div>
 
         {/* Hours */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
           <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 space-y-1.5">
-            <span className="font-bold text-red-950 text-sm block">Thời gian mở cửa bán vé:</span>
+            <span className="font-bold text-red-950 text-base block">Thời gian mở cửa bán vé:</span>
             <p>• <strong>Mùa hè (16/03 đến 15/10):</strong> 06h30 đến 17h30 (Đóng cửa ngừng đón khách: 18h30)</p>
             <p>• <strong>Mùa đông (16/10 đến 15/03 năm sau):</strong> 07h00 đến 17h00 (Đóng cửa ngừng đón khách: 18h00)</p>
           </div>
           <div className="bg-stone-50 p-5 rounded-2xl border border-stone-200 space-y-1.5 text-stone-600">
-            <span className="font-bold text-stone-900 text-sm block">Lưu ý thời gian đóng cửa:</span>
+            <span className="font-bold text-stone-900 text-base block">Lưu ý thời gian đóng cửa:</span>
             <p>Thời gian đóng cửa ngừng phục vụ khách tham quan được tính 60 phút kể từ khi kết thúc thời gian bán vé quy định.</p>
           </div>
         </div>
 
         {/* 10 Regulations Full */}
         <div className="space-y-3">
-          <h3 className="font-serif font-bold text-base text-stone-900 border-l-4 border-red-800 pl-3">
+          <h3 className="font-serif font-bold text-lg text-stone-900 border-l-4 border-red-800 pl-3">
             Nội quy tham quan di tích:
           </h3>
-          <ol className="space-y-2.5 text-xs text-stone-600 leading-relaxed list-decimal list-inside">
+          <ol className="space-y-2.5 text-sm text-stone-600 leading-relaxed list-decimal list-inside">
             {COMPANY_INFO.rules.map((rule, idx) => (
               <li key={idx} className="bg-stone-50 p-3 rounded-xl border border-stone-100">
                 {rule}

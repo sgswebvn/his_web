@@ -435,12 +435,12 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
           </div>
         </div>
 
-        {/* 3. BOTTOM ANIMATED WAVE LAYERS (5 dải sóng dập dềnh chân trang) */}
+        {/* 3. BOTTOM WAVE LAYER (Dải sóng nước khảm sành sứ chân trang gọn nhẹ) */}
         <div className="relative z-0 w-full overflow-hidden pointer-events-none -mb-1 flex-shrink-0">
           <img
-            src="/images/mistory/season-background.svg"
+            src="/images/kham-su/song-nuoc-net.png"
             alt=""
-            className="w-full h-auto block object-cover max-h-[clamp(56px,12vh,150px)] opacity-90"
+            className="w-full h-auto block object-cover object-top max-h-[clamp(40px,8vh,92px)] opacity-95"
           />
         </div>
       </section>

@@ -72,9 +72,9 @@ export default function HomePage() {
 
         {/* Title & Slogan */}
         <div className="space-y-3">
-          <h1 className="font-sans font-bold text-xl sm:text-3xl lg:text-[34px] tracking-tight leading-snug text-stone-900">
+          <h1 className="font-heritage font-bold text-2xl sm:text-4xl lg:text-[42px] tracking-normal leading-snug text-stone-900">
             Khám Phá Di Sản
-            <span className="block mt-1.5 font-sans font-bold text-lg sm:text-2xl lg:text-[28px] text-[#83291A]">
+            <span className="block mt-1 font-heritage font-bold text-xl sm:text-3xl lg:text-[34px] text-[#83291A]">
               Cố Đô Huế – Khảm Sắc Cố Đô
             </span>
           </h1>
@@ -128,9 +128,14 @@ export default function HomePage() {
       {/* 2. GIỚI THIỆU DI SẢN HUẾ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/images/may-ngu-sac/m5-vang.png"
+          src="/images/kham-su/may-kham-su-1.png"
           alt=""
-          className="absolute -top-10 -right-10 w-48 opacity-40 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
+          className="absolute -top-12 -right-6 xl:-right-12 w-36 sm:w-44 opacity-85 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-md z-10"
+        />
+        <img
+          src="/images/kham-su/may-kham-su-2.png"
+          alt=""
+          className="absolute -bottom-10 -left-6 xl:-left-12 w-32 sm:w-40 opacity-80 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-md z-10"
         />
         <div className="bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-amber-200/70 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6">

@@ -64,12 +64,12 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ selectedDate }) =>
   return (
     <div className="h-full bg-amber-50/70 border border-amber-200/80 rounded-2xl p-4 text-sm text-stone-700 shadow-sm transition-all flex flex-col justify-between gap-3">
       <div className="flex items-start justify-between gap-3">
-        <div className="flex items-center gap-3 min-w-0">
-          <div className="w-11 h-11 rounded-xl bg-white/85 border border-amber-200/70 flex items-center justify-center flex-shrink-0 shadow-xs">
-            <IconComponent className={`w-7 h-7 ${weatherInfo.color}`} />
+        <div className="flex items-start gap-3 min-w-0">
+          <div className="w-10 h-10 rounded-xl bg-white/90 border border-amber-200/70 flex items-center justify-center flex-shrink-0 shadow-xs mt-0.5">
+            <IconComponent className={`w-6 h-6 ${weatherInfo.color}`} />
           </div>
-          <div className="space-y-0.5 min-w-0">
-            <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
+          <div className="space-y-1 min-w-0">
+            <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800 leading-tight">
               Dự báo thời tiết Huế
             </div>
             <div className="font-semibold text-[15px] text-stone-800 leading-snug [text-wrap:balance]">

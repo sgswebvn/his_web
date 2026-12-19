@@ -17,17 +17,27 @@ import {
 
 export default function HanhTrinhPage() {
   return (
-    <div className="space-y-16 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="space-y-16 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative overflow-x-clip">
       {/* Page Title */}
-      <div className="text-center max-w-3xl mx-auto space-y-4">
-        <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
+      <div className="text-center max-w-5xl mx-auto space-y-4 relative">
+        <img
+          src="/images/may-ngu-sac/m3-cam-nhat.png"
+          alt=""
+          className="hidden md:block absolute -top-4 -left-16 lg:-left-20 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <img
+          src="/images/may-ngu-sac/m2-hong.png"
+          alt=""
+          className="hidden md:block absolute -top-2 -right-14 lg:-right-20 w-28 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+        />
+        <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
           <Compass className="w-4 h-4 text-amber-700" />
           Chạm Bước Chân – Khám Phá Cố Đô
         </span>
-        <h1 className="font-serif font-black text-3xl sm:text-5xl text-stone-900 tracking-tight">
+        <h1 className="font-serif font-black text-2xl sm:text-4xl lg:text-[42px] text-stone-900 tracking-tight lg:whitespace-nowrap">
           Hành Trình Tham Quan Di Sản Huế
         </h1>
-        <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
+        <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-3xl mx-auto">
           Gợi ý các lộ trình nửa ngày và trọn vẹn một ngày tối ưu thời gian, kết nối các di tích biểu tượng và trải nghiệm trọn vẹn văn hóa, ẩm thực vùng đất sông Hương núi Ngự.
         </p>
       </div>
@@ -63,13 +73,13 @@ export default function HanhTrinhPage() {
               </Link>
             </div>
 
-            <p className="text-sm text-stone-600 leading-relaxed max-w-4xl">
+            <p className="text-[15px] text-stone-600 leading-relaxed max-w-4xl">
               {journey.description}
             </p>
 
             {/* Timeline Stops */}
             <div className="space-y-6">
-              <h3 className="font-serif font-bold text-base text-stone-900 border-l-4 border-amber-600 pl-3">
+              <h3 className="font-serif font-bold text-lg text-stone-900 border-l-4 border-amber-600 pl-3">
                 Lịch trình chi tiết từng điểm đến:
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -83,15 +93,15 @@ export default function HanhTrinhPage() {
                         <Clock className="w-3.5 h-3.5" />
                         <span>{stop.time}</span>
                       </div>
-                      <h4 className="font-serif font-bold text-base text-stone-900">
+                      <h4 className="font-serif font-bold text-lg text-stone-900">
                         {stop.siteName}
                       </h4>
-                      <p className="text-xs text-stone-600 leading-relaxed">
+                      <p className="text-sm text-stone-600 leading-relaxed">
                         {stop.description}
                       </p>
                     </div>
 
-                    <div className="pt-3 border-t border-stone-200/60 text-[11px] text-amber-900 font-semibold">
+                    <div className="pt-3 border-t border-stone-200/60 text-xs sm:text-[13px] text-amber-900 font-semibold">
                       💡 {stop.ticketTip}
                     </div>
                   </div>
@@ -99,13 +109,13 @@ export default function HanhTrinhPage() {
               </div>
             </div>
 
-            {/* Tips & Recommendations */}
-            <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 text-xs text-stone-700 space-y-2">
+            {/* Tips & Recommendations — mỗi chấm 1 dòng rõ ràng */}
+            <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 text-sm text-stone-700 space-y-2.5">
               <div className="font-bold text-stone-900 flex items-center gap-1.5">
                 <Sparkles className="w-4 h-4 text-amber-700" />
                 Mẹo tham quan hữu ích:
               </div>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 list-disc list-inside text-stone-600">
+              <ul className="space-y-1.5 list-disc list-inside text-stone-700 leading-relaxed">
                 {journey.tips.map((tip, tIdx) => (
                   <li key={tIdx}>{tip}</li>
                 ))}

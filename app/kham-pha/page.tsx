@@ -43,18 +43,38 @@ export default function KhamPhaPage() {
   };
 
   return (
-    <div className="space-y-16 py-12">
+    <div className="space-y-16 py-12 overflow-x-clip">
       {/* Page Header */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-3xl mx-auto space-y-4">
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <img
+          src="/images/may-ngu-sac/m3-cam-nhat.png"
+          alt=""
+          className="hidden md:block absolute -top-4 left-4 lg:left-10 w-32 lg:w-36 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <img
+          src="/images/may-ngu-sac/m1-nga.png"
+          alt=""
+          className="hidden lg:block absolute top-16 left-28 w-20 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+        />
+        <img
+          src="/images/may-ngu-sac/m2-hong.png"
+          alt=""
+          className="hidden md:block absolute -top-2 right-6 lg:right-14 w-28 lg:w-32 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+        />
+        <img
+          src="/images/may-ngu-sac/m2-xanh-ngoc.png"
+          alt=""
+          className="hidden lg:block absolute top-16 right-32 w-20 opacity-75 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <div className="text-center max-w-4xl mx-auto space-y-4 relative z-10">
+          <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
             <Compass className="w-4 h-4 text-amber-700" />
             Khám Phá Di Sản Huế
           </span>
           <h1 className="font-serif font-black text-3xl sm:text-5xl text-stone-900 tracking-tight">
             Quần Thể Di Tích Cố Đô Huế
           </h1>
-          <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
+          <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-3xl mx-auto">
             Kinh đô của vương triều nhà Nguyễn (1802–1945), nơi hội tụ 14 công trình di sản văn hóa thế giới được UNESCO công nhận với quy hoạch phong thủy đỉnh cao và kiến trúc hoàng gia tráng lệ.
           </p>
         </div>
@@ -87,7 +107,7 @@ export default function KhamPhaPage() {
               <button
                 key={cat.id}
                 onClick={() => setCategoryFilter(cat.id)}
-                className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
+                className={`px-4 py-2 rounded-xl text-sm font-bold transition-all ${
                   categoryFilter === cat.id
                     ? "bg-red-950 text-amber-300 shadow ring-1 ring-amber-500"
                     : "bg-stone-100 text-stone-600 hover:bg-stone-200"
@@ -128,26 +148,26 @@ export default function KhamPhaPage() {
                 </span>
 
                 <div className="absolute bottom-3 left-4 right-4 text-white">
-                  <h3 className="font-serif font-bold text-lg text-amber-100">
+                  <h3 className="font-serif font-bold text-xl text-amber-100">
                     {site.name}
                   </h3>
-                  <p className="text-[11px] text-stone-300 italic">{site.englishName}</p>
+                  <p className="text-xs text-stone-200 italic">{site.englishName}</p>
                 </div>
               </div>
 
               {/* Card Body */}
               <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
-                <div className="space-y-2.5 text-xs text-stone-600">
-                  <div className="flex items-start gap-1.5 text-stone-500">
-                    <MapPin className="w-3.5 h-3.5 text-red-700 flex-shrink-0 mt-0.5" />
+                <div className="space-y-3 text-sm text-stone-600">
+                  <div className="flex items-start gap-1.5 text-stone-500 text-[13px]">
+                    <MapPin className="w-4 h-4 text-red-700 flex-shrink-0 mt-0.5" />
                     <span className="line-clamp-1">{site.address}</span>
                   </div>
 
-                  <p className="line-clamp-3 text-stone-600 leading-relaxed">
+                  <p className="line-clamp-3 text-stone-600 leading-relaxed text-[14.5px]">
                     {site.shortDesc}
                   </p>
 
-                  <div className="bg-amber-50/70 p-2.5 rounded-xl border border-amber-200/60 flex items-center justify-between text-[11px]">
+                  <div className="bg-amber-50/70 p-3 rounded-xl border border-amber-200/60 flex items-center justify-between text-xs">
                     <span className="text-stone-600">Mở cửa hè: {site.summerHours}</span>
                     {site.mapUrl && (
                       <a
@@ -156,7 +176,7 @@ export default function KhamPhaPage() {
                         rel="noreferrer"
                         className="text-amber-800 font-bold hover:underline flex items-center gap-0.5"
                       >
-                        Bản đồ <ExternalLink className="w-3 h-3" />
+                        Bản đồ <ExternalLink className="w-3.5 h-3.5" />
                       </a>
                     )}
                   </div>
@@ -166,16 +186,16 @@ export default function KhamPhaPage() {
                   <button
                     type="button"
                     onClick={() => setSelectedSite(site)}
-                    className="flex-1 py-2.5 rounded-xl border border-stone-300 hover:bg-stone-100 text-stone-800 font-bold text-xs transition-colors"
+                    className="flex-1 py-2.5 rounded-xl border border-stone-300 hover:bg-stone-100 text-stone-800 font-bold text-sm transition-colors"
                   >
                     Xem chi tiết
                   </button>
                   <button
                     type="button"
                     onClick={() => handleBookNow(site)}
-                    className="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-red-900 to-amber-700 hover:from-red-800 hover:to-amber-600 text-white font-bold text-xs shadow transition-all flex items-center justify-center gap-1.5"
+                    className="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-red-900 to-amber-700 hover:from-red-800 hover:to-amber-600 text-white font-bold text-sm shadow transition-all flex items-center justify-center gap-1.5"
                   >
-                    <Ticket className="w-3.5 h-3.5 text-amber-300" />
+                    <Ticket className="w-4 h-4 text-amber-300" />
                     <span>Đặt vé điểm này</span>
                   </button>
                 </div>
@@ -186,15 +206,25 @@ export default function KhamPhaPage() {
       </section>
 
       {/* Official Price Tables Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="text-center max-w-2xl mx-auto space-y-2">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 relative">
+        <img
+          src="/images/kham-su/may-kham-su-2.png"
+          alt=""
+          className="hidden md:block absolute -top-8 left-4 w-28 opacity-75 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <img
+          src="/images/may-ngu-sac/m3-nga.png"
+          alt=""
+          className="hidden md:block absolute -top-6 right-6 w-28 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+        />
+        <div className="text-center max-w-2xl mx-auto space-y-2 relative z-10">
           <span className="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
             Bảng Giá Vé Niêm Yết
           </span>
           <h2 className="font-serif font-black text-2xl sm:text-3xl text-stone-900">
             Bảng Giá Vé Tham Quan Chính Thức
           </h2>
-          <p className="text-xs sm:text-sm text-stone-500">
+          <p className="text-sm sm:text-base text-stone-500">
             Áp dụng cho du khách tham quan Quần thể Di tích Cố đô Huế theo quy định nhà nước.
           </p>
         </div>
@@ -202,12 +232,12 @@ export default function KhamPhaPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Table 1: Đơn Điểm */}
           <div className="bg-white rounded-3xl p-6 shadow-xl border border-amber-200/80 space-y-4">
-            <h3 className="font-serif font-bold text-base sm:text-lg text-red-950 border-b border-stone-200 pb-2 flex items-center justify-between">
+            <h3 className="font-serif font-bold text-lg text-red-950 border-b border-stone-200 pb-2 flex items-center justify-between">
               <span>1. Bảng giá vé tham quan đơn điểm</span>
               <span className="text-xs font-sans text-stone-500 font-normal">13 Di tích thu phí</span>
             </h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-left text-xs border-collapse">
+              <table className="w-full text-left text-sm border-collapse">
                 <thead>
                   <tr className="border-b-2 border-stone-200 text-stone-500">
                     <th className="py-2.5 px-2">STT</th>
@@ -246,12 +276,12 @@ export default function KhamPhaPage() {
 
           {/* Table 2: Tuyến */}
           <div className="bg-white rounded-3xl p-6 shadow-xl border border-amber-200/80 space-y-4">
-            <h3 className="font-serif font-bold text-base sm:text-lg text-red-950 border-b border-stone-200 pb-2 flex items-center justify-between">
+            <h3 className="font-serif font-bold text-lg text-red-950 border-b border-stone-200 pb-2 flex items-center justify-between">
               <span>2. Bảng giá vé tham quan theo tuyến</span>
               <span className="text-xs font-sans text-stone-500 font-normal">8 Tuyến liên thông</span>
             </h3>
             <div className="overflow-x-auto">
-              <table className="w-full text-left text-xs border-collapse">
+              <table className="w-full text-left text-sm border-collapse">
                 <thead>
                   <tr className="border-b-2 border-stone-200 text-stone-500">
                     <th className="py-2.5 px-2">STT</th>
