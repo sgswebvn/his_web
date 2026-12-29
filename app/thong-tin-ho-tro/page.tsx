@@ -211,9 +211,9 @@ export default function ThongTinHoTroPage() {
       {/* Opening Hours & 10 Regulations */}
       <div className="bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-amber-200/80 space-y-8 relative">
         <img
-          src="/images/kham-su/may-kham-su-2.png"
+          src="/images/may-ngu-sac/m4-cam-nhat.png"
           alt=""
-          className="hidden md:block absolute -top-10 -right-6 w-28 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-10 -right-6 w-32 opacity-65 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <div>
           <span className="text-xs font-bold text-amber-800 uppercase tracking-widest">

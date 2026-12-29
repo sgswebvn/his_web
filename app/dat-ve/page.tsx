@@ -64,9 +64,9 @@ export default function DatVePage({
       {/* Visiting Regulations & Times */}
       <div className="bg-amber-50/70 border border-amber-200 rounded-3xl p-8 space-y-6 relative">
         <img
-          src="/images/kham-su/may-kham-su-1.png"
+          src="/images/may-ngu-sac/m4-cam-nhat.png"
           alt=""
-          className="hidden md:block absolute -top-10 -right-8 w-28 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-10 -right-8 w-32 opacity-65 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <div className="flex items-center gap-2">
           <Clock className="w-5 h-5 text-amber-800" />

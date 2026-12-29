@@ -128,14 +128,14 @@ export default function HomePage() {
       {/* 2. GIỚI THIỆU DI SẢN HUẾ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/images/kham-su/may-kham-su-1.png"
+          src="/images/may-ngu-sac/m3-cam-nhat.png"
           alt=""
-          className="absolute -top-12 -right-6 xl:-right-12 w-36 sm:w-44 opacity-85 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-md z-10"
+          className="absolute -top-10 -right-6 xl:-right-12 w-36 sm:w-44 opacity-65 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm z-10"
         />
         <img
-          src="/images/kham-su/may-kham-su-2.png"
+          src="/images/may-ngu-sac/m2-hong.png"
           alt=""
-          className="absolute -bottom-10 -left-6 xl:-left-12 w-32 sm:w-40 opacity-80 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-md z-10"
+          className="absolute -bottom-8 -left-6 xl:-left-12 w-28 sm:w-36 opacity-60 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm z-10"
         />
         <div className="bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-amber-200/70 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6">

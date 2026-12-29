@@ -208,9 +208,9 @@ export default function KhamPhaPage() {
       {/* Official Price Tables Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 relative">
         <img
-          src="/images/kham-su/may-kham-su-2.png"
+          src="/images/may-ngu-sac/m4-cam-nhat.png"
           alt=""
-          className="hidden md:block absolute -top-8 left-4 w-28 opacity-75 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-8 left-4 w-32 opacity-65 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <img
           src="/images/may-ngu-sac/m3-nga.png"

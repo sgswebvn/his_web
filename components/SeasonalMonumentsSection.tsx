@@ -438,7 +438,7 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
         {/* 3. BOTTOM WAVE LAYER (Dải sóng nước khảm sành sứ chân trang gọn nhẹ) */}
         <div className="relative z-0 w-full overflow-hidden pointer-events-none -mb-1 flex-shrink-0">
           <img
-            src="/images/kham-su/song-nuoc-net.png"
+            src="/images/kham-su/song-2.png"
             alt=""
             className="w-full h-auto block object-cover object-top max-h-[clamp(40px,8vh,92px)] opacity-95"
           />
