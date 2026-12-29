@@ -52,16 +52,16 @@ export default function HomePage() {
 
       {/* 1.1 INTRO HERITAGE HIGHLIGHT (ĐƯA XUỐNG DƯỚI BANNER) */}
       <section id="gioi-thieu" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 pt-4 relative">
-        {/* Mây Ngũ Sắc Khảm Sành Sứ trang trí hai bên */}
+        {/* Mây Khảm Sành Sứ trang trí hai bên */}
         <img
-          src="/images/may-ngu-sac/m6-tim-hong.png"
+          src="/images/kham-su/may-5.png"
           alt=""
-          className="absolute -top-6 -left-10 xl:-left-20 w-44 sm:w-56 opacity-45 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
+          className="absolute -top-4 -left-8 xl:-left-16 w-36 sm:w-44 opacity-80 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
         <img
-          src="/images/may-ngu-sac/m4-cam-nhat.png"
+          src="/images/kham-su/may-6.png"
           alt=""
-          className="absolute -bottom-6 -right-8 xl:-right-16 w-36 sm:w-44 opacity-45 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
+          className="absolute -bottom-6 -right-8 xl:-right-16 w-36 sm:w-44 opacity-80 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
         />
 
         {/* UNESCO Badge */}
@@ -128,14 +128,14 @@ export default function HomePage() {
       {/* 2. GIỚI THIỆU DI SẢN HUẾ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/images/may-ngu-sac/m3-cam-nhat.png"
+          src="/images/kham-su/may-1.png"
           alt=""
-          className="absolute -top-10 -right-6 xl:-right-12 w-36 sm:w-44 opacity-65 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm z-10"
+          className="absolute -top-10 -right-6 xl:-right-12 w-36 sm:w-44 opacity-85 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm z-10"
         />
         <img
-          src="/images/may-ngu-sac/m2-hong.png"
+          src="/images/kham-su/may-4.png"
           alt=""
-          className="absolute -bottom-8 -left-6 xl:-left-12 w-28 sm:w-36 opacity-60 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm z-10"
+          className="absolute -bottom-8 -left-6 xl:-left-12 w-32 sm:w-40 opacity-80 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm z-10"
         />
         <div className="bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-amber-200/70 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6">
@@ -268,16 +268,16 @@ export default function HomePage() {
 
       {/* 5. TOÀN BỘ 14 DI TÍCH VỚI BỘ LỌC CHI TIẾT */}
       <section id="di-tich" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 relative">
-        {/* Mây Ngũ Sắc trang trí */}
+        {/* Mây Khảm Sành Sứ trang trí */}
         <img
-          src="/images/may-ngu-sac/m6-tim.png"
+          src="/images/kham-su/may-3.png"
           alt=""
-          className="absolute -top-4 -left-12 xl:-left-20 w-48 opacity-35 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
+          className="absolute -top-6 -left-10 xl:-left-16 w-40 opacity-80 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
         <img
-          src="/images/may-ngu-sac/m5-nga.png"
+          src="/images/kham-su/may-5.png"
           alt=""
-          className="absolute top-12 -right-12 xl:-right-20 w-44 opacity-45 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
+          className="absolute top-10 -right-10 xl:-right-16 w-36 opacity-80 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
         />
 
         <div className="text-center max-w-5xl mx-auto space-y-3">
@@ -381,14 +381,14 @@ export default function HomePage() {
       {/* 5. KHÁM PHÁ GIÁ TRỊ VĂN HÓA */}
       <section id="gia-tri-van-hoa" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 relative">
         <img
-          src="/images/may-ngu-sac/m7-tim-do.png"
+          src="/images/kham-su/may-4.png"
           alt=""
-          className="absolute -top-8 -left-10 xl:-left-16 w-28 opacity-45 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
+          className="absolute -top-8 -left-10 xl:-left-16 w-32 opacity-80 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
         <img
-          src="/images/may-ngu-sac/m8-tim-xanh.png"
+          src="/images/kham-su/may-2.png"
           alt=""
-          className="absolute -top-6 -right-12 xl:-right-20 w-48 opacity-40 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
+          className="absolute -top-8 -right-10 xl:-right-16 w-40 opacity-80 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
         />
         <div className="text-center max-w-5xl mx-auto space-y-3">
           <span className="text-xs font-bold uppercase tracking-widest text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
@@ -440,9 +440,9 @@ export default function HomePage() {
       {/* 6. SỰ KIỆN RA MẮT BỘ NHẬN DIỆN MỚI: KHẢM SẮC CỐ ĐÔ */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/images/may-ngu-sac/m5-vang.png"
+          src="/images/kham-su/may-6.png"
           alt=""
-          className="absolute -top-10 -right-10 w-48 opacity-45 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
+          className="absolute -top-10 -right-10 w-40 opacity-80 pointer-events-none select-none animate-cloud-reverse hidden md:block drop-shadow-sm"
         />
         <div className="bg-gradient-to-br from-stone-950 via-red-950 to-stone-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl border border-amber-500/40 space-y-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-6">
@@ -547,9 +547,9 @@ export default function HomePage() {
       {/* 7. HERITAGE EXPLORATION BANNER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/images/may-ngu-sac/m6-tim-hong.png"
+          src="/images/kham-su/may-1.png"
           alt=""
-          className="absolute -top-12 -left-12 w-52 opacity-45 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
+          className="absolute -top-12 -left-10 w-40 opacity-80 pointer-events-none select-none animate-cloud-float hidden md:block drop-shadow-sm"
         />
         <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-red-950 via-stone-900 to-amber-950 text-white p-8 sm:p-12 shadow-2xl border border-amber-400/40 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="space-y-3 max-w-2xl text-center lg:text-left">

@@ -30,14 +30,14 @@ export default function ThongTinHoTroPage() {
       {/* Title */}
       <div className="text-center max-w-4xl mx-auto space-y-4 relative">
         <img
-          src="/images/may-ngu-sac/m3-cam-nhat.png"
+          src="/images/kham-su/may-3.png"
           alt=""
-          className="hidden md:block absolute -top-4 -left-24 lg:-left-32 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-6 -left-24 lg:-left-32 w-32 opacity-85 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <img
-          src="/images/may-ngu-sac/m2-hong.png"
+          src="/images/kham-su/may-5.png"
           alt=""
-          className="hidden md:block absolute -top-2 -right-20 lg:-right-28 w-28 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+          className="hidden md:block absolute -top-4 -right-20 lg:-right-28 w-32 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
         />
         <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
           <HelpCircle className="w-4 h-4 text-amber-700" />
@@ -211,9 +211,9 @@ export default function ThongTinHoTroPage() {
       {/* Opening Hours & 10 Regulations */}
       <div className="bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-amber-200/80 space-y-8 relative">
         <img
-          src="/images/may-ngu-sac/m4-cam-nhat.png"
+          src="/images/kham-su/may-1.png"
           alt=""
-          className="hidden md:block absolute -top-10 -right-6 w-32 opacity-65 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-10 -right-6 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <div>
           <span className="text-xs font-bold text-amber-800 uppercase tracking-widest">

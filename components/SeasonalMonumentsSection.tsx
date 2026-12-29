@@ -41,8 +41,8 @@ const SEASONS: SeasonData[] = [
     colorName: "Sắc Hồng Sen • Xuân Hoàng Cung",
     backgroundGradient:
       "linear-gradient(180deg, #60276F 0%, #8F4886 38%, #C16BA3 72%, #FECCB9 100%)",
-    leftCloud: "/images/may-ngu-sac/m6-tim-hong.png",
-    rightCloud: "/images/may-ngu-sac/m5-tim-hong.png",
+    leftCloud: "/images/kham-su/may-1.png",
+    rightCloud: "/images/kham-su/may-2.png",
     features: ["Ngọ Môn Uy Nghiêm", "Điện Thái Hòa", "Tử Cấm Thành", "Nhã Nhạc Cung Đình"],
     poeticVerse: "Mai vàng khoe sắc bờ thành cổ • Sắc xuân rạng ngời chốn hoàng cung"
   },
@@ -56,8 +56,8 @@ const SEASONS: SeasonData[] = [
     colorName: "Sắc Đỏ Son • Hạ Thâm Nghiêm",
     backgroundGradient:
       "linear-gradient(180deg, #60276F 0%, #752836 36%, #83291A 72%, #F5DDD3 100%)",
-    leftCloud: "/images/may-ngu-sac/m6-do.png",
-    rightCloud: "/images/may-ngu-sac/m5-do.png",
+    leftCloud: "/images/kham-su/may-4.png",
+    rightCloud: "/images/kham-su/may-5.png",
     features: ["Cửa Đại Hồng Môn", "Hồ Tân Nguyệt", "Đăng Đối Phong Thủy", "Rừng Thông Bạt Ngàn"],
     poeticVerse: "Gió hạ thông reo hồ tĩnh mặc • Đăng đối nghiêm trang thế núi sông"
   },
@@ -71,8 +71,8 @@ const SEASONS: SeasonData[] = [
     colorName: "Sắc Vàng Hoàng Kim • Thu Cố Đô",
     backgroundGradient:
       "linear-gradient(180deg, #60276F 0%, #985D36 38%, #E99F24 74%, #FBF0D9 100%)",
-    leftCloud: "/images/may-ngu-sac/m6-vang.png",
-    rightCloud: "/images/may-ngu-sac/m5-vang.png",
+    leftCloud: "/images/kham-su/may-3.png",
+    rightCloud: "/images/kham-su/may-6.png",
     features: ["Hồ Lưu Khiêm", "Minh Khiêm Đường", "Xung Khiêm Tạ", "Tâm Hồn Thi Sĩ"],
     poeticVerse: "Lá thu vàng rụng hồ Lưu Khiêm • Cung đàn xưa vọng khúc êm đềm"
   },
@@ -86,8 +86,8 @@ const SEASONS: SeasonData[] = [
     colorName: "Sắc Tím Sương Khói • Đông Cố Đô",
     backgroundGradient:
       "linear-gradient(180deg, #4B1D57 0%, #60276F 40%, #B16398 74%, #FECCB9 100%)",
-    leftCloud: "/images/may-ngu-sac/m6-tim.png",
-    rightCloud: "/images/may-ngu-sac/m5-nga.png",
+    leftCloud: "/images/kham-su/may-2.png",
+    rightCloud: "/images/kham-su/may-4.png",
     features: ["Cung Thiên Định", "Khảm Sành Sứ Độc Bản", "Cửu Long Ẩn Vân", "Giao Thoa Đông – Tây"],
     poeticVerse: "Sương giăng xứ Huế đông huyền ảo • Tinh hoa khảm sứ ánh vàng son"
   }
@@ -435,14 +435,8 @@ export default function SeasonalMonumentsSection({ onSelectSite }: SeasonalMonum
           </div>
         </div>
 
-        {/* 3. BOTTOM WAVE LAYER (Dải sóng nước khảm sành sứ chân trang gọn nhẹ) */}
-        <div className="relative z-0 w-full overflow-hidden pointer-events-none -mb-1 flex-shrink-0">
-          <img
-            src="/images/kham-su/song-2.png"
-            alt=""
-            className="w-full h-auto block object-cover object-top max-h-[clamp(40px,8vh,92px)] opacity-95"
-          />
-        </div>
+        {/* Khoảng thở nhẹ dưới đáy section (đã xóa dải sóng) */}
+        <div className="h-4 sm:h-6 flex-shrink-0" />
       </section>
     </div>
   );

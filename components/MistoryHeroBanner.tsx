@@ -8,9 +8,12 @@ export const MistoryHeroBanner: React.FC = () => {
   const [svgContent, setSvgContent] = useState<string>("");
 
   useEffect(() => {
-    // 1. Fetch animated SVG banner (Ngọ Môn Khảm Sành Sứ + Cô gái + Con công)
-    fetch("/images/mistory/mistory-hero-hue.svg")
-      .then((res) => res.text())
+    // 1. Fetch animated SVG banner (Ngọ Môn + Cô gái + Phượng Hoàng + Sóng & Mây khảm sành sứ)
+    fetch("/images/mistory/mistory-hero-hue.svg?v=3")
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.text();
+      })
       .then((data) => setSvgContent(data))
       .catch((err) => console.error("Could not load hero SVG:", err));
 
@@ -92,25 +95,18 @@ export const MistoryHeroBanner: React.FC = () => {
           background: "linear-gradient(180deg, #EA8F98 0%, #E87A90 35%, #00807C 80%, #004D4A 100%)"
         }}
       >
-        {/* Animated Vector SVG Graphic - Expansive full-screen hero matching mistory.vn */}
+        {/* Animated Vector SVG Graphic - Expansive full-screen hero */}
         <div className="absolute inset-0 w-full h-full flex items-center justify-center overflow-hidden">
           {svgContent ? (
             <div
-              className="w-full h-full flex items-center justify-center [&>svg]:w-full [&>svg]:h-full [&>svg]:object-cover animate-fade-in"
-              dangerouslySetInnerHTML={{
-                __html: svgContent.replace(
-                  /<svg\b([^>]*)>/i,
-                  '<svg $1 preserveAspectRatio="xMidYMid slice" class="home-hero-svg block w-full h-full">'
-                )
-              }}
+              className="w-full h-full flex items-center justify-center [&>svg]:w-full [&>svg]:h-full [&>svg]:block"
+              dangerouslySetInnerHTML={{ __html: svgContent }}
             />
           ) : (
-            /* Fallback while loading */
-            <object
-              type="image/svg+xml"
-              data="/images/mistory/mistory-hero-hue.svg"
+            <img
+              src="/images/mistory/mistory-hero-hue.svg?v=3"
+              alt="Cố đô Huế - Khảm Sắc Cố Đô"
               className="w-full h-full object-cover"
-              aria-label="Cố đô Huế - Mistory Animated Banner"
             />
           )}
         </div>

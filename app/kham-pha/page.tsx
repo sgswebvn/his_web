@@ -47,24 +47,14 @@ export default function KhamPhaPage() {
       {/* Page Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
-          src="/images/may-ngu-sac/m3-cam-nhat.png"
+          src="/images/kham-su/may-3.png"
           alt=""
-          className="hidden md:block absolute -top-4 left-4 lg:left-10 w-32 lg:w-36 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-6 left-4 lg:left-10 w-32 lg:w-36 opacity-85 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <img
-          src="/images/may-ngu-sac/m1-nga.png"
+          src="/images/kham-su/may-5.png"
           alt=""
-          className="hidden lg:block absolute top-16 left-28 w-20 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
-        />
-        <img
-          src="/images/may-ngu-sac/m2-hong.png"
-          alt=""
-          className="hidden md:block absolute -top-2 right-6 lg:right-14 w-28 lg:w-32 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
-        />
-        <img
-          src="/images/may-ngu-sac/m2-xanh-ngoc.png"
-          alt=""
-          className="hidden lg:block absolute top-16 right-32 w-20 opacity-75 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-4 right-6 lg:right-14 w-32 lg:w-36 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
         />
         <div className="text-center max-w-4xl mx-auto space-y-4 relative z-10">
           <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
@@ -208,14 +198,14 @@ export default function KhamPhaPage() {
       {/* Official Price Tables Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 relative">
         <img
-          src="/images/may-ngu-sac/m4-cam-nhat.png"
+          src="/images/kham-su/may-4.png"
           alt=""
-          className="hidden md:block absolute -top-8 left-4 w-32 opacity-65 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-8 left-4 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <img
-          src="/images/may-ngu-sac/m3-nga.png"
+          src="/images/kham-su/may-6.png"
           alt=""
-          className="hidden md:block absolute -top-6 right-6 w-28 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+          className="hidden md:block absolute -top-6 right-6 w-32 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
         />
         <div className="text-center max-w-2xl mx-auto space-y-2 relative z-10">
           <span className="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full">

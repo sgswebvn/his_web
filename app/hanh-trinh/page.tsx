@@ -21,14 +21,14 @@ export default function HanhTrinhPage() {
       {/* Page Title */}
       <div className="text-center max-w-5xl mx-auto space-y-4 relative">
         <img
-          src="/images/may-ngu-sac/m3-cam-nhat.png"
+          src="/images/kham-su/may-2.png"
           alt=""
-          className="hidden md:block absolute -top-4 -left-16 lg:-left-20 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-6 -left-16 lg:-left-20 w-32 opacity-85 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <img
-          src="/images/may-ngu-sac/m2-hong.png"
+          src="/images/kham-su/may-4.png"
           alt=""
-          className="hidden md:block absolute -top-2 -right-14 lg:-right-20 w-28 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+          className="hidden md:block absolute -top-4 -right-14 lg:-right-20 w-32 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
         />
         <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
           <Compass className="w-4 h-4 text-amber-700" />

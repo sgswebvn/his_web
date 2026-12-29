@@ -16,14 +16,14 @@ export default function DatVePage({
       {/* Page Title */}
       <div className="text-center max-w-3xl mx-auto space-y-3 relative">
         <img
-          src="/images/may-ngu-sac/m3-cam-nhat.png"
+          src="/images/kham-su/may-1.png"
           alt=""
-          className="hidden md:block absolute -top-6 -left-36 lg:-left-44 w-32 opacity-75 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-6 -left-36 lg:-left-44 w-32 opacity-85 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <img
-          src="/images/may-ngu-sac/m2-hong.png"
+          src="/images/kham-su/may-6.png"
           alt=""
-          className="hidden md:block absolute -top-2 -right-32 lg:-right-40 w-28 opacity-75 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+          className="hidden md:block absolute -top-4 -right-32 lg:-right-40 w-32 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
         />
         <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
           <Ticket className="w-3.5 h-3.5 text-amber-700" />
@@ -64,9 +64,9 @@ export default function DatVePage({
       {/* Visiting Regulations & Times */}
       <div className="bg-amber-50/70 border border-amber-200 rounded-3xl p-8 space-y-6 relative">
         <img
-          src="/images/may-ngu-sac/m4-cam-nhat.png"
+          src="/images/kham-su/may-5.png"
           alt=""
-          className="hidden md:block absolute -top-10 -right-8 w-32 opacity-65 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-10 -right-8 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <div className="flex items-center gap-2">
           <Clock className="w-5 h-5 text-amber-800" />
