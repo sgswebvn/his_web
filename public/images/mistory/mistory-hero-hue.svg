@@ -237,7 +237,7 @@
 
         
         <g id="may-giua-duoi-phai-2">
-            <image href="/images/may-ngu-sac/m3-cam-nhat.png" x="1235" y="458" width="145" height="110" opacity="0.94" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-hong.png" x="1175" y="495" width="102" height="90" opacity="0.94" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-nga.png" x="1322" y="502" width="94" height="74" opacity="0.95" preserveAspectRatio="xMidYMid meet" /></g>
+            <image href="/images/may-ngu-sac/m3-cam-nhat.png" x="1245" y="418" width="135" height="102" opacity="0.94" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-hong.png" x="1190" y="450" width="96" height="85" opacity="0.94" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-nga.png" x="1328" y="456" width="88" height="69" opacity="0.95" preserveAspectRatio="xMidYMid meet" /></g>
 
         
         <g id="may-giua-duoi-trai-1">
@@ -251,7 +251,7 @@
         <g id="may-top-phai">
             <image href="/images/may-ngu-sac/m3-nga.png" x="1372" y="228" width="128" height="98" opacity="0.93" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m2-xanh-ngoc.png" x="1312" y="264" width="92" height="82" opacity="0.93" preserveAspectRatio="xMidYMid meet" /><image href="/images/may-ngu-sac/m1-vang-nhat.png" x="1395" y="288" width="84" height="66" opacity="0.94" preserveAspectRatio="xMidYMid meet" /></g>
 
-        <g id="cung-dien-ngo-mon"><image href="/images/hero/ngo-mon-flat.png" x="286" y="360" width="940" height="529" preserveAspectRatio="xMidYMid meet" /></g><g id="song-2"><image href="/images/kham-su/song-nuoc-cuon.png" x="-44" y="835" width="1600" height="300" preserveAspectRatio="xMidYMin slice" /></g><g id="co-gai-hue"><image href="/images/hue-girl.png" x="95" y="535" width="225" height="394" preserveAspectRatio="xMidYMid meet" /></g><g id="song-5"><image href="/images/kham-su/song-nuoc-net.png" x="-44" y="910" width="1600" height="350" preserveAspectRatio="xMidYMin slice" /></g><defs>
+        <g id="cung-dien-ngo-mon"><image href="/images/hero/ngo-mon-flat.png" x="286" y="360" width="940" height="529" preserveAspectRatio="xMidYMid meet" /></g><g id="song-2"><image href="/images/kham-su/song-nuoc-cuon.png" x="-44" y="835" width="1600" height="300" preserveAspectRatio="xMidYMin slice" /></g><g id="co-gai-hue"><image href="/images/hue-girl.png" x="95" y="535" width="225" height="394" preserveAspectRatio="xMidYMid meet" /></g><g id="phuong-hoang-hue"><image href="/images/hero/phuong-kham-su.png" x="1164" y="520" width="282" height="406" preserveAspectRatio="xMidYMid meet" /></g><g id="song-5"><image href="/images/kham-su/song-nuoc-net.png" x="-44" y="910" width="1600" height="350" preserveAspectRatio="xMidYMin slice" /></g><defs>
             <linearGradient id="paint0_linear_3013_3911" x1="758.833" y1="-5.94138" x2="758.833" y2="957.843" gradientUnits="userSpaceOnUse">
                 <stop stop-color="#EF3578" />
                 <stop offset="0.7" stop-color="#E2EDB9" />
