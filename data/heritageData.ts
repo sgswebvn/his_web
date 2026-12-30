@@ -568,7 +568,7 @@ export const TOUR_JOURNEYS: TourJourney[] = [
         time: "Điểm 2",
         siteName: "Lăng Khải Định",
         description: "Chiêm ngưỡng công trình có sự kết hợp giữa kiến trúc phương Đông và phương Tây. Đặc biệt, cung Thiên Định gây ấn tượng với nghệ thuật trang trí khảm sành sứ, thủy tinh nhiều màu sắc.",
-        ticketTip: "Gợi ý vé: Vé tham quan từng điểm hoặc loại vé kết hợp nếu có áp dụng."
+        ticketTip: "Gợi ý vé: Trang phục thăm quan lịch sự."
       }
     ],
     tips: []
