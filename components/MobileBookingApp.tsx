@@ -393,33 +393,45 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
         </main>
       ) : (
         /* MOBILE FIRST BOOKING FORM */
-        <main className="p-4 space-y-4">
-          {/* Welcome Banner */}
-          <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-stone-900 via-red-950 to-stone-950 text-white p-4 shadow-lg border border-amber-500/30">
-            <div className="relative z-10 space-y-1">
-              <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider bg-amber-500 text-stone-950 px-2 py-0.5 rounded-full">
-                <Sparkles className="w-3 h-3" />
+        <main className="p-4 space-y-4 overflow-x-clip">
+          {/* Welcome Banner — Tím Cố Đô + Mây & Sóng Khảm Sành Sứ */}
+          <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-[#312048] via-[#60276F] to-[#4B1D57] text-white p-4 pb-5 shadow-lg border border-[#FECCB9]/35">
+            {/* Mây khảm sành sứ góc phải trên */}
+            <img
+              src="/images/kham-su/may-2.png"
+              alt=""
+              className="absolute -top-2 -right-3 w-24 opacity-95 pointer-events-none select-none drop-shadow-md z-10"
+            />
+            <div className="relative z-10 space-y-1.5 pr-16">
+              <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider bg-[#FECCB9] text-[#312048] px-2.5 py-0.5 rounded-full shadow-xs">
+                <Sparkles className="w-3 h-3 text-[#60276F]" />
                 Cổng Đặt Vé Trực Tuyến
               </span>
-              <h1 className="font-serif font-bold text-lg text-amber-100">
+              <h1 className="font-serif font-bold text-lg text-[#FDF8F2] leading-snug">
                 Khám Phá Di Sản Cố Đô Huế
               </h1>
-              <p className="text-[11px] text-stone-300 leading-snug">
+              <p className="text-[11px] text-[#FECCB9]/90 leading-relaxed">
                 Đặt vé nhanh chóng một chạm, nhận ngay vé điện tử QR Code quét qua cổng không cần xếp hàng.
               </p>
             </div>
             {/* Background image fade */}
             <div
-              className="absolute inset-0 opacity-20 bg-cover bg-center"
+              className="absolute inset-0 opacity-15 bg-cover bg-center"
               style={{ backgroundImage: `url('/images/hue/dai-noi/img_0566.jpg')` }}
+            />
+            {/* Dải sóng khảm sành sứ nhẹ dưới chân banner */}
+            <img
+              src="/images/kham-su/song-2.webp"
+              alt=""
+              className="absolute -bottom-2 inset-x-0 w-full h-9 object-cover opacity-35 pointer-events-none select-none"
             />
           </div>
 
           {/* Step 1: Chọn Loại Vé (Đơn điểm vs Tuyến) */}
-          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-200/80 space-y-3">
-            <div className="flex items-center justify-between">
+          <div className="relative overflow-hidden bg-white rounded-2xl p-4 shadow-sm border border-[#60276F]/15 space-y-3">
+            <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2">
-                <div className="w-6 h-6 rounded-full bg-red-900 text-amber-200 font-bold text-xs flex items-center justify-center">
+                <div className="w-6 h-6 rounded-full bg-[#60276F] text-[#FECCB9] font-bold text-xs flex items-center justify-center flex-shrink-0">
                   1
                 </div>
                 <h2 className="font-serif font-bold text-sm text-stone-900">
@@ -429,22 +441,22 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
               <button
                 type="button"
                 onClick={() => setShowRulesModal(true)}
-                className="text-[11px] text-amber-700 hover:text-amber-900 font-semibold flex items-center gap-1"
+                className="text-[11px] text-[#60276F] hover:text-[#4B1D57] font-semibold flex items-center gap-1 flex-shrink-0"
               >
                 <HelpCircle className="w-3.5 h-3.5" />
-                Nội quy & Giờ mở cửa
+                Nội quy
               </button>
             </div>
 
             {/* Segmented Control */}
-            <div className="grid grid-cols-2 p-1 bg-stone-100 rounded-xl gap-1 text-xs font-semibold">
+            <div className="grid grid-cols-2 p-1 bg-[#60276F]/[0.07] rounded-xl gap-1 text-xs font-semibold">
               <button
                 type="button"
                 onClick={() => setTicketMode("single")}
                 className={`py-2 rounded-lg transition-all ${
                   ticketMode === "single"
-                    ? "bg-white text-red-950 shadow-sm font-bold"
-                    : "text-stone-500 hover:text-stone-900"
+                    ? "bg-white text-[#60276F] shadow-sm font-bold"
+                    : "text-stone-600 hover:text-[#60276F]"
                 }`}
               >
                 Vé Đơn Điểm (14 Di tích)
@@ -454,8 +466,8 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                 onClick={() => setTicketMode("route")}
                 className={`py-2 rounded-lg transition-all ${
                   ticketMode === "route"
-                    ? "bg-white text-red-950 shadow-sm font-bold"
-                    : "text-stone-500 hover:text-stone-900"
+                    ? "bg-white text-[#60276F] shadow-sm font-bold"
+                    : "text-stone-600 hover:text-[#60276F]"
                 }`}
               >
                 Vé Tuyến (Tiết kiệm)
@@ -478,7 +490,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                         onClick={() => setSelectedSiteId(site.id)}
                         className={`flex-shrink-0 w-36 rounded-xl border p-2 text-left transition-all snap-start ${
                           isSelected
-                            ? "border-amber-600 bg-amber-50/80 shadow ring-1 ring-amber-600"
+                            ? "border-[#60276F] bg-[#60276F]/[0.05] shadow ring-1 ring-[#60276F]"
                             : "border-stone-200 bg-white hover:bg-stone-50"
                         }`}
                       >
@@ -497,7 +509,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                         <div className="font-bold text-xs text-stone-900 line-clamp-1">
                           {site.name}
                         </div>
-                        <div className="text-[11px] text-red-900 font-semibold mt-0.5">
+                        <div className="text-[11px] text-[#60276F] font-semibold mt-0.5">
                           {site.priceAdult > 0 ? `${site.priceAdult.toLocaleString("vi-VN")} đ` : "Miễn phí"}
                         </div>
                       </button>
@@ -506,7 +518,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                 </div>
 
                 {/* Selected Monument Spotlight Card */}
-                <div className="bg-amber-50/50 rounded-xl p-3 border border-amber-200/60 flex items-start gap-3">
+                <div className="bg-[#60276F]/[0.04] rounded-xl p-3 border border-[#60276F]/15 flex items-start gap-3">
                   <img
                     src={currentSite.thumbnail}
                     alt={currentSite.name}
@@ -515,7 +527,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                   <div className="space-y-1 text-xs">
                     <div className="font-serif font-bold text-stone-900">{currentSite.name}</div>
                     <div className="flex items-center gap-1 text-[11px] text-stone-500">
-                      <MapPin className="w-3 h-3 text-red-700 flex-shrink-0" />
+                      <MapPin className="w-3 h-3 text-[#60276F] flex-shrink-0" />
                       <span className="line-clamp-1">{currentSite.address}</span>
                     </div>
                     <div className="text-[11px] text-stone-600 line-clamp-2">
@@ -540,7 +552,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                         onClick={() => setSelectedRouteId(route.id)}
                         className={`w-full p-3 rounded-xl border text-left transition-all ${
                           isSelected
-                            ? "border-amber-600 bg-amber-50/80 shadow ring-1 ring-amber-600"
+                            ? "border-[#60276F] bg-[#60276F]/[0.05] shadow ring-1 ring-[#60276F]"
                             : "border-stone-200 bg-white hover:bg-stone-50"
                         }`}
                       >
@@ -552,7 +564,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                             </div>
                           </div>
                           {route.saving && (
-                            <span className="flex-shrink-0 bg-red-100 text-red-800 text-[10px] font-bold px-2 py-0.5 rounded-full">
+                            <span className="flex-shrink-0 bg-[#60276F]/10 text-[#60276F] text-[10px] font-bold px-2 py-0.5 rounded-full">
                               {route.saving}
                             </span>
                           )}
@@ -560,7 +572,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                         <div className="flex items-center gap-3 mt-2 pt-2 border-t border-stone-100 text-xs">
                           <div>
                             <span className="text-stone-400 text-[10px]">Người lớn: </span>
-                            <span className="font-bold text-red-900">
+                            <span className="font-bold text-[#60276F]">
                               {route.priceAdult.toLocaleString("vi-VN")} đ
                             </span>
                           </div>
@@ -580,9 +592,14 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
           </div>
 
           {/* Step 2: Chọn Ngày & Khung Giờ Tham Quan (với Thời Tiết) */}
-          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-200/80 space-y-3">
-            <div className="flex items-center gap-2">
-              <div className="w-6 h-6 rounded-full bg-red-900 text-amber-200 font-bold text-xs flex items-center justify-center">
+          <div className="relative overflow-hidden bg-white rounded-2xl p-4 shadow-sm border border-[#60276F]/15 space-y-3">
+            <img
+              src="/images/kham-su/may-3.png"
+              alt=""
+              className="absolute -top-2 -right-3 w-20 opacity-85 pointer-events-none select-none drop-shadow-xs"
+            />
+            <div className="flex items-center gap-2 relative z-10">
+              <div className="w-6 h-6 rounded-full bg-[#60276F] text-[#FECCB9] font-bold text-xs flex items-center justify-center">
                 2
               </div>
               <h2 className="font-serif font-bold text-sm text-stone-900">
@@ -639,9 +656,14 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
           </div>
 
           {/* Step 3: Chọn Số Lượng Vé */}
-          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-200/80 space-y-3">
-            <div className="flex items-center gap-2">
-              <div className="w-6 h-6 rounded-full bg-red-900 text-amber-200 font-bold text-xs flex items-center justify-center">
+          <div className="relative overflow-hidden bg-white rounded-2xl p-4 shadow-sm border border-[#60276F]/15 space-y-3">
+            <img
+              src="/images/kham-su/may-5.png"
+              alt=""
+              className="absolute -top-2 -right-3 w-20 opacity-85 pointer-events-none select-none drop-shadow-xs"
+            />
+            <div className="flex items-center gap-2 relative z-10">
+              <div className="w-6 h-6 rounded-full bg-[#60276F] text-[#FECCB9] font-bold text-xs flex items-center justify-center">
                 3
               </div>
               <h2 className="font-serif font-bold text-sm text-stone-900">
@@ -653,7 +675,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
             <div className="flex items-center justify-between p-3 rounded-xl bg-stone-50 border border-stone-100">
               <div>
                 <div className="font-bold text-xs text-stone-900">Người lớn</div>
-                <div className="text-[11px] text-red-900 font-semibold">
+                <div className="text-[11px] text-[#60276F] font-semibold">
                   {adultUnitPrice > 0 ? `${adultUnitPrice.toLocaleString("vi-VN")} đ / vé` : "Miễn phí"}
                 </div>
               </div>
@@ -671,7 +693,7 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                 <button
                   type="button"
                   onClick={() => setAdultCount((prev) => prev + 1)}
-                  className="w-8 h-8 rounded-lg bg-red-900 text-amber-100 font-bold flex items-center justify-center active:scale-95 shadow-sm"
+                  className="w-8 h-8 rounded-lg bg-[#60276F] text-[#FECCB9] font-bold flex items-center justify-center active:scale-95 shadow-sm"
                 >
                   +
                 </button>
@@ -700,14 +722,14 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
                 <button
                   type="button"
                   onClick={() => setChildCount((prev) => prev + 1)}
-                  className="w-8 h-8 rounded-lg bg-red-900 text-amber-100 font-bold flex items-center justify-center active:scale-95 shadow-sm"
+                  className="w-8 h-8 rounded-lg bg-[#60276F] text-[#FECCB9] font-bold flex items-center justify-center active:scale-95 shadow-sm"
                 >
                   +
                 </button>
               </div>
             </div>
 
-            <div className="text-[11px] text-stone-500 italic bg-amber-50/50 p-2 rounded-lg border border-amber-200/50">
+            <div className="text-[11px] text-stone-600 italic bg-[#60276F]/[0.04] p-2.5 rounded-lg border border-[#60276F]/15">
               * Trẻ em dưới 7 tuổi hoặc chiều cao dưới 1.2m được hoàn toàn miễn phí vé vào cổng.
             </div>
             {formErrors.count && (
@@ -716,9 +738,14 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
           </div>
 
           {/* Step 4: Thông Tin Người Đặt Vé */}
-          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-200/80 space-y-3">
-            <div className="flex items-center gap-2">
-              <div className="w-6 h-6 rounded-full bg-red-900 text-amber-200 font-bold text-xs flex items-center justify-center">
+          <div className="relative overflow-hidden bg-white rounded-2xl p-4 shadow-sm border border-[#60276F]/15 space-y-3">
+            <img
+              src="/images/kham-su/may-4.png"
+              alt=""
+              className="absolute -top-2 -right-3 w-20 opacity-85 pointer-events-none select-none drop-shadow-xs"
+            />
+            <div className="flex items-center gap-2 relative z-10">
+              <div className="w-6 h-6 rounded-full bg-[#60276F] text-[#FECCB9] font-bold text-xs flex items-center justify-center">
                 4
               </div>
               <h2 className="font-serif font-bold text-sm text-stone-900">
@@ -790,13 +817,13 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
 
       {/* Floating Bottom Sticky Bar - Optimized for 1-hand thumb tap */}
       {!completedOrder && (
-        <div className="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-amber-300/80 p-3 shadow-2xl z-40">
+        <div className="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-[#60276F]/20 p-3 shadow-2xl z-40">
           <div className="max-w-md mx-auto flex items-center justify-between gap-3">
             <div>
               <div className="text-[10px] text-stone-500 uppercase tracking-wider font-semibold">
                 Tổng thanh toán:
               </div>
-              <div className="font-serif font-black text-lg text-red-900 leading-tight">
+              <div className="font-serif font-black text-lg text-[#60276F] leading-tight">
                 {totalAmount > 0 ? `${totalAmount.toLocaleString("vi-VN")} đ` : "Miễn phí"}
               </div>
             </div>
@@ -804,9 +831,9 @@ export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
             <button
               type="button"
               onClick={handleStartPayment}
-              className="flex-1 py-3 px-4 rounded-xl bg-gradient-to-r from-red-900 via-amber-700 to-red-950 hover:from-red-800 hover:to-red-900 text-white font-bold text-xs tracking-wide shadow-lg shadow-amber-900/20 active:scale-95 transition-all flex items-center justify-center gap-1.5"
+              className="flex-1 py-3 px-4 rounded-xl bg-gradient-to-r from-[#60276F] via-[#7A328B] to-[#4B1D57] hover:from-[#723082] hover:to-[#60276F] text-white font-bold text-xs tracking-wide shadow-lg shadow-[#60276F]/25 active:scale-95 transition-all flex items-center justify-center gap-1.5"
             >
-              <Ticket className="w-4 h-4 text-amber-300" />
+              <Ticket className="w-4 h-4 text-[#FECCB9]" />
               <span>Xác nhận đặt vé</span>
               <ChevronRight className="w-4 h-4" />
             </button>
