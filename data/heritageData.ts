@@ -662,15 +662,15 @@ export const CULTURAL_VALUES = [
     title: "Kiến trúc Cung đình uy nghi",
     subtitle: "Trật tự và thẩm mỹ vương triều",
     quote: "Từ những cổng thành uy nghi, cung điện bề thế đến các công trình có mái ngói lưu ly đặc trưng, mỗi kiến trúc đều phản ánh quan niệm thẩm mỹ và trật tự của triều đại phong kiến cuối cùng tại Việt Nam.",
-    desc: "Quy hoạch phong thủy đỉnh cao dựa trên thuật phong thủy phương Đông: lấy sông Hương làm minh đường, núi Ngự Bình làm tiền án, cồn Hến và cồn Dã Viên làm tả thanh long hữu bạch hổ, tạo nên bố cục kinh đô bất hủ.",
+    desc: "",
     image: "/images/hue/dai-noi/img_0595.png"
   },
   {
     id: "kham-sanh-su",
-    title: "Nghệ thuật Khảm Sành Sứ & Hoa Văn",
+    title: "Nghệ thuật Khảm Sành Sứ",
     subtitle: "Hồn cốt tinh xảo của mỹ thuật Huế",
     quote: "Khảm sành sứ là một nghệ thuật trang trí đặc sắc, sử dụng những mảnh sành, sứ và thủy tinh để tạo nên các hình tượng, hoa văn nhiều màu sắc trên kiến trúc. Những tác phẩm này góp phần tạo nên vẻ đẹp riêng cho nhiều công trình di sản Huế.",
-    desc: "Những mảnh chén đĩa sứ vỡ qua bàn tay tài hoa của các nghệ nhân cung đình đã hóa thân thành rồng mây bay lượn, phượng múa, hoa sen, bát bửu sống động trường tồn cùng mưa nắng miền Trung.",
+    desc: "",
     image: "/images/hue/lang-khai-dinh/img_0580.jpg"
   }
 ];

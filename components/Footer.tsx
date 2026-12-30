@@ -130,7 +130,7 @@ export const Footer: React.FC = () => {
                 <Phone className="w-4 h-4 text-[#F7C8D0] flex-shrink-0" />
                 <a
                   href={`tel:${COMPANY_INFO.hotline}`}
-                  className="font-bold text-[#FFF1D9] hover:text-[#F7C8D0] transition-colors"
+                  className="hover:text-[#F7C8D0] transition-colors"
                 >
                   {COMPANY_INFO.hotline}
                 </a>

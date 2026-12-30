@@ -184,9 +184,6 @@ export default function HomePage() {
                 <span className="text-[10px] uppercase font-bold tracking-widest text-amber-300">
                   Kinh thành Huế
                 </span>
-                <div className="font-serif font-bold text-lg text-amber-100">
-                  Cổng Ngọ Môn & Điện Thái Hòa
-                </div>
               </div>
             </div>
           </div>
@@ -427,9 +424,11 @@ export default function HomePage() {
                 <blockquote className="font-sans not-italic font-medium text-[15px] sm:text-base text-stone-700 bg-amber-50/80 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
                   “{val.quote}”
                 </blockquote>
-                <p className="text-sm sm:text-[15px] text-stone-600 leading-relaxed">
-                  {val.desc}
-                </p>
+                {val.desc && (
+                  <p className="text-sm sm:text-[15px] text-stone-600 leading-relaxed">
+                    {val.desc}
+                  </p>
+                )}
               </div>
             </div>
           ))}

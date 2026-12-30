@@ -9,7 +9,7 @@ export const MistoryHeroBanner: React.FC = () => {
 
   useEffect(() => {
     // 1. Fetch animated SVG banner (Ngọ Môn + Cô gái + Phượng Hoàng + Sóng & Mây khảm sành sứ)
-    fetch("/images/mistory/mistory-hero-hue.svg?v=5")
+    fetch("/images/mistory/mistory-hero-hue.svg?v=8")
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.text();
@@ -100,7 +100,7 @@ export const MistoryHeroBanner: React.FC = () => {
             />
           ) : (
             <img
-              src="/images/mistory/mistory-hero-hue.svg?v=5"
+              src="/images/mistory/mistory-hero-hue.svg?v=8"
               alt="Cố đô Huế - Khảm Sắc Cố Đô"
               className="w-full h-full object-cover"
             />
