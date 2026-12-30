@@ -64,7 +64,7 @@ export default function KhamPhaPage() {
           <h1 className="font-serif font-black text-3xl sm:text-5xl text-stone-900 tracking-tight">
             Quần Thể Di Tích Cố Đô Huế
           </h1>
-          <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-[860px] mx-auto [text-wrap:balance]">
             Kinh đô của vương triều nhà Nguyễn (1802–1945), nơi hội tụ 14 công trình di sản văn hóa thế giới được UNESCO công nhận với quy hoạch phong thủy đỉnh cao và kiến trúc hoàng gia tráng lệ.
           </p>
         </div>
