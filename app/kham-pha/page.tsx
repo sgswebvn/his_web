@@ -49,12 +49,12 @@ export default function KhamPhaPage() {
         <img
           src="/images/kham-su/may-3.png"
           alt=""
-          className="hidden md:block absolute -top-6 left-4 lg:left-10 w-32 lg:w-36 opacity-85 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute top-0 left-4 lg:left-12 w-32 lg:w-36 opacity-85 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <img
           src="/images/kham-su/may-5.png"
           alt=""
-          className="hidden md:block absolute -top-4 right-6 lg:right-14 w-32 lg:w-36 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+          className="hidden md:block absolute top-0 right-4 lg:right-12 w-32 lg:w-36 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
         />
         <div className="text-center max-w-4xl mx-auto space-y-4 relative z-10">
           <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
@@ -64,7 +64,7 @@ export default function KhamPhaPage() {
           <h1 className="font-serif font-black text-3xl sm:text-[44px] leading-tight text-stone-900 tracking-tight">
             Quần Thể Di Tích Cố Đô Huế
           </h1>
-          <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-4xl mx-auto [text-wrap:pretty]">
+          <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-[740px] mx-auto [text-wrap:balance]">
             Quần thể di tích Cố đô Huế là kinh đô của triều đại nhà Nguyễn (1802–1945) và là di sản văn hóa thế giới đầu tiên của Việt Nam được UNESCO công nhận vào năm 1993.
           </p>
         </div>
