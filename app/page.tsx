@@ -33,13 +33,9 @@ import {
 export default function HomePage() {
   const router = useRouter();
   const [selectedSite, setSelectedSite] = useState<HeritageSite | null>(null);
-  const [categoryFilter, setCategoryFilter] = useState<string>("all");
   const [isPlayingVideo, setIsPlayingVideo] = useState<boolean>(false);
 
-  const filteredSites = HERITAGE_SITES.filter((site) => {
-    if (categoryFilter === "all") return true;
-    return site.category === categoryFilter;
-  });
+  const featuredSites = HERITAGE_SITES.slice(0, 6);
 
   const handleBookNow = (site: HeritageSite) => {
     router.push(`/dat-ve?site=${site.id}`);
@@ -260,7 +256,7 @@ export default function HomePage() {
       {/* 4. DI TÍCH TIÊU BIỂU THEO BỐN MÙA (CHUYỂN ĐỘNG SLIDER XUÂN - HẠ - THU - ĐÔNG) */}
       <SeasonalMonumentsSection onSelectSite={(site) => setSelectedSite(site)} />
 
-      {/* 5. TOÀN BỘ 14 DI TÍCH VỚI BỘ LỌC CHI TIẾT */}
+      {/* 5. 6 DI TÍCH NỔI BẬT */}
       <section id="di-tich" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 relative">
         {/* Mây Khảm Sành Sứ trang trí */}
         <img
@@ -279,38 +275,16 @@ export default function HomePage() {
             Quần Thể Di Tích
           </span>
           <h2 className="font-serif font-black text-2xl sm:text-3xl lg:text-[34px] text-stone-900 lg:whitespace-nowrap">
-            Khám Phá Toàn Bộ 14 Điểm Đến Di Tích Cố Đô
+            Khám Phá Di Tích Cố Đô Nổi Bật
           </h2>
           <p className="text-[15px] sm:text-base text-stone-600 max-w-3xl mx-auto leading-relaxed">
             Tìm hiểu chi tiết từng công trình lịch sử tráng lệ, từ Đại Nội uy nghiêm, hệ thống lăng tẩm hoàng gia đến các cung điện giao thoa văn hóa Đông – Tây.
           </p>
         </div>
 
-        {/* Filter Bar */}
-        <div className="flex flex-wrap items-center justify-center gap-2">
-          {[
-            { id: "all", label: "Tất cả (14 di tích)" },
-            { id: "hoang-cung", label: "Hoàng Cung & Kinh Thành" },
-            { id: "lang-tam", label: "Lăng Tẩm Các Vua" },
-            { id: "cung-dien", label: "Cung Điện Hoàng Gia" },
-            { id: "di-tich-khac", label: "Di Tích Lịch Sử Khác" }
-          ].map((cat) => (
-            <button
-              key={cat.id}
-              onClick={() => setCategoryFilter(cat.id)}
-              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${categoryFilter === cat.id
-                ? "bg-red-950 text-amber-300 shadow-md ring-2 ring-amber-500"
-                : "bg-white text-stone-600 hover:bg-stone-100 border border-stone-200"
-                }`}
-            >
-              {cat.label}
-            </button>
-          ))}
-        </div>
-
-        {/* Monument Cards Grid */}
+        {/* Monument Cards Grid (6 di tích nổi bật) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredSites.map((site) => (
+          {featuredSites.map((site) => (
             <div
               key={site.id}
               className="bg-white rounded-3xl overflow-hidden shadow-lg border border-amber-200/80 hover:shadow-2xl transition-all duration-300 flex flex-col group"
@@ -368,6 +342,16 @@ export default function HomePage() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="text-center pt-2">
+          <Link
+            href="/kham-pha"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-red-950 hover:bg-red-900 text-amber-100 font-bold text-xs uppercase tracking-wider shadow transition-colors"
+          >
+            <span>Xem toàn bộ 14 di tích</span>
+            <ChevronRight className="w-4 h-4" />
+          </Link>
         </div>
       </section>
 
@@ -510,7 +494,8 @@ export default function HomePage() {
                     </span>
                   </div>
                   <h4 className="font-serif font-bold text-lg text-amber-100 leading-snug">
-                    {ev.name}
+                    <span className="block">{ev.label}</span>
+                    <span className="block mt-1">{ev.name}</span>
                   </h4>
                   <div className="text-sm text-amber-300 font-semibold flex items-center gap-1.5">
                     <Calendar className="w-4 h-4 text-amber-400" />

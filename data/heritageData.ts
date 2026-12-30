@@ -627,19 +627,21 @@ export const BRAND_LAUNCH_EVENT = {
       "Đăng tải hình ảnh hoặc video check-in dưới phần bình luận của bài viết, kèm theo hashtag chính thức của chương trình.",
       "Mỗi người tham gia chỉ được gửi 01 bài dự thi/tuần trong thời gian diễn ra chương trình."
     ],
-    prize: "Mỗi tuần sẽ chọn 1 người chiến thắng, nhận: 1 hộp quà lưu niệm gồm 3 sản phẩm trong bộ quà tặng của bộ nhận diện thương hiệu mới."
+    prize: "Mỗi tuần sẽ chọn 1 người chiến thắng, nhận 1 hộp quà lưu niệm gồm 3 sản phẩm trong bộ quà tặng của bộ nhận diện thương hiệu mới."
   },
   offlineEvents: [
     {
       id: "event-1",
-      name: 'Sự kiện offline 1 – "Khám Phá Di Sản – Săn Dấu Đổi Quà"',
+      label: "Sự kiện offline 1",
+      name: '"Khám Phá Di Sản – Săn Dấu Đổi Quà"',
       time: "02/11 – 15/11/2026",
       location: "",
       description: ""
     },
     {
       id: "event-2",
-      name: 'Sự kiện offline 2 – "Chạm Di Sản, lưu khoảnh khắc"',
+      label: "Sự kiện offline 2",
+      name: '"Chạm Di Sản, lưu khoảnh khắc"',
       time: "16/11 – 29/11/2026",
       location: "",
       description: ""
