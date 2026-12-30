@@ -45,7 +45,7 @@ export interface TourJourney {
 }
 
 export const COMPANY_INFO = {
-  name: "Công ty TNHH Di sản Văn hóa Huế",
+  name: "Trung tâm Di sản Văn hóa Huế",
   brand: "Khảm Sắc Cố Đô",
   desktopSlogan: "Khám phá di sản",
   mobileSlogan: "Khảm sắc xưa – Họa sắc nay",
@@ -54,7 +54,7 @@ export const COMPANY_INFO = {
   address: "257 Đặng Tất, phường Hóa Châu, thành phố Huế, Việt Nam",
   facebook: "https://www.facebook.com/profile.php?id=61595452873372",
   tiktok: "https://www.tiktok.com",
-  aboutMission: "Công ty TNHH Di sản Văn hóa Huế hướng đến việc khai thác, quảng bá và phát huy các giá trị di sản văn hóa Huế thông qua các sản phẩm, dịch vụ và hoạt động truyền thông sáng tạo. Kết hợp giữa tinh hoa truyền thống, tư duy thiết kế hiện đại và công nghệ số, thương hiệu mong muốn đưa di sản đến gần hơn với cộng đồng, đặc biệt là thế hệ trẻ.",
+  aboutMission: "Trung tâm Di sản Văn hóa Huế hướng đến việc khai thác, quảng bá và phát huy các giá trị di sản văn hóa Huế thông qua các sản phẩm, dịch vụ và hoạt động truyền thông sáng tạo. Kết hợp giữa tinh hoa truyền thống, tư duy thiết kế hiện đại và công nghệ số, thương hiệu mong muốn đưa di sản đến gần hơn với cộng đồng, đặc biệt là thế hệ trẻ.",
   summerOpen: "06:30 – 17:30 (Đóng cửa ngừng đón khách: 18:30)",
   winterOpen: "07:00 – 17:00 (Đóng cửa ngừng đón khách: 18:00)",
   rules: [

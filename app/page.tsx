@@ -79,7 +79,7 @@ export default function HomePage() {
             </span>
           </h1>
           <p className="max-w-3xl mx-auto text-base sm:text-[17px] text-stone-600 font-normal leading-relaxed">
-            Hành trình trở về kinh đô vương triều Nguyễn, nơi tinh hoa kiến trúc phong thủy đỉnh cao giao hòa cùng nghệ thuật khảm sành sứ độc bản ngàn năm.
+            Hành trình trở về kinh đô triều Nguyễn, nơi tinh hoa kiến trúc phong thủy đỉnh cao giao hòa cùng nghệ thuật khảm sành sứ độc bản ngàn năm.
           </p>
         </div>
 
@@ -304,11 +304,10 @@ export default function HomePage() {
             <button
               key={cat.id}
               onClick={() => setCategoryFilter(cat.id)}
-              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
-                categoryFilter === cat.id
+              className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${categoryFilter === cat.id
                   ? "bg-red-950 text-amber-300 shadow-md ring-2 ring-amber-500"
                   : "bg-white text-stone-600 hover:bg-stone-100 border border-stone-200"
-              }`}
+                }`}
             >
               {cat.label}
             </button>
@@ -397,7 +396,7 @@ export default function HomePage() {
           <h2 className="font-serif font-black text-2xl sm:text-3xl lg:text-[34px] text-stone-900 lg:whitespace-nowrap">
             Kiến Trúc Cung Đình & Nghệ Thuật Khảm Sành Sứ
           </h2>
-          <p className="text-[15px] sm:text-base text-stone-600 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-[15px] sm:text-base text-stone-600 mx-auto leading-relaxed lg:whitespace-nowrap">
             Nơi hội tụ những giá trị thẩm mỹ, tư tưởng trật tự vương triều và bàn tay tài hoa của nghệ nhân xứ kinh kỳ.
           </p>
         </div>
