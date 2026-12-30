@@ -28,10 +28,22 @@ import {
   HelpCircle,
   PhoneCall,
   Sparkles,
-  Info
+  Info,
+  Menu,
+  X,
+  Home,
+  Compass,
+  Route
 } from "lucide-react";
 
-export const MobileBookingApp: React.FC = () => {
+interface MobileBookingAppProps {
+  onNavigatePortal?: (href: string) => void;
+}
+
+export const MobileBookingApp: React.FC<MobileBookingAppProps> = ({
+  onNavigatePortal
+}) => {
+  const [menuOpen, setMenuOpen] = useState<boolean>(false);
   // Booking state
   const [ticketMode, setTicketMode] = useState<"single" | "route">("single");
   const [selectedSiteId, setSelectedSiteId] = useState<string>("dai-noi");
@@ -160,27 +172,67 @@ export const MobileBookingApp: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#fbf7ee] text-stone-900 pb-28 select-none font-sans">
       {/* Mobile App Header */}
-      <header className="sticky top-0 z-30 bg-stone-900/95 backdrop-blur-md border-b border-amber-600/30 text-white px-4 py-3 shadow-md">
-        <div className="flex items-center justify-between">
-          <div className="flex flex-col">
-            <div className="font-serif font-black text-base text-amber-200 tracking-wider uppercase leading-tight">
-              {COMPANY_INFO.brand}
-            </div>
-            <div className="text-[9px] text-amber-400/90 font-medium tracking-wider uppercase">
-              {COMPANY_INFO.mobileSlogan}
-            </div>
+      <header className="sticky top-0 z-30 bg-[#312048]/95 backdrop-blur-md border-b border-[#F7C8D0]/20 text-white px-4 py-3 shadow-md">
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <img
+              src="/images/logo-hue-heritage-light.png"
+              alt="Di Sản Văn Hóa Huế"
+              className="h-9 w-auto object-contain flex-shrink-0"
+            />
           </div>
 
           <div className="flex items-center gap-2">
             <a
               href={`tel:${COMPANY_INFO.hotline}`}
-              className="flex items-center gap-1 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all active:scale-95"
+              className="flex items-center gap-1 bg-white/10 hover:bg-white/20 text-[#FECCB9] border border-[#FECCB9]/30 px-2.5 py-1.5 rounded-full text-[11px] font-semibold transition-all active:scale-95"
             >
-              <PhoneCall className="w-3 h-3 text-amber-400" />
+              <PhoneCall className="w-3 h-3 text-[#FECCB9]" />
               <span>{COMPANY_INFO.hotline}</span>
             </a>
+
+            <button
+              type="button"
+              onClick={() => setMenuOpen((prev) => !prev)}
+              aria-label="Mở menu điều hướng"
+              className="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-[#FFF1D9] border border-[#F7C8D0]/25 flex items-center justify-center transition-colors active:scale-95"
+            >
+              {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            </button>
           </div>
         </div>
+
+        {/* Mobile Navigation Drawer */}
+        {menuOpen && (
+          <nav className="mt-3 pt-3 border-t border-[#F7C8D0]/20 space-y-1.5 animate-in slide-in-from-top-2 duration-200">
+            {[
+              { label: "Trang chủ", href: "/", icon: Home },
+              { label: "Khám phá di sản", href: "/kham-pha", icon: Compass },
+              { label: "Đặt vé tham quan", href: "/dat-ve", icon: Ticket },
+              { label: "Hành trình tham quan", href: "/hanh-trinh", icon: Route },
+              { label: "Thông tin & Hỗ trợ", href: "/thong-tin-ho-tro", icon: HelpCircle }
+            ].map((item) => {
+              const Icon = item.icon;
+              return (
+                <button
+                  key={item.href}
+                  type="button"
+                  onClick={() => {
+                    setMenuOpen(false);
+                    onNavigatePortal?.(item.href);
+                  }}
+                  className="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/5 hover:bg-white/15 text-[#FFF1D9] text-sm font-medium transition-colors text-left"
+                >
+                  <span className="flex items-center gap-2.5">
+                    <Icon className="w-4 h-4 text-[#FECCB9]" />
+                    <span>{item.label}</span>
+                  </span>
+                  <ChevronRight className="w-4 h-4 text-[#FECCB9]/70" />
+                </button>
+              );
+            })}
+          </nav>
+        )}
       </header>
 
       {/* Main Content Area */}

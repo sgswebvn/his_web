@@ -46,7 +46,7 @@ export default function HomePage() {
   };
 
   return (
-    <div className="space-y-24 pb-20">
+    <div className="space-y-16 sm:space-y-24 pb-20 overflow-x-clip">
       {/* 1. MISTORY ANIMATED HERO BANNER & INTRO CLOUDS */}
       <MistoryHeroBanner />
 

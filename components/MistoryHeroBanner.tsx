@@ -86,7 +86,7 @@ export const MistoryHeroBanner: React.FC = () => {
           2. ANIMATED HERO BANNER ("Banner chuyển động mistory.vn")
       ============================================================ */}
       <section
-        className="home-hero-section relative w-full h-screen min-h-[640px] max-h-[1080px] 2xl:max-h-[1400px] overflow-hidden flex items-center justify-center"
+        className="home-hero-section relative w-full h-[84vw] min-h-[340px] sm:h-[72vh] md:h-screen md:min-h-[640px] max-h-[1080px] 2xl:max-h-[1400px] overflow-hidden flex items-center justify-center"
         style={{
           background: "linear-gradient(180deg, #C16BA3 0%, #D48BB9 38%, #FCCCB7 75%, #FBF7EE 100%)"
         }}

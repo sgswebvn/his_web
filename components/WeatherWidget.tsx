@@ -63,7 +63,7 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ selectedDate }) =>
 
   return (
     <div className="h-full bg-amber-50/70 border border-amber-200/80 rounded-2xl p-4 text-sm text-stone-700 shadow-sm transition-all flex flex-col justify-between gap-3">
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2">
         <div className="flex items-center gap-2.5 min-w-0">
           <div className="w-11 h-11 rounded-xl bg-white/90 border border-amber-200/70 flex items-center justify-center flex-shrink-0 shadow-xs">
             <IconComponent className={`w-7 h-7 ${weatherInfo.color}`} />
