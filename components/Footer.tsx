@@ -66,32 +66,27 @@ export const Footer: React.FC = () => {
           {/* Col 2: Liên kết nhanh */}
           <div className="space-y-4">
             <h4 className="font-serif font-bold text-sm uppercase tracking-wider text-[#FFF1D9] border-l-2 border-[#F7C8D0] pl-2.5">
-              Khám Phá & Đặt Vé
+              Liên Kết Nhanh
             </h4>
             <ul className="space-y-2.5 text-xs text-stone-300">
               <li>
                 <Link href="/" className="hover:text-[#F7C8D0] transition-colors">
-                  Trang chủ di sản
+                  Trang chủ
                 </Link>
               </li>
               <li>
                 <Link href="/kham-pha" className="hover:text-[#F7C8D0] transition-colors">
-                  14 Điểm di tích tiêu biểu
+                  Khám phá di sản
                 </Link>
               </li>
               <li>
                 <Link href="/dat-ve" className="hover:text-[#F7C8D0] transition-colors">
-                  Bảng giá & Đặt vé tham quan
+                  Đặt vé
                 </Link>
               </li>
               <li>
-                <Link href="/hanh-trinh" className="hover:text-[#F7C8D0] transition-colors">
-                  Hành trình nửa ngày & 1 ngày
-                </Link>
-              </li>
-              <li>
-                <Link href="/thong-tin-ho-tro" className="hover:text-[#F7C8D0] transition-colors">
-                  Nội quy & Hướng dẫn sử dụng vé QR
+                <Link href="/#su-kien" className="hover:text-[#F7C8D0] transition-colors">
+                  Sự kiện &amp; Ưu đãi
                 </Link>
               </li>
             </ul>

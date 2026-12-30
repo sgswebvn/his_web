@@ -38,7 +38,7 @@ export default function HanhTrinhPage() {
           Hành Trình Tham Quan Di Sản Huế
         </h1>
         <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-[860px] mx-auto [text-wrap:balance]">
-          Gợi ý các lộ trình nửa ngày và trọn vẹn một ngày tối ưu thời gian, kết nối các di tích biểu tượng và trải nghiệm trọn vẹn văn hóa, ẩm thực vùng đất sông Hương núi Ngự.
+          Mỗi hành trình tại Huế là cơ hội tìm hiểu những dấu ấn lịch sử và vẻ đẹp kiến trúc của triều Nguyễn. Dù chỉ có nửa ngày hay trọn một ngày, du khách đều có thể lựa chọn tuyến tham quan phù hợp với thời gian và sở thích của mình.
         </p>
       </div>
 
@@ -73,16 +73,18 @@ export default function HanhTrinhPage() {
               </Link>
             </div>
 
-            <p className="text-[15px] text-stone-600 leading-relaxed">
-              {journey.description}
-            </p>
+            {journey.description && (
+              <p className="text-[15px] text-stone-600 leading-relaxed">
+                {journey.description}
+              </p>
+            )}
 
             {/* Timeline Stops */}
             <div className="space-y-6">
               <h3 className="font-serif font-bold text-lg text-stone-900 border-l-4 border-amber-600 pl-3">
                 Lịch trình chi tiết từng điểm đến:
               </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className={`grid grid-cols-1 md:grid-cols-2 ${journey.stops.length >= 4 ? "lg:grid-cols-4" : ""} gap-6`}>
                 {journey.stops.map((stop, sIdx) => (
                   <div
                     key={sIdx}
@@ -101,26 +103,29 @@ export default function HanhTrinhPage() {
                       </p>
                     </div>
 
-                    <div className="pt-3 border-t border-stone-200/60 text-xs sm:text-[13px] text-amber-900 font-semibold">
-                      💡 {stop.ticketTip}
-                    </div>
+                    {stop.ticketTip && (
+                      <div className="pt-3 border-t border-stone-200/60 text-xs sm:text-[13px] text-amber-900 font-semibold">
+                        💡 {stop.ticketTip}
+                      </div>
+                    )}
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Tips & Recommendations — mỗi chấm 1 dòng rõ ràng */}
-            <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 text-sm text-stone-700 space-y-2.5">
-              <div className="font-bold text-stone-900 flex items-center gap-1.5">
-                <Sparkles className="w-4 h-4 text-amber-700" />
-                Mẹo tham quan hữu ích:
+            {journey.tips.length > 0 && (
+              <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 text-sm text-stone-700 space-y-2.5">
+                <div className="font-bold text-stone-900 flex items-center gap-1.5">
+                  <Sparkles className="w-4 h-4 text-amber-700" />
+                  Mẹo tham quan hữu ích:
+                </div>
+                <ul className="space-y-1.5 list-disc list-inside text-stone-700 leading-relaxed">
+                  {journey.tips.map((tip, tIdx) => (
+                    <li key={tIdx}>{tip}</li>
+                  ))}
+                </ul>
               </div>
-              <ul className="space-y-1.5 list-disc list-inside text-stone-700 leading-relaxed">
-                {journey.tips.map((tip, tIdx) => (
-                  <li key={tIdx}>{tip}</li>
-                ))}
-              </ul>
-            </div>
+            )}
           </div>
         ))}
       </div>

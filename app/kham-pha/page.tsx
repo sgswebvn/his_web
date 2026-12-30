@@ -64,8 +64,8 @@ export default function KhamPhaPage() {
           <h1 className="font-serif font-black text-3xl sm:text-[44px] leading-tight text-stone-900 tracking-tight">
             Quần Thể Di Tích Cố Đô Huế
           </h1>
-          <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-[860px] mx-auto [text-wrap:balance]">
-            Kinh đô của vương triều nhà Nguyễn (1802–1945), nơi hội tụ 14 công trình di sản văn hóa thế giới được UNESCO công nhận với quy hoạch phong thủy đỉnh cao và kiến trúc hoàng gia tráng lệ.
+          <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-4xl mx-auto [text-wrap:pretty]">
+            Quần thể di tích Cố đô Huế là kinh đô của triều đại nhà Nguyễn (1802–1945) và là di sản văn hóa thế giới đầu tiên của Việt Nam được UNESCO công nhận vào năm 1993. Tọa lạc dọc bờ sông Hương thơ mộng, quần thể nổi bật với quy hoạch phong thủy đỉnh cao gồm Kinh thành, Hoàng thành, Tử Cấm thành cùng hệ thống lăng tẩm mang kiến trúc độc đáo. Nơi đây là trung tâm lưu giữ kho tàng văn hóa vô giá, tiêu biểu như Nhã nhạc cung đình Huế, Châu bản và Mộc bản triều Nguyễn. Mỗi công trình kiến trúc tại Huế không chỉ chứng kiến giai đoạn chuyển biến lịch sử quan trọng mà còn phản ánh trọn vẹn đời sống nghệ thuật và tinh thần phong kiến cuối cùng. Trải nghiệm không gian hoài niệm nơi đây mang lại cho du khách một hành trình khám phá di sản đầy sâu sắc và khác biệt.
           </p>
         </div>
       </section>

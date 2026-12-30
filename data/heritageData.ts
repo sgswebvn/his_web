@@ -45,7 +45,7 @@ export interface TourJourney {
 }
 
 export const COMPANY_INFO = {
-  name: "Trung tâm Di sản Văn hóa Huế",
+  name: "Công ty TNHH Di sản Văn hóa Huế",
   brand: "Khảm Sắc Cố Đô",
   desktopSlogan: "Khám phá di sản",
   mobileSlogan: "Khảm sắc xưa – Họa sắc nay",
@@ -54,7 +54,7 @@ export const COMPANY_INFO = {
   address: "257 Đặng Tất, phường Hóa Châu, thành phố Huế, Việt Nam",
   facebook: "https://www.facebook.com/profile.php?id=61595452873372",
   tiktok: "https://www.tiktok.com",
-  aboutMission: "Trung tâm Di sản Văn hóa Huế hướng đến việc khai thác, quảng bá và phát huy các giá trị di sản văn hóa Huế thông qua các sản phẩm, dịch vụ và hoạt động truyền thông sáng tạo. Kết hợp giữa tinh hoa truyền thống, tư duy thiết kế hiện đại và công nghệ số, thương hiệu mong muốn đưa di sản đến gần hơn với cộng đồng, đặc biệt là thế hệ trẻ.",
+  aboutMission: "Công ty TNHH Di sản Văn hóa Huế hướng đến việc khai thác, quảng bá và phát huy các giá trị di sản văn hóa Huế thông qua các sản phẩm, dịch vụ và hoạt động truyền thông sáng tạo. Kết hợp giữa tinh hoa truyền thống, tư duy thiết kế hiện đại và công nghệ số, thương hiệu mong muốn đưa di sản đến gần hơn với cộng đồng, đặc biệt là thế hệ trẻ.",
   summerOpen: "06:30 – 17:30 (Đóng cửa ngừng đón khách: 18:30)",
   winterOpen: "07:00 – 17:00 (Đóng cửa ngừng đón khách: 18:00)",
   rules: [
@@ -531,91 +531,81 @@ export const ROUTE_TICKETS: RouteTicket[] = [
 export const TOUR_JOURNEYS: TourJourney[] = [
   {
     id: "journey-half-1",
-    title: "Hành trình Cung đình & Cổ tự ven sông Hương",
+    title: "Hành trình nửa ngày – Tuyến 1",
     duration: "Tuyến nửa ngày",
     route: "Đại Nội Huế → Chùa Thiên Mụ",
-    description: "Khám phá trái tim vương triều Nguyễn tại Đại Nội, sau đó xuôi dòng sông Hương viếng thăm ngôi chùa cổ kính bậc nhất xứ Huế.",
+    description: "",
     stops: [
       {
-        time: "07:30 – 10:30",
+        time: "Điểm 1",
         siteName: "Đại Nội Huế",
-        description: "Đi qua cổng Ngọ Môn uy nghi, bước trên cầu Trung Đạo ngắm nhìn Điện Thái Hòa nguy nga. Dạo bước qua Thế Miếu, Hiển Lâm Các, Cung Diên Thọ và tìm hiểu nhịp sống hoàng cung xưa.",
-        ticketTip: "Vé đơn điểm: 200.000đ/người lớn (hoặc vé tuyến kết hợp)"
+        description: "Bắt đầu hành trình tại Ngọ Môn, khám phá không gian Hoàng thành với Điện Thái Hòa, các công trình cung đình và dấu tích của Tử Cấm Thành. Đây là điểm đến giúp du khách tìm hiểu rõ hơn về tổ chức hoàng gia và kiến trúc triều Nguyễn.",
+        ticketTip: ""
       },
       {
-        time: "10:30 – 11:30",
+        time: "Điểm 2",
         siteName: "Chùa Thiên Mụ",
-        description: "Di chuyển dọc đường Kim Long bên dòng sông Hương thơ mộng, chiêm bái tháp Phước Duyên 7 tầng thanh thoát, lắng nghe tiếng chuông chùa ngân vang và ngắm toàn cảnh sông nước hữu tình.",
-        ticketTip: "Miễn phí vé tham quan"
+        description: "Tiếp tục hành trình đến ngôi chùa cổ bên dòng sông Hương. Nổi bật với tháp Phước Duyên và không gian kiến trúc gắn liền với lịch sử, văn hóa Phật giáo xứ Huế.",
+        ticketTip: ""
       }
     ],
-    tips: [
-      "Nên khởi hành sớm vào buổi sáng để tránh nắng và đón ánh bình minh tuyệt đẹp trên sông Hương.",
-      "Trang phục lịch sự khi vào nội điện Đại Nội và chùa Thiên Mụ.",
-      "Mang theo nón, quạt cầm tay và nước uống cá nhân."
-    ]
+    tips: []
   },
   {
     id: "journey-half-2",
-    title: "Hành trình Thi ca & Nghệ thuật Sành sứ Cố Đô",
+    title: "Hành trình nửa ngày – Tuyến 2",
     duration: "Tuyến nửa ngày",
     route: "Lăng Tự Đức → Lăng Khải Định",
-    description: "Trải nghiệm hai phong cách kiến trúc đối lập độc đáo: một bên là nét lãng mạn thi ca hòa quyện non nước, một bên là đỉnh cao trang trí khảm sành sứ Tây - Đông.",
+    description: "",
     stops: [
       {
-        time: "08:00 – 10:00",
-        siteName: "Lăng Tự Đức (Khiêm Lăng)",
-        description: "Thả bộ quanh hồ Lưu Khiêm, ngồi bên Xung Khiêm Tạ ngắm hoa súng nở, ghé nhà hát cổ Minh Khiêm Đường và cảm nhận tâm hồn thi sĩ của vị vua hiếu học.",
-        ticketTip: "Vé đơn điểm: 150.000đ/người lớn"
+        time: "Điểm 1",
+        siteName: "Lăng Tự Đức",
+        description: "Khám phá công trình lăng tẩm mang vẻ đẹp hài hòa với thiên nhiên, nổi bật bởi hồ nước, đình tạ và những hàng cây xanh. Không gian nơi đây phản ánh tâm hồn thi sĩ và phong cách sống của vua Tự Đức.",
+        ticketTip: ""
       },
       {
-        time: "10:15 – 11:45",
-        siteName: "Lăng Khải Định (Ứng Lăng)",
-        description: "Leo 127 bậc thang đá vươn lên đỉnh núi Châu Chữ, chiêm ngưỡng bức bích họa Cửu Long Ẩn Vân và choáng ngợp trước hàng vạn mảnh sành sứ ghép nổi tinh xảo tại cung Thiên Định.",
-        ticketTip: "Vé đơn điểm: 150.000đ/người lớn (Gợi ý: Mua vé Tuyến 6 để tiết kiệm)"
+        time: "Điểm 2",
+        siteName: "Lăng Khải Định",
+        description: "Chiêm ngưỡng công trình có sự kết hợp giữa kiến trúc phương Đông và phương Tây. Đặc biệt, cung Thiên Định gây ấn tượng với nghệ thuật trang trí khảm sành sứ, thủy tinh nhiều màu sắc.",
+        ticketTip: "Gợi ý vé: Vé tham quan từng điểm hoặc loại vé kết hợp nếu có áp dụng."
       }
     ],
-    tips: [
-      "Hai lăng cách nhau khoảng 7km, dễ dàng di chuyển bằng taxi, xe máy hoặc ô tô.",
-      "Chuẩn bị giày đế bệt êm chân vì lăng Khải Định có các bậc thang tương đối cao."
-    ]
+    tips: []
   },
   {
     id: "journey-full-day",
-    title: "Đại lộ Di sản Vương triều Nguyễn trọn vẹn một ngày",
+    title: "Hành trình 1 ngày",
     duration: "Tuyến 1 ngày",
     route: "Lăng Tự Đức → Lăng Khải Định → Lăng Minh Mạng",
-    description: "Chuyến du hành xuyên thời gian một ngày khám phá trọn vẹn ba kiệt tác lăng tẩm hoàng gia tiêu biểu nhất của triều đại phong kiến cuối cùng tại Việt Nam.",
+    description: "",
     stops: [
       {
-        time: "08:00 – 10:00",
-        siteName: "Buổi sáng: Lăng Tự Đức",
+        time: "Buổi sáng",
+        siteName: "Lăng Tự Đức",
         description: "Bắt đầu ngày mới tại Lăng Tự Đức, tìm hiểu kiến trúc lăng tẩm gắn với cảnh quan thiên nhiên và những dấu ấn văn chương của vị vua thi sĩ.",
-        ticketTip: "Khởi động hành trình với không khí trong lành mát mẻ"
+        ticketTip: ""
       },
       {
-        time: "10:30 – 12:00",
-        siteName: "Buổi trưa: Lăng Khải Định",
-        description: "Di chuyển đến lăng Khải Định, chiêm ngưỡng đỉnh cao của nghệ thuật khảm sành sứ và chụp những bức hình kỷ niệm ấn tượng với góc nhìn toàn cảnh từ trên đỉnh núi.",
-        ticketTip: "Tham quan trước khi nghỉ trưa"
+        time: "Buổi trưa",
+        siteName: "Nghỉ ngơi",
+        description: "Dành thời gian nghỉ ngơi và dùng bữa tại khu vực phù hợp trước khi tiếp tục hành trình.",
+        ticketTip: ""
       },
       {
-        time: "12:00 – 14:00",
-        siteName: "Nghỉ trưa & Ẩm thực Cố Đô",
-        description: "Thưởng thức ẩm thực xứ Huế tại các quán ăn truyền thống gần khu vực đồi thông hoặc bờ sông Hương (bánh bèo, nậm, lọc, bún bò Huế, cơm sen).",
-        ticketTip: "Nghỉ ngơi chuẩn bị cho chặng buổi chiều"
+        time: "Đầu giờ chiều",
+        siteName: "Lăng Khải Định",
+        description: "Khám phá nghệ thuật kiến trúc Đông – Tây giao thoa và những mảng trang trí khảm sành sứ đặc sắc, một điểm nhấn nổi bật của di sản Huế.",
+        ticketTip: ""
       },
       {
-        time: "14:30 – 16:30",
-        siteName: "Buổi chiều: Lăng Minh Mạng",
-        description: "Đến ngã ba Bằng Lãng viếng lăng Minh Mạng trong ánh nắng chiều dịu nhẹ. Bước đi trên trục Thần đạo trang nghiêm, ngắm hồ Tân Nguyệt và những rặng thông già cổ thụ trầm mặc.",
-        ticketTip: "Mua combo Vé Tuyến 4 hoặc Tuyến 7 để nhận mức giá ưu đãi nhất"
+        time: "Cuối buổi chiều",
+        siteName: "Lăng Minh Mạng",
+        description: "Kết thúc hành trình tại Lăng Minh Mạng với bố cục kiến trúc đăng đối, hệ thống hồ, cầu và công trình được sắp xếp hài hòa trong cảnh quan thiên nhiên.",
+        ticketTip: ""
       }
     ],
-    tips: [
-      "Khuyên dùng vé Tuyến 7: Đại Nội – Minh Mạng – Tự Đức – Khải Định (530.000đ) có giá trị trong 2 ngày nếu muốn ghé thêm Đại Nội.",
-      "Mang theo ô/dù che nắng, kem chống nắng và máy ảnh sạc đầy pin."
-    ]
+    tips: []
   }
 ];
 
@@ -625,34 +615,34 @@ export const BRAND_LAUNCH_EVENT = {
   timeframe: "22/10/2026 – 05/12/2026",
   status: "Đang diễn ra",
   badge: "Đang diễn ra",
-  overview: "Chuỗi hoạt động truyền thông và sự kiện nghệ thuật tôn vinh nghệ thuật khảm sành sứ độc bản, lan tỏa vẻ đẹp di sản văn hóa Huế đến đông đảo bạn trẻ và du khách trong nước, quốc tế.",
+  overview: "Hoạt động truyền thông trong chuỗi ra mắt bộ nhận diện thương hiệu mới gồm các hoạt động online và offline dành cho du khách tham quan Quần thể Di tích Cố đô Huế.",
   onlineActivity: {
-    title: "Mini Game Online: 'Khoảnh Khắc Khảm Sắc Cố Đô'",
-    time: "27/10/2026 – 27/11/2026",
-    summary: "Kết quả được tổng hợp và công bố vào cuối mỗi tuần trên Fanpage chính thức.",
+    title: "Hoạt động online",
+    time: "27/10 – 27/11",
+    summary: "Kết quả được tổng hợp và công bố vào cuối mỗi tuần.",
     participants: "Tất cả du khách tham quan các địa điểm thuộc Quần thể Di tích Cố đô Huế.",
     rules: [
       "Tham quan một hoặc nhiều địa điểm thuộc Quần thể Di tích Cố đô Huế. Chụp ảnh hoặc quay video check-in tại địa điểm tham quan.",
       "Truy cập bài viết Mini Game được đăng tải trên Fanpage chính thức của chương trình.",
-      "Đăng tải hình ảnh hoặc video check-in dưới phần bình luận của bài viết, kèm theo hashtag chính thức #KhamSacCoDo #HueHeritage.",
-      "Mỗi người tham gia gửi 01 bài dự thi/tuần trong suốt thời gian diễn ra chương trình."
+      "Đăng tải hình ảnh hoặc video check-in dưới phần bình luận của bài viết, kèm theo hashtag chính thức của chương trình.",
+      "Mỗi người tham gia chỉ được gửi 01 bài dự thi/tuần trong thời gian diễn ra chương trình."
     ],
-    prize: "Mỗi tuần chọn 1 người chiến thắng, nhận 01 Hộp quà lưu niệm cao cấp gồm 3 sản phẩm độc quyền trong bộ nhận diện thương hiệu mới."
+    prize: "Mỗi tuần sẽ chọn 1 người chiến thắng, nhận: 1 hộp quà lưu niệm gồm 3 sản phẩm trong bộ quà tặng của bộ nhận diện thương hiệu mới."
   },
   offlineEvents: [
     {
       id: "event-1",
-      name: 'Sự kiện Offline 1: "Khám Phá Di Sản – Săn Dấu Đổi Quà"',
-      time: "02/11/2026 – 15/11/2026",
-      location: "Các điểm di tích thuộc Quần thể Di tích Cố đô Huế",
-      description: "Hành trình trải nghiệm tương tác trực tiếp: du khách check-in và sưu tập con dấu nghệ thuật khảm sành sứ tại các trạm di sản để đổi ngay quà tặng lưu niệm giới hạn."
+      name: 'Sự kiện offline 1 – "Khám Phá Di Sản – Săn Dấu Đổi Quà"',
+      time: "02/11 – 15/11/2026",
+      location: "",
+      description: ""
     },
     {
       id: "event-2",
-      name: 'Sự kiện Offline 2: "Chạm Di Sản, Lưu Khoảnh Khắc"',
-      time: "16/11/2026 – 29/11/2026",
-      location: "Khu vực trưng bày trải nghiệm Cung Diên Thọ & Cung An Định",
-      description: "Không gian workshop nghệ thuật ghép mảnh sành sứ, chụp ảnh tương tác cùng trang phục hoàng gia truyền thống và lưu giữ khoảnh khắc đáng nhớ bên di sản."
+      name: 'Sự kiện offline 2 – "Chạm Di Sản, lưu khoảnh khắc"',
+      time: "16/11 – 29/11/2026",
+      location: "",
+      description: ""
     }
   ]
 };

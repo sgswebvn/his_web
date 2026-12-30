@@ -71,13 +71,6 @@ export default function ThongTinHoTroPage() {
             {COMPANY_INFO.aboutMission}
           </p>
 
-          <div className="bg-[#60276F]/[0.04] p-5 rounded-2xl border border-[#60276F]/15 text-sm text-stone-700 space-y-2">
-            <div className="font-bold text-[#60276F]">Tầm nhìn & Định hướng:</div>
-            <p className="leading-relaxed text-stone-600">
-              Chuyển đổi số mạnh mẽ trong trải nghiệm du lịch văn hóa, số hóa quy trình bán vé và soát vé qua mã QR, nâng tầm vẻ đẹp di sản văn hóa Việt Nam vươn xa trên bản đồ quốc tế.
-            </p>
-          </div>
-
           <div className="pt-2">
             <a
               href={COMPANY_INFO.facebook}
@@ -95,10 +88,13 @@ export default function ThongTinHoTroPage() {
 
         {/* Contact info cards */}
         <div className="lg:col-span-5 space-y-4">
-          <div className="bg-[#60276F] text-white rounded-3xl p-8 shadow-xl border border-[#FCCCB7]/25 space-y-6">
+          <div className="bg-[#60276F] text-white rounded-3xl p-8 shadow-xl border border-[#FCCCB7]/25 space-y-5">
             <h3 className="font-serif font-bold text-xl text-[#FDFBF7] border-b border-white/15 pb-3">
-              Kênh Liên Hệ & Trợ Giúp
+              Thông Tin Liên Hệ
             </h3>
+            <p className="text-sm text-white/85 leading-relaxed">
+              Nếu bạn cần tìm hiểu thêm về thông tin di tích, hành trình tham quan, quy trình đặt vé vui lòng liên hệ với chúng tôi qua các kênh dưới đây.
+            </p>
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-[#FCCCB7] flex-shrink-0 mt-0.5" />
@@ -178,15 +174,21 @@ export default function ThongTinHoTroPage() {
           <div className="flex items-center gap-2.5 text-[#60276F] border-b border-stone-100 pb-3">
             <CheckCircle2 className="w-5 h-5 text-[#60276F]" />
             <h3 className="font-serif font-bold text-lg text-stone-900">
-              Hướng Dẫn Đặt Vé & Thanh Toán (5 Bước)
+              Hướng Dẫn Đặt Vé & Thanh Toán
             </h3>
           </div>
+          <p className="text-sm text-stone-600 leading-relaxed">
+            Chỉ với một vài thao tác, bạn có thể lựa chọn điểm đến, loại vé và hoàn tất thông tin đặt vé ngay trên website.
+          </p>
           <div className="space-y-3 text-sm text-stone-600 leading-relaxed">
-            <div><strong>Bước 1. Lựa chọn vé tham quan:</strong> Truy cập mục Đặt vé, chọn vé đơn điểm hoặc vé theo tuyến phù hợp.</div>
-            <div><strong>Bước 2. Chọn ngày & số lượng:</strong> Chọn ngày dự kiến tham quan (kèm xem thời tiết), số lượng vé người lớn và trẻ em.</div>
-            <div><strong>Bước 3. Nhập thông tin người đặt:</strong> Điền chính xác họ tên, số điện thoại và email để nhận vé điện tử.</div>
-            <div><strong>Bước 4. Kiểm tra & thanh toán:</strong> Kiểm tra lại điểm tham quan, ngày sử dụng, số lượng vé và thực hiện thanh toán trực tuyến an toàn.</div>
-            <div><strong>Bước 5. Nhận vé điện tử:</strong> Sau khi xác nhận, vé điện tử kèm mã QR sẽ hiển thị tức thì và tự động gửi tới email của bạn.</div>
+            <div><strong>Bước 1. Lựa chọn vé tham quan.</strong> Truy cập mục Vé tham quan, lựa chọn vé đơn điểm hoặc vé theo tuyến phù hợp với hành trình của bạn.</div>
+            <div><strong>Bước 2. Chọn ngày và số lượng vé.</strong> Chọn ngày dự kiến tham quan, số lượng vé người lớn và trẻ em theo quy định áp dụng.</div>
+            <div><strong>Bước 3. Nhập thông tin người đặt vé.</strong> Điền họ tên, số điện thoại và email để nhận thông tin xác nhận đặt vé.</div>
+            <div><strong>Bước 4. Kiểm tra và thanh toán.</strong> Kiểm tra lại điểm tham quan, ngày sử dụng, số lượng vé và tổng chi phí. Sau đó thực hiện thanh toán theo phương thức được website hỗ trợ.</div>
+            <div><strong>Bước 5. Nhận vé điện tử.</strong> Sau khi đơn hàng được xác nhận, vé điện tử sẽ được gửi đến địa chỉ email đã đăng ký hoặc hiển thị tại mục quản lý đơn đặt vé.</div>
+          </div>
+          <div className="p-3 bg-[#60276F]/[0.05] rounded-xl border border-[#60276F]/15 text-xs font-semibold text-[#60276F]">
+            Lưu ý: đây là quy trình thanh toán mô phỏng.
           </div>
         </div>
 
@@ -195,15 +197,15 @@ export default function ThongTinHoTroPage() {
           <div className="flex items-center gap-2.5 text-[#60276F] border-b border-stone-100 pb-3">
             <QrCode className="w-5 h-5 text-[#60276F]" />
             <h3 className="font-serif font-bold text-lg text-stone-900">
-              Hướng Dẫn Sử Dụng Vé Điện Tử QR Tại Cổng
+              Hướng Dẫn Sử Dụng Vé Điện Tử
             </h3>
           </div>
           <div className="space-y-3 text-sm text-stone-600 leading-relaxed">
-            <div><strong>1. Nhận vé:</strong> Kiểm tra email hoặc màn hình xác nhận sau khi đặt vé thành công.</div>
-            <div><strong>2. Kiểm tra thông tin:</strong> Đối chiếu mã vé, tên người đặt, địa điểm và ngày sử dụng.</div>
-            <div><strong>3. Chuẩn bị mã QR:</strong> Mở vé điện tử trên điện thoại hoặc mang theo bản in vé.</div>
-            <div><strong>4. Xuất trình vé:</strong> Đưa mã QR cho nhân viên tại cổng kiểm soát để máy quét quét mã.</div>
-            <div><strong>5. Hoàn tất vào cổng:</strong> Thực hiện theo hướng dẫn của nhân viên và bắt đầu tham quan di tích.</div>
+            <div><strong>Nhận vé:</strong> Kiểm tra email hoặc mục quản lý đơn hàng sau khi đặt vé thành công.</div>
+            <div><strong>Kiểm tra thông tin:</strong> Đối chiếu mã vé, tên người đặt, địa điểm và ngày sử dụng.</div>
+            <div><strong>Chuẩn bị mã QR:</strong> Mở vé điện tử trên điện thoại hoặc chuẩn bị bản in nếu cần.</div>
+            <div><strong>Xuất trình vé:</strong> Đưa mã QR cho nhân viên tại điểm kiểm soát vé để kiểm tra và xác nhận.</div>
+            <div><strong>Hoàn tất vào cổng:</strong> Thực hiện theo hướng dẫn của nhân viên tại điểm tham quan.</div>
           </div>
         </div>
       </div>
@@ -224,17 +226,29 @@ export default function ThongTinHoTroPage() {
           </h2>
         </div>
 
-        {/* Hours */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-          <div className="bg-[#60276F]/[0.04] p-5 rounded-2xl border border-[#60276F]/15 space-y-1.5">
-            <span className="font-bold text-[#60276F] text-base block">Thời gian mở cửa bán vé:</span>
-            <p>• <strong>Mùa hè (16/03 đến 15/10):</strong> 06h30 đến 17h30 (Đóng cửa ngừng đón khách: 18h30)</p>
-            <p>• <strong>Mùa đông (16/10 đến 15/03 năm sau):</strong> 07h00 đến 17h00 (Đóng cửa ngừng đón khách: 18h00)</p>
-          </div>
-          <div className="bg-stone-50 p-5 rounded-2xl border border-stone-200 space-y-1.5 text-stone-600">
-            <span className="font-bold text-stone-900 text-base block">Lưu ý thời gian đóng cửa:</span>
-            <p>Thời gian đóng cửa ngừng phục vụ khách tham quan được tính 60 phút kể từ khi kết thúc thời gian bán vé quy định.</p>
-          </div>
+        {/* Hours Table */}
+        <div className="overflow-x-auto rounded-2xl border border-[#60276F]/15">
+          <table className="w-full text-sm text-left">
+            <thead className="bg-[#60276F]/[0.06] text-[#60276F] font-bold">
+              <tr>
+                <th className="px-5 py-3.5">Thời gian</th>
+                <th className="px-5 py-3.5">Giờ bán vé</th>
+                <th className="px-5 py-3.5">Giờ kết thúc tham quan</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-stone-100 text-stone-700">
+              <tr className="bg-white">
+                <td className="px-5 py-3.5 font-semibold">Mùa hè (16/03–15/10)</td>
+                <td className="px-5 py-3.5">06:30–17:30</td>
+                <td className="px-5 py-3.5">18:30</td>
+              </tr>
+              <tr className="bg-stone-50/50">
+                <td className="px-5 py-3.5 font-semibold">Mùa đông (16/10–15/03)</td>
+                <td className="px-5 py-3.5">07:00–17:00</td>
+                <td className="px-5 py-3.5">18:00</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
         {/* 10 Regulations Full */}

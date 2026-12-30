@@ -41,16 +41,16 @@ export default function DatVePage({
       <div className="bg-white rounded-3xl p-6 shadow-sm border border-amber-200/80">
         <div className="grid grid-cols-1 sm:grid-cols-5 gap-4 text-xs">
           {[
-            { step: "Bước 1", title: "Lựa chọn vé", desc: "Vé đơn điểm hoặc tuyến kết hợp" },
-            { step: "Bước 2", title: "Chọn ngày & số lượng", desc: "Xem dự báo thời tiết Cố Đô" },
-            { step: "Bước 3", title: "Nhập thông tin", desc: "Họ tên, SĐT và email nhận vé" },
-            { step: "Bước 4", title: "Thanh toán trực tuyến", desc: "Quét VietQR hoặc thẻ ngân hàng" },
-            { step: "Bước 5", title: "Nhận vé điện tử", desc: "Mã QR hợp chuẩn vào cổng" }
+            { step: "Bước 1", title: "Chọn loại vé", desc: "Lựa chọn vé đơn điểm hoặc vé theo tuyến tham quan." },
+            { step: "Bước 2", title: "Chọn ngày và số lượng", desc: "Xác định ngày tham quan (hiển thị dự báo thời tiết), số lượng vé người lớn và trẻ em." },
+            { step: "Bước 3", title: "Nhập thông tin", desc: "Cung cấp thông tin người đặt vé để xác nhận đơn hàng." },
+            { step: "Bước 4", title: "Thanh toán", desc: "Kiểm tra thông tin và thực hiện thanh toán theo phương thức được hỗ trợ." },
+            { step: "Bước 5", title: "Nhận vé điện tử", desc: "Nhận vé có mã QR để sử dụng khi tham quan theo quy định." }
           ].map((s, idx) => (
             <div key={idx} className="relative flex flex-col space-y-1 p-3 bg-stone-50 rounded-2xl border border-stone-100">
               <span className="text-[10px] font-bold text-amber-800 uppercase tracking-widest">{s.step}</span>
               <span className="font-bold text-stone-900">{s.title}</span>
-              <span className="text-[11px] text-stone-500">{s.desc}</span>
+              <span className="text-[11px] text-stone-500 leading-relaxed">{s.desc}</span>
             </div>
           ))}
         </div>
@@ -75,22 +75,36 @@ export default function DatVePage({
           </h3>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-stone-700">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-stone-700">
           <div className="bg-white p-5 rounded-2xl border border-amber-200/80 space-y-2">
-            <span className="font-bold text-red-950 text-sm block">1. Thời gian mở cửa bán vé phục vụ:</span>
+            <span className="font-bold text-red-950 block">1. Thời gian mở cửa bán vé phục vụ du khách:</span>
             <div className="space-y-1 text-stone-600">
-              <p>• <strong>Mùa hè (từ 16/03 đến 15/10):</strong> Mở cửa 06:30 đến 17:30</p>
-              <p>• <strong>Mùa đông (từ 16/10 đến 15/03 năm sau):</strong> Mở cửa 07:00 đến 17:00</p>
+              <p>• <strong>Mùa hè (từ 16/3 đến 15/10):</strong> 6h30 đến 17h30</p>
+              <p>• <strong>Mùa đông (từ 16/10 đến 15/3 năm sau):</strong> 07h00 đến 17h00</p>
             </div>
           </div>
 
           <div className="bg-white p-5 rounded-2xl border border-amber-200/80 space-y-2">
-            <span className="font-bold text-red-950 text-sm block">2. Thời gian đóng cửa ngừng phục vụ khách:</span>
+            <span className="font-bold text-red-950 block">2. Thời gian đóng cửa ngừng phục vụ khách tham quan (60 phút kể từ khi kết thúc bán vé):</span>
             <div className="space-y-1 text-stone-600">
-              <p>• <strong>Mùa hè:</strong> Đóng cửa lúc 18:30 (60 phút kể từ khi kết thúc bán vé)</p>
-              <p>• <strong>Mùa đông:</strong> Đóng cửa lúc 18:00 (60 phút kể từ khi kết thúc bán vé)</p>
+              <p>• <strong>Mùa hè (từ 16/3 đến 15/10):</strong> đóng cửa lúc 18h30</p>
+              <p>• <strong>Mùa đông (từ 16/10 đến 15/3 năm sau):</strong> đóng cửa lúc 18h00</p>
             </div>
           </div>
+        </div>
+
+        {/* Nội quy tham quan */}
+        <div className="space-y-3 pt-2">
+          <h4 className="font-serif font-bold text-base text-stone-900">
+            Nội quy tham quan:
+          </h4>
+          <ol className="space-y-2 text-sm text-stone-600 leading-relaxed list-decimal list-inside">
+            {COMPANY_INFO.rules.map((rule, idx) => (
+              <li key={idx} className="bg-white/90 p-3 rounded-xl border border-amber-200/60">
+                {rule}
+              </li>
+            ))}
+          </ol>
         </div>
       </div>
     </div>

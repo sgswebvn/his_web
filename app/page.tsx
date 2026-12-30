@@ -147,11 +147,8 @@ export default function HomePage() {
               Kinh Đô Triều Nguyễn & Kho Tàng Văn Hóa Vô Giá
             </h2>
             <div className="space-y-4 text-stone-600 text-[15px] sm:text-base leading-relaxed">
-              <p className="font-sans not-italic font-medium text-[15px] sm:text-base text-stone-700 bg-amber-50/70 p-4 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
+              <p className="font-sans not-italic font-medium text-[15px] sm:text-base text-stone-700 bg-amber-50/70 p-5 rounded-2xl border-l-4 border-amber-600 leading-relaxed">
                 “Quần thể di tích Cố đô Huế là kinh đô của triều đại nhà Nguyễn (1802–1945) và là di sản văn hóa thế giới đầu tiên của Việt Nam được UNESCO công nhận vào năm 1993. Tọa lạc dọc bờ sông Hương thơ mộng, quần thể nổi bật với quy hoạch phong thủy đỉnh cao gồm Kinh thành, Hoàng thành, Tử Cấm thành cùng hệ thống lăng tẩm mang kiến trúc độc đáo. Nơi đây là trung tâm lưu giữ kho tàng văn hóa vô giá, tiêu biểu như Nhã nhạc cung đình Huế, Châu bản và Mộc bản triều Nguyễn.”
-              </p>
-              <p>
-                Mỗi công trình kiến trúc tại Huế không chỉ chứng kiến giai đoạn chuyển biến lịch sử quan trọng mà còn phản ánh trọn vẹn đời sống nghệ thuật và tinh thần của vương triều phong kiến cuối cùng tại Việt Nam.
               </p>
             </div>
 
@@ -436,7 +433,7 @@ export default function HomePage() {
       </section>
 
       {/* 6. SỰ KIỆN RA MẮT BỘ NHẬN DIỆN MỚI: Khảm Sắc Cố Đô */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <section id="su-kien" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
           src="/images/kham-su/may-6.png"
           alt=""
@@ -447,88 +444,84 @@ export default function HomePage() {
             <div>
               <div className="inline-flex items-center gap-2 bg-red-600/90 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full animate-pulse">
                 <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                {BRAND_LAUNCH_EVENT.status}
+                Trạng thái: {BRAND_LAUNCH_EVENT.status}
               </div>
-              <h2 className="font-serif font-black text-3xl sm:text-4xl text-amber-100 mt-2">
-                Chiến Dịch: “{BRAND_LAUNCH_EVENT.campaignName}”
+              <h2 className="font-serif font-black text-2xl sm:text-4xl text-amber-100 mt-2">
+                {BRAND_LAUNCH_EVENT.title}: “{BRAND_LAUNCH_EVENT.campaignName}”
               </h2>
-              <p className="text-xs text-amber-300 mt-1 flex items-center gap-1.5">
+              <p className="text-sm text-amber-300 mt-1.5 flex items-center gap-1.5">
                 <Calendar className="w-4 h-4 text-amber-400" />
-                Thời gian diễn ra: {BRAND_LAUNCH_EVENT.timeframe}
+                Thời gian: {BRAND_LAUNCH_EVENT.timeframe}
               </p>
             </div>
-            <p className="text-sm text-stone-300 max-w-md leading-relaxed">
-              {BRAND_LAUNCH_EVENT.overview}
-            </p>
           </div>
 
           {/* Activities Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* Online Mini Game */}
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 space-y-3 flex flex-col justify-between">
-              <div className="space-y-2">
-                <div className="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400">
-                  <Gift className="w-5 h-5" />
+            <div className="lg:col-span-7 bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 space-y-4 flex flex-col justify-between">
+              <div className="space-y-3">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400 flex-shrink-0">
+                    <Gift className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="font-serif font-bold text-lg text-amber-200">
+                      {BRAND_LAUNCH_EVENT.onlineActivity.title}
+                    </h4>
+                    <div className="text-xs text-amber-300 font-semibold">
+                      Thời gian: {BRAND_LAUNCH_EVENT.onlineActivity.time} • {BRAND_LAUNCH_EVENT.onlineActivity.summary}
+                    </div>
+                  </div>
                 </div>
-                <h4 className="font-serif font-bold text-base text-amber-200">
-                  {BRAND_LAUNCH_EVENT.onlineActivity.title}
-                </h4>
-                <div className="text-[11px] text-amber-300 font-semibold">
-                  Thời gian: {BRAND_LAUNCH_EVENT.onlineActivity.time}
+
+                <div className="text-sm text-stone-200 leading-relaxed">
+                  <span className="font-semibold text-amber-200">Đối tượng tham gia:</span> {BRAND_LAUNCH_EVENT.onlineActivity.participants}
                 </div>
-                <p className="text-sm text-stone-300 leading-relaxed">
-                  Chụp ảnh / quay video check-in tại các điểm di tích Huế, đăng bài kèm hashtag trên Fanpage để nhận giải.
-                </p>
+
+                <div className="space-y-1.5 text-sm text-stone-200 leading-relaxed">
+                  <div className="font-semibold text-amber-200">Thể lệ tham gia:</div>
+                  <ul className="list-disc list-inside space-y-1 text-stone-300">
+                    {BRAND_LAUNCH_EVENT.onlineActivity.rules.map((rule, idx) => (
+                      <li key={idx}>{rule}</li>
+                    ))}
+                  </ul>
+                </div>
               </div>
-              <div className="pt-3 border-t border-white/10 text-xs text-amber-300 font-medium">
-                🎁 Giải thưởng: {BRAND_LAUNCH_EVENT.onlineActivity.prize}
+
+              <div className="pt-3 border-t border-white/10 text-sm text-amber-300 font-medium">
+                🎁 <span className="font-bold">Cơ cấu giải thưởng:</span> {BRAND_LAUNCH_EVENT.onlineActivity.prize}
               </div>
             </div>
 
-            {/* Offline 1 */}
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 space-y-3 flex flex-col justify-between">
-              <div className="space-y-2">
-                <div className="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400">
-                  <Camera className="w-5 h-5" />
+            {/* Offline Events */}
+            <div className="lg:col-span-5 flex flex-col gap-6">
+              {BRAND_LAUNCH_EVENT.offlineEvents.map((ev, idx) => (
+                <div
+                  key={ev.id}
+                  className="flex-1 bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 flex flex-col justify-center space-y-3"
+                >
+                  <div className="flex items-center gap-3">
+                    <div className="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400 flex-shrink-0">
+                      {idx === 0 ? <Camera className="w-5 h-5" /> : <Layers className="w-5 h-5" />}
+                    </div>
+                    <span className="text-xs font-bold uppercase tracking-wider text-amber-300">
+                      Hoạt động offline
+                    </span>
+                  </div>
+                  <h4 className="font-serif font-bold text-lg text-amber-100 leading-snug">
+                    {ev.name}
+                  </h4>
+                  <div className="text-sm text-amber-300 font-semibold flex items-center gap-1.5">
+                    <Calendar className="w-4 h-4 text-amber-400" />
+                    <span>Thời gian: {ev.time}</span>
+                  </div>
                 </div>
-                <h4 className="font-serif font-bold text-base text-amber-200">
-                  {BRAND_LAUNCH_EVENT.offlineEvents[0].name}
-                </h4>
-                <div className="text-[11px] text-amber-300 font-semibold">
-                  Thời gian: {BRAND_LAUNCH_EVENT.offlineEvents[0].time}
-                </div>
-                <p className="text-sm text-stone-300 leading-relaxed">
-                  {BRAND_LAUNCH_EVENT.offlineEvents[0].description}
-                </p>
-              </div>
-              <div className="pt-3 border-t border-white/10 text-xs text-stone-400">
-                Địa điểm: {BRAND_LAUNCH_EVENT.offlineEvents[0].location}
-              </div>
-            </div>
-
-            {/* Offline 2 */}
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 space-y-3 flex flex-col justify-between">
-              <div className="space-y-2">
-                <div className="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400">
-                  <Layers className="w-5 h-5" />
-                </div>
-                <h4 className="font-serif font-bold text-base text-amber-200">
-                  {BRAND_LAUNCH_EVENT.offlineEvents[1].name}
-                </h4>
-                <div className="text-[11px] text-amber-300 font-semibold">
-                  Thời gian: {BRAND_LAUNCH_EVENT.offlineEvents[1].time}
-                </div>
-                <p className="text-sm text-stone-300 leading-relaxed">
-                  {BRAND_LAUNCH_EVENT.offlineEvents[1].description}
-                </p>
-              </div>
-              <div className="pt-3 border-t border-white/10 text-xs text-stone-400">
-                Địa điểm: {BRAND_LAUNCH_EVENT.offlineEvents[1].location}
-              </div>
+              ))}
             </div>
           </div>
 
-          <div className="text-center pt-4">
+          <div className="text-center pt-2">
             <a
               href={COMPANY_INFO.facebook}
               target="_blank"
