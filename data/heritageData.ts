@@ -74,12 +74,12 @@ export const COMPANY_INFO = {
 export const HERITAGE_SITES: HeritageSite[] = [
   {
     id: "dai-noi",
-    name: "Đại Nội Huế",
-    vietnameseTitle: "Đại Nội Huế (Hoàng Thành & Tử Cấm Thành)",
+    name: "Đại Nội",
+    vietnameseTitle: "Đại Nội",
     englishName: "Hue Imperial City",
     category: "hoang-cung",
     address: "Phường Phú Xuân, TP Huế, Việt Nam",
-    mapUrl: "https://maps.google.com/?q=Hue+Imperial+City",
+    mapUrl: "https://maps.app.goo.gl/fCVuZKaGxghvkEKg6",
     priceAdult: 200000,
     priceChild: 40000,
     thumbnail: "/images/hue/dai-noi/img_0566.jpg",
@@ -88,14 +88,14 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/dai-noi/img_0568.jpg",
       "/images/hue/dai-noi/img_0595.png"
     ],
-    shortDesc: "Trung tâm chính trị, văn hóa của triều Nguyễn, nơi lưu giữ kho tàng kiến trúc cung đình tráng lệ cùng Nhã nhạc cung đình Huế.",
+    shortDesc: "Kinh thành Huế là trung tâm chính trị, văn hóa của triều Nguyễn và là một phần quan trọng của Quần thể di tích Cố đô Huế được UNESCO công nhận là Di sản Văn hóa Thế giới.",
     fullDesc: [
       "Kinh thành Huế là nơi đóng đô của triều Nguyễn từ năm 1805 đến năm 1945, được vua Gia Long khởi công xây dựng và vua Minh Mạng hoàn thiện vào năm 1832. Công trình nằm ở bờ Bắc sông Hương, có diện tích hơn 500 ha, kết hợp kiến trúc thành lũy phương Tây với kiến trúc truyền thống phương Đông.",
       "Tổng thể Kinh thành gồm ba vòng thành: Kinh Thành, Hoàng Thành và Tử Cấm Thành. Trong đó, Hoàng Thành là nơi tổ chức các nghi lễ và thờ các vua Nguyễn; Tử Cấm Thành là khu vực sinh hoạt riêng của vua và hoàng gia. Kinh thành còn có hệ thống cửa thành, pháo đài, cung điện và nhiều công trình kiến trúc đặc sắc.",
-      "Kinh thành Huế là trung tâm chính trị, văn hóa của triều Nguyễn và là một phần quan trọng của Quần thể di tích Cố đô Huế được UNESCO công nhận là Di sản Văn hóa Thế giới năm 1993."
+      "Kinh thành Huế là trung tâm chính trị, văn hóa của triều Nguyễn và là một phần quan trọng của Quần thể di tích Cố đô Huế được UNESCO công nhận là Di sản Văn hóa Thế giới."
     ],
-    architecture: "Kiến trúc cung đình đỉnh cao với hệ thống Ngọ Môn, Điện Thái Hòa, Thế Miếu, Hiển Lâm Các, Cung Diên Thọ và hệ thống mái ngói lưu ly đặc trưng phản ánh quan niệm thẩm mỹ và trật tự vương triều.",
-    history: "Xây dựng từ năm 1805 dưới thời vua Gia Long và hoàn thành năm 1832 dưới triều vua Minh Mạng, tồn tại qua 143 năm lịch sử triều Nguyễn.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)",
     featured: true
@@ -107,7 +107,7 @@ export const HERITAGE_SITES: HeritageSite[] = [
     englishName: "Mausoleum of Emperor Tu Duc",
     category: "lang-tam",
     address: "Phường Thủy Xuân, TP Huế, Việt Nam",
-    mapUrl: "https://maps.google.com/?q=Tomb+of+Tu+Duc",
+    mapUrl: "https://maps.app.goo.gl/Pgea2twVMEcD4RVj8",
     priceAdult: 150000,
     priceChild: 30000,
     thumbnail: "/images/hue/lang-tu-duc/img_0572.jpg",
@@ -116,14 +116,14 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/lang-tu-duc/img_0573.jpg",
       "/images/hue/lang-tu-duc/img_0575.jpg"
     ],
-    shortDesc: "Không gian lăng tẩm thơ mộng bậc nhất, hài hòa giữa hồ Lưu Khiêm, đồi thông xanh và tâm hồn thi sĩ của vị vua triều Nguyễn.",
+    shortDesc: "Lăng Tự Đức nổi bật bởi kiến trúc mềm mại, đường đi uốn lượn và cảnh quan thơ mộng, thể hiện tâm hồn thi sĩ, sở thích nghệ thuật và phong cách sống của vua Tự Đức.",
     fullDesc: [
       "Lăng Tự Đức nằm tại phường Thủy Xuân, thành phố Huế, được xây dựng dưới triều vua Tự Đức. Ban đầu, công trình có tên là Vạn Niên Cơ, sau đổi thành Khiêm Cung và được gọi là Khiêm Lăng sau khi vua qua đời.",
       "Lăng có không gian rộng lớn, gồm hai khu vực chính là khu tẩm điện và khu lăng mộ, được bố trí hài hòa với hồ Lưu Khiêm, đồi thông và cây xanh. Các công trình tiêu biểu gồm Khiêm Cung Môn, điện Hòa Khiêm, điện Lương Khiêm, Minh Khiêm Đường và Xung Khiêm Tạ.",
       "Lăng Tự Đức nổi bật bởi kiến trúc mềm mại, đường đi uốn lượn và cảnh quan thơ mộng, thể hiện tâm hồn thi sĩ, sở thích nghệ thuật và phong cách sống của vua Tự Đức."
     ],
-    architecture: "Kiến trúc uốn lượn không gò bó theo đường thẳng, lấy hồ Lưu Khiêm làm trung tâm sinh khí với nhà hát cổ Minh Khiêm Đường và nhà thủy tạ tao nhã.",
-    history: "Khởi công năm 1864, hoàn thành năm 1867, là nơi vua Tự Đức lui về nghỉ ngơi, ngâm thơ và làm việc lúc sinh thời.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)",
     featured: true
@@ -132,10 +132,10 @@ export const HERITAGE_SITES: HeritageSite[] = [
     id: "lang-minh-mang",
     name: "Lăng Minh Mạng (Hiếu Lăng)",
     vietnameseTitle: "Lăng Minh Mạng (Hiếu Lăng)",
-    englishName: "Mausoleum of Emperor Minh Mang",
+    englishName: "Minh Mang tomb entrance",
     category: "lang-tam",
-    address: "Xã Hương Thọ, TP Huế (gần ngã ba Bằng Lãng)",
-    mapUrl: "https://maps.google.com/?q=Tomb+of+Minh+Mang",
+    address: "Phường Kim Long, TP Huế",
+    mapUrl: "https://maps.app.goo.gl/cxzmQ6hSAosQB8XMA",
     priceAdult: 150000,
     priceChild: 30000,
     thumbnail: "/images/hue/lang-minh-mang/img_0577.jpg",
@@ -144,14 +144,14 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/lang-minh-mang/img_0578.jpg",
       "/images/hue/lang-minh-mang/img_0579.jpg"
     ],
-    shortDesc: "Công trình uy nghi, đối xứng chuẩn mực dọc theo trục Thần đạo dài 700m giữa khung cảnh non nước hữu tình của ngã ba Bằng Lãng.",
+    shortDesc: "Lăng Minh Mạng nổi bật với bố cục cân đối, kiến trúc trang nghiêm và sự kết hợp hài hòa giữa thiên nhiên với nghệ thuật kiến trúc cung đình Nguyễn.",
     fullDesc: [
-      "Lăng Minh Mạng được xây dựng từ năm 1840, dưới triều vua Minh Mạng, và hoàn thành năm 1843 dưới thời vua Thiệu Trị. Lăng nằm gần ngã ba Bằng Lãng, nơi hợp lưu của hai nhánh Tả Trạch và Hữu Trạch tạo thành sông Hương thơ mộng.",
-      "Quần thể lăng được quy hoạch đối xứng nghiêm ngặt theo trục Thần đạo dài khoảng 700 m, bao gồm các công trình như Đại Hồng Môn, Bái Đình, Bi Đình, sân triều lễ và khu vực lăng mộ. Xen giữa các công trình là hồ sen Tân Nguyệt, đồi thông và cảnh quan thiên nhiên.",
-      "Lăng Minh Mạng nổi bật với bố cục cân đối, kiến trúc trang nghiêm và sự kết hợp hài hòa tuyệt đối giữa thiên nhiên với nghệ thuật kiến trúc cung đình triều Nguyễn."
+      "Lăng Minh Mạng được xây dựng từ năm 1840, dưới triều vua Minh Mạng, và hoàn thành năm 1843 dưới thời vua Thiệu Trị. Lăng nằm gần ngã ba Bằng Lãng, nơi hợp lưu của hai nhánh Tả Trạch và Hữu Trạch tạo thành sông Hương.",
+      "Quần thể lăng được quy hoạch đối xứng theo trục Thần đạo dài khoảng 700 m, bao gồm các công trình như Đại Hồng Môn, Bái Đình, Bi Đình, sân triều lễ và khu vực lăng mộ. Xen giữa các công trình là hồ nước, đồi thông và cảnh quan thiên nhiên.",
+      "Lăng Minh Mạng nổi bật với bố cục cân đối, kiến trúc trang nghiêm và sự kết hợp hài hòa giữa thiên nhiên với nghệ thuật kiến trúc cung đình Nguyễn."
     ],
-    architecture: "Quy hoạch đăng đối hoàn hảo theo trục Thần đạo xuyên suốt, thể hiện tư tưởng Nho giáo sâu sắc và uy quyền tối thượng của bậc minh quân.",
-    history: "Được vua Minh Mạng chọn vị trí năm 1840 và vua Thiệu Trị tiếp tục xây dựng hoàn tất vào năm 1843.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)",
     featured: true
@@ -162,8 +162,8 @@ export const HERITAGE_SITES: HeritageSite[] = [
     vietnameseTitle: "Lăng Khải Định (Ứng Lăng)",
     englishName: "Mausoleum of Emperor Khai Dinh",
     category: "lang-tam",
-    address: "Phường Thủy Xuân, Núi Châu Chữ, TP Huế",
-    mapUrl: "https://maps.google.com/?q=Tomb+of+Khai+Dinh",
+    address: "Phường Thủy Xuân, TP Huế",
+    mapUrl: "https://maps.app.goo.gl/kAJsVCDrQtY3AeVG9",
     priceAdult: 150000,
     priceChild: 30000,
     thumbnail: "/images/hue/lang-khai-dinh/img_0580.jpg",
@@ -172,14 +172,14 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/lang-khai-dinh/img_0581.jpg",
       "/images/hue/lang-khai-dinh/img_0584.jpg"
     ],
-    shortDesc: "Đỉnh cao tuyệt mỹ của nghệ thuật khảm sành sứ và thủy tinh màu, giao thoa độc đáo giữa kiến trúc phương Đông và phương Tây.",
+    shortDesc: "Lăng Khải Định là công trình tiêu biểu cho sự giao thoa văn hóa Đông – Tây trong kiến trúc thời Nguyễn cuối kỳ, đồng thời phản ánh cá tính và thị hiếu nghệ thuật của nhà vua.",
     fullDesc: [
-      "Lăng Khải Định được khởi công ngày 4/9/1920 và hoàn thành sau 11 năm xây dựng kỳ công. Lăng tọa lạc trên triền núi Châu Chữ, có diện tích tương đối nhỏ nhưng kiến trúc vô cùng công phu và tinh xảo.",
-      "Công trình nổi bật với 127 bậc cấp đá xám, hệ thống tượng quan quân chầu hầu, nhà bia bát giác và cung Thiên Định tráng lệ. Kiến trúc là sự giao thoa giữa nghệ thuật truyền thống Việt Nam với các phong cách phương Tây như Roman, Gothic, cùng ảnh hưởng từ kiến trúc Ấn Độ và Phật giáo.",
-      "Nội thất cung Thiên Định được trang trí bằng hàng triệu mảnh sành sứ, chén đĩa cổ và thủy tinh màu ghép thành các bức phù điêu Cửu Long Ẩn Vân tinh xảo bậc nhất thế giới."
+      "Lăng Khải Định được khởi công ngày 4/9/1920 và hoàn thành sau 11 năm xây dựng. Lăng tọa lạc trên núi Châu Chữ, có diện tích tương đối nhỏ nhưng kiến trúc rất công phu và tinh xảo.",
+      "Công trình nổi bật với 127 bậc cấp, hệ thống tượng đá, nhà bia và cung Thiên Định. Kiến trúc là sự giao thoa giữa nghệ thuật truyền thống Việt Nam với các phong cách phương Tây như Roman, Gothic, cùng ảnh hưởng từ kiến trúc Ấn Độ và Phật giáo. Nội thất được trang trí bằng sành sứ, thủy tinh màu và các họa tiết khảm tinh xảo.",
+      "Lăng Khải Định là công trình tiêu biểu cho sự giao thoa văn hóa Đông – Tây trong kiến trúc thời Nguyễn cuối kỳ, đồng thời phản ánh cá tính và thị hiếu nghệ thuật của nhà vua."
     ],
-    architecture: "Nghệ thuật ghép khảm sành sứ thượng thừa kết hợp bê tông sắt thép hiện đại với bức bích họa 'Cửu Long Ẩn Vân' trên trần cung Thiên Định.",
-    history: "Xây dựng từ năm 1920 đến 1931 qua 2 đời vua Khải Định và Bảo Đại mới hoàn tất.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)",
     featured: true
@@ -190,8 +190,8 @@ export const HERITAGE_SITES: HeritageSite[] = [
     vietnameseTitle: "Lăng Gia Long (Thiên Thọ Lăng)",
     englishName: "Mausoleum of Emperor Gia Long",
     category: "lang-tam",
-    address: "Phường Kim Long, TP Huế (vùng đồi Hương Thọ)",
-    mapUrl: "https://maps.google.com/?q=Tomb+of+Gia+Long",
+    address: "Phường Kim Long, TP Huế",
+    mapUrl: "https://maps.app.goo.gl/ttXQ5YfnY158JTHh7",
     priceAdult: 150000,
     priceChild: 0,
     thumbnail: "/images/hue/lang-gia-long/img_0587.jpg",
@@ -200,14 +200,41 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/lang-gia-long/img_0588.jpg",
       "/images/hue/lang-gia-long/img_0596.jpg"
     ],
-    shortDesc: "Khu lăng cổ kính và hoang sơ nhất của vị vua khai sáng triều Nguyễn, nổi bật với hai ngôi mộ song táng uy nghi giữa núi rừng Đại Thiên Thọ.",
+    shortDesc: "Lăng Gia Long nổi bật bởi vẻ đẹp cổ kính, không gian rộng lớn và sự hòa quyện giữa kiến trúc với núi rừng tự nhiên.",
     fullDesc: [
-      "Lăng Gia Long được xây dựng trong giai đoạn 1814–1820, là quần thể lăng mộ của vua Gia Long, Thừa Thiên Cao Hoàng hậu và nhiều thành viên hoàng tộc. Khu lăng nằm giữa vùng núi đồi rộng lớn, với núi Đại Thiên Thọ làm tiền án và hệ thống núi bao quanh tạo nên cảnh quan tự nhiên hùng vĩ.",
-      "Lăng gồm ba khu vực chính: khu lăng mộ vua và Hoàng hậu, khu tẩm điện với điện Minh Thành và khu bia tưởng niệm. Điểm đặc biệt là hai ngôi mộ của vua Gia Long và Hoàng hậu được đặt song táng cạnh nhau dưới bóng thông già, thể hiện tình nghĩa thủy chung son sắt.",
-      "Lăng Gia Long nổi bật bởi vẻ đẹp cổ kính, không gian khoáng đạt và sự hòa quyện hoàn mỹ giữa kiến trúc nhân tạo với thiên nhiên non nước hoang sơ."
+      "Lăng Gia Long được xây dựng trong giai đoạn 1814–1820, là quần thể lăng mộ của vua Gia Long, Hoàng hậu và nhiều thành viên hoàng tộc. Khu lăng nằm giữa vùng núi đồi rộng lớn, với núi Đại Thiên Thọ làm tiền án và hệ thống núi bao quanh tạo nên cảnh quan tự nhiên hùng vĩ.",
+      "Lăng gồm ba khu vực chính: khu lăng mộ vua và Hoàng hậu, khu tẩm điện với điện Minh Thành và khu bia tưởng niệm. Điểm đặc biệt là hai ngôi mộ của vua Gia Long và Hoàng hậu được đặt cạnh nhau, thể hiện quan niệm về sự hòa hợp và thủy chung.",
+      "Lăng Gia Long nổi bật bởi vẻ đẹp cổ kính, không gian rộng lớn và sự hòa quyện giữa kiến trúc với núi rừng tự nhiên."
     ],
-    architecture: "Kiến trúc mộc mạc, bền bỉ bằng đá thanh thô mộc, bao bọc bởi quần thể đồi núi phong thủy tự nhiên nguyên sơ.",
-    history: "Xây dựng từ năm 1814 đến năm 1820 khi vua Gia Long băng hà.",
+    architecture: "",
+    history: "",
+    summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
+    winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
+  },
+  {
+    id: "lang-thieu-tri",
+    name: "Lăng Thiệu Trị (Xương Lăng)",
+    vietnameseTitle: "Lăng Thiệu Trị (Xương Lăng)",
+    englishName: "Mausoleum of Emperor Thieu Tri",
+    category: "lang-tam",
+    address: "Phường Thuận Hóa, TP Huế",
+    mapUrl: "https://maps.app.goo.gl/KEdHi7A8bwgRuNcF9",
+    priceAdult: 50000,
+    priceChild: 0,
+    thumbnail: "/images/hue/lang-thieu-tri/img_0589.png",
+    images: [
+      "/images/hue/lang-thieu-tri/img_0589.png",
+      "/images/hue/lang-thieu-tri/img_0590.png",
+      "/images/hue/lang-thieu-tri/img_0591.png"
+    ],
+    shortDesc: "Điểm đặc biệt của lăng là không có la thành bao quanh, thể hiện phong cách kiến trúc giản dị, gần gũi thiên nhiên và quan niệm tiết kiệm của vua Thiệu Trị.",
+    fullDesc: [
+      "Lăng Thiệu Trị được xây dựng năm 1848 dưới triều vua Tự Đức, tại làng Cư Chánh, thành phố Huế. Công trình có hướng quay về phía Tây Bắc, khác với nhiều lăng tẩm khác của triều Nguyễn.",
+      "Lăng gồm hai khu vực chính là khu lăng mộ và khu tẩm điện. Kiến trúc kết hợp các yếu tố của lăng Gia Long và lăng Minh Mạng, với những công trình tiêu biểu như Bái Đình, Bi Đình, lầu Đức Hinh và điện Biểu Đức.",
+      "Điểm đặc biệt của lăng là không có la thành bao quanh, thay vào đó là đồng ruộng và vườn cây xanh. Công trình thể hiện phong cách kiến trúc giản dị, gần gũi thiên nhiên và quan niệm tiết kiệm, hạn chế hao tổn sức dân của vua Thiệu Trị."
+    ],
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
   },
@@ -218,7 +245,7 @@ export const HERITAGE_SITES: HeritageSite[] = [
     englishName: "Mausoleum of Emperor Dong Khanh",
     category: "lang-tam",
     address: "Phường Thủy Xuân, TP Huế",
-    mapUrl: "https://maps.google.com/?q=Tomb+of+Dong+Khanh",
+    mapUrl: "https://maps.app.goo.gl/MJ39sjLqFWfkPELd6",
     priceAdult: 100000,
     priceChild: 0,
     thumbnail: "/images/hue/lang-dong-khanh/img_0592.jpg",
@@ -227,41 +254,40 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/lang-dong-khanh/img_0593.jpg",
       "/images/hue/lang-dong-khanh/img_0594.jpg"
     ],
-    shortDesc: "Công trình phản ánh sự chuyển tiếp rõ rệt từ phong cách kiến trúc thuần truyền thống sang phong cách tân cổ điển Á - Âu.",
+    shortDesc: "Lăng Đồng Khánh có giá trị lịch sử và kiến trúc, phản ánh sự chuyển biến của nghệ thuật xây dựng lăng tẩm Nguyễn trong giai đoạn cuối thế kỷ XIX và đầu thế kỷ XX.",
     fullDesc: [
       "Lăng Đồng Khánh nằm tại phường Thủy Xuân, thành phố Huế. Công trình hình thành từ điện Truy Tư, vốn được xây dựng để thờ cha của vua Đồng Khánh là Kiên Thái Vương. Sau khi vua qua đời năm 1888, điện được đổi thành điện Ngưng Hy để thờ vua và khu lăng được gọi là Tư Lăng.",
-      "Đến thời vua Khải Định, lăng mộ và điện thờ tiếp tục được tu sửa, hoàn thiện. Quần thể gồm khu điện thờ Ngưng Hy với nghệ thuật sơn son thiếp vàng tráng lệ, Bái Đình, Bi Đình và khu mộ vua mang hơi thở phong cách mới.",
-      "Lăng Đồng Khánh có giá trị lịch sử và kiến trúc quý giá, phản ánh bước ngoặt giao thoa văn hóa nghệ thuật xây dựng lăng tẩm cuối thế kỷ XIX đầu thế kỷ XX."
+      "Đến thời vua Khải Định, lăng mộ và điện thờ tiếp tục được tu sửa, hoàn thiện. Quần thể gồm khu điện thờ, Bái Đình, Bi Đình và khu mộ vua.",
+      "Lăng Đồng Khánh có giá trị lịch sử và kiến trúc, phản ánh sự chuyển biến của nghệ thuật xây dựng lăng tẩm Nguyễn trong giai đoạn cuối thế kỷ XIX và đầu thế kỷ XX."
     ],
-    architecture: "Điện Ngưng Hy là mẫu mực tráng lệ của nghệ thuật chạm khắc gỗ và sơn thếp son vàng rực rỡ truyền thống kết hợp ngói tây, kính màu.",
-    history: "Trải qua 35 năm xây dựng từ thời Đồng Khánh (1888) đến đời Khải Định (1923) mới hoàn thiện trọn vẹn.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
   },
   {
-    id: "lang-thieu-tri",
-    name: "Lăng Thiệu Trị (Xương Lăng)",
-    vietnameseTitle: "Lăng Thiệu Trị (Xương Lăng)",
-    englishName: "Mausoleum of Emperor Thieu Tri",
+    id: "lang-duc-duc",
+    name: "Lăng Dục Đức (An Lăng)",
+    vietnameseTitle: "Lăng Dục Đức (An Lăng)",
+    englishName: "Tomb of Dục Đức",
     category: "lang-tam",
-    address: "Làng Cư Chánh, Phường Thuận Hóa, TP Huế",
-    mapUrl: "https://maps.google.com/?q=Tomb+of+Thieu+Tri",
+    address: "Phường An Cựu, TP Huế",
+    mapUrl: "https://maps.app.goo.gl/AweWdoNPNoZR5geW7",
     priceAdult: 50000,
     priceChild: 0,
-    thumbnail: "/images/hue/lang-thieu-tri/img_0589.png",
+    thumbnail: "/images/hue/lang-duc-duc/lang-duc-duc.webp",
     images: [
-      "/images/hue/lang-thieu-tri/img_0589.png",
-      "/images/hue/lang-thieu-tri/img_0590.png",
-      "/images/hue/lang-thieu-tri/img_0591.png"
+      "/images/hue/lang-duc-duc/lang-duc-duc.webp",
+      "/images/hue/lang-duc-duc/lang_vua_duc_duc_03.jpeg"
     ],
-    shortDesc: "Vẻ đẹp thanh tịnh, giản dị và gần gũi với thiên nhiên, công trình không có la thành bao bọc mà tựa vào đồng ruộng làng quê thanh bình.",
+    shortDesc: "Lăng Dục Đức, còn gọi là An Lăng, là nơi an nghỉ của vua Dục Đức và hai vị vua thuộc các thế hệ sau là Thành Thái và Duy Tân.",
     fullDesc: [
-      "Lăng Thiệu Trị được xây dựng năm 1848 dưới triều vua Tự Đức, tại làng Cư Chánh, thành phố Huế. Công trình có hướng quay về phía Tây Bắc, khác biệt với nhiều lăng tẩm khác của triều Nguyễn.",
-      "Lăng gồm hai khu vực chính là khu lăng mộ và khu tẩm điện. Kiến trúc kết hợp khéo léo các yếu tố mẫu mực của lăng Gia Long và lăng Minh Mạng, với những công trình tiêu biểu như Bái Đình, Bi Đình, lầu Đức Hinh và điện Biểu Đức.",
-      "Điểm đặc biệt của lăng là không xây la thành khép kín bao quanh, thay vào đó là đồng ruộng xanh ngát và vườn cây ăn trái xum xuê. Công trình thể hiện quan niệm sống tiết kiệm, giảm bớt chi phí và hạn chế hao tổn sức dân của vua Thiệu Trị."
+      "Lăng Dục Đức, còn gọi là An Lăng, là nơi an nghỉ của vua Dục Đức và hai vị vua thuộc các thế hệ sau là Thành Thái và Duy Tân. Công trình được hình thành từ năm 1884, có quy mô giản dị hơn nhiều lăng tẩm khác của triều Nguyễn.",
+      "Lăng gồm hai khu vực chính là điện Long Ân và khu lăng mộ vua cùng Hoàng hậu. Kiến trúc mang phong cách truyền thống Việt Nam, không quá cầu kỳ, hòa hợp với cảnh quan thiên nhiên yên tĩnh.",
+      "Lăng Dục Đức gắn liền với số phận bi thảm của vua Dục Đức và những biến động chính trị cuối triều Nguyễn. Đây là di tích có giá trị lịch sử, giúp tìm hiểu về các vị vua và giai đoạn suy yếu của chế độ phong kiến Việt Nam."
     ],
-    architecture: "Tách biệt giữa khu tẩm và khu lăng bằng hồ nước bán nguyệt, đường nét mộc mạc hòa lẫn với hương lúa đồng nội.",
-    history: "Được xây dựng thần tốc chỉ trong chưa đầy 10 tháng vào năm 1848 theo di nguyện của vua Thiệu Trị.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
   },
@@ -280,52 +306,26 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/cung-an-dinh/img_0597.jpg",
       "/images/hue/cung-an-dinh/img_0598.jpg"
     ],
-    shortDesc: "Viên ngọc kiến trúc tân cổ điển Á - Âu bên bờ sông An Cựu, nơi từng ghi dấu cuộc đời thăng trầm của vua Bảo Đại và Hoàng hậu Nam Phương.",
+    shortDesc: "Cung An Định là công trình tiêu biểu cho sự giao thoa kiến trúc Đông – Tây và phong cách tân cổ điển ở Huế đầu thế kỷ XX.",
     fullDesc: [
-      "Cung An Định nằm tại đường Phan Đình Phùng, thành phố Huế, bên bờ sông An Cựu thơ mộng. Công trình ban đầu được lập thành phủ An Định năm 1902, sau đó được vua Khải Định cải tạo thành cung điện nguy nga vào năm 1917 và hoàn thành năm 1919. Đây từng là nơi ở của vua Bảo Đại, Nam Phương Hoàng hậu và gia đình.",
-      "Cung có diện tích hơn 23.000 m², ban đầu gồm nhiều công trình tráng lệ, hiện còn nổi bật ba công trình chính: cổng cung chạm đắp tinh vi, đình Trung Lập hình bát giác và lầu Khải Tường. Lầu Khải Tường là công trình quan trọng nhất, cao ba tầng mang phong cách lâu đài châu Âu kết hợp nghệ thuật trang trí truyền thống Việt Nam.",
-      "Cung An Định là công trình tiêu biểu cho sự giao thoa văn hóa mỹ thuật Đông – Tây và là biểu tượng của phong cách tân cổ điển ở xứ Huế đầu thế kỷ XX."
+      "Cung An Định nằm tại số 97 đường Phan Đình Phùng, thành phố Huế, bên bờ sông An Cựu. Công trình ban đầu được lập thành phủ An Định năm 1902, sau đó được vua Khải Định cải tạo thành cung điện vào năm 1917 và hoàn thành năm 1919. Đây từng là nơi ở của vua Bảo Đại và gia đình.",
+      "Cung có diện tích hơn 23.000 m², ban đầu gồm nhiều công trình nhưng hiện còn nổi bật ba công trình chính: cổng cung, đình Trung Lập và lầu Khải Tường. Lầu Khải Tường là công trình quan trọng nhất, cao ba tầng, mang phong cách lâu đài châu Âu kết hợp nghệ thuật trang trí truyền thống Việt Nam.",
+      "Cung An Định là công trình tiêu biểu cho sự giao thoa kiến trúc Đông – Tây và phong cách tân cổ điển ở Huế đầu thế kỷ XX."
     ],
-    architecture: "Kiến trúc lâu đài châu Âu kết hợp bích họa 6 bức tranh phong cảnh lăng tẩm các vua triều Nguyễn trên tường tiền sảnh lầu Khải Tường.",
-    history: "Khởi lập từ năm 1902 và hoàn thành mở rộng năm 1919.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)",
     featured: true
   },
   {
-    id: "lang-duc-duc",
-    name: "Lăng Dục Đức (An Lăng)",
-    vietnameseTitle: "Lăng Dục Đức (An Lăng)",
-    englishName: "Tomb of Duc Duc",
-    category: "lang-tam",
-    address: "Phường An Cựu, TP Huế",
-    mapUrl: "https://maps.google.com/?q=Tomb+of+Duc+Duc",
-    priceAdult: 50000,
-    priceChild: 0,
-    thumbnail: "/images/hue/lang-duc-duc/lang-duc-duc.webp",
-    images: [
-      "/images/hue/lang-duc-duc/lang-duc-duc.webp",
-      "/images/hue/lang-duc-duc/lang_vua_duc_duc_03.jpeg"
-    ],
-    shortDesc: "Nơi an nghỉ giản dị của ba vị vua yêu nước và bi tráng triều Nguyễn: Dục Đức, Thành Thái và Duy Tân.",
-    fullDesc: [
-      "Lăng Dục Đức, còn gọi là An Lăng, là nơi an nghỉ của vua Dục Đức và hai vị vua thuộc các thế hệ sau là Thành Thái và Duy Tân. Công trình được hình thành từ năm 1884, có quy mô giản dị hơn nhiều lăng tẩm khác của triều Nguyễn.",
-      "Lăng gồm hai khu vực chính là điện Long Ân và khu lăng mộ vua cùng Hoàng hậu. Kiến trúc mang phong cách truyền thống Việt Nam, không quá cầu kỳ, hòa hợp với cảnh quan thiên nhiên yên tĩnh.",
-      "Lăng Dục Đức gắn liền với số phận bi tráng của vua Dục Đức và lòng yêu nước quật cường của vua Thành Thái, Duy Tân giữa những biến động chính trị cuối triều Nguyễn."
-    ],
-    architecture: "Kiến trúc trang nhã, điện Long Ân bằng gỗ lim với mái ngói lưu ly cổ kính.",
-    history: "Xây dựng năm 1889 bởi vua Thành Thái để thờ phụ hoàng Dục Đức.",
-    summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
-    winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
-  },
-  {
     id: "ho-quyen",
     name: "Hổ Quyền",
-    vietnameseTitle: "Di tích Hổ Quyền (Đấu trường Voi - Hổ)",
-    englishName: "Ho Quyen Coliseum",
+    vietnameseTitle: "Hổ Quyền",
+    englishName: "Ho Quyen",
     category: "di-tich-khac",
     address: "373 Bùi Thị Xuân, Phường Thủy Xuân, TP Huế",
-    mapUrl: "https://maps.google.com/?q=Ho+Quyen+Hue",
+    mapUrl: "https://maps.app.goo.gl/YE6gRuPa9Lm2aBcT8",
     priceAdult: 50000,
     priceChild: 0,
     thumbnail: "/images/hue/ho-quyen/ho-quyen-3_1633806500.webp",
@@ -333,25 +333,25 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/ho-quyen/ho-quyen-3_1633806500.webp",
       "/images/hue/ho-quyen/ho-quyen-4_1633806807.webp"
     ],
-    shortDesc: "Đấu trường La Mã độc nhất vô nhị của Việt Nam thời phong kiến, nơi từng diễn ra những trận tỉ thí nảy lửa giữa voi và hổ.",
+    shortDesc: "Hổ Quyền là công trình kiến trúc độc đáo, phản ánh một hình thức sinh hoạt cung đình dưới triều Nguyễn và có giá trị lịch sử, văn hóa đặc biệt.",
     fullDesc: [
-      "Hổ Quyền được vua Minh Mạng cho xây dựng năm 1830 tại khu vực làng Nguyệt Biều, thành phố Huế. Đây là đấu trường dành riêng cho các trận quyết đấu giữa voi trận hoàng gia và mãnh hổ phục vụ hoạt động giải trí và luyện rèn dũng khí của triều đình.",
-      "Công trình có kết cấu hình vành khăn tròn kiên cố gồm hai vòng tường thành bằng gạch, vôi vữa và đá. Đấu trường có khu khán đài ngồi trang trọng dành cho vua, hoàng thân và binh lính; đối diện là hệ thống 5 cửa chuồng nhốt hổ cùng lối đưa voi chiến vào sân đấu.",
-      "Hổ Quyền là công trình kiến trúc quân sự và lễ hội vô cùng độc đáo, hiếm có trên thế giới, phản ánh đời sống phong tục cung đình triều Nguyễn."
+      "Hổ Quyền được vua Minh Mạng cho xây dựng năm 1830 tại khu vực làng Nguyệt Biều, thành phố Huế. Đây là đấu trường dành cho các trận đấu giữa voi và hổ phục vụ hoạt động giải trí của triều đình.",
+      "Công trình có hình vành khăn, gồm hai vòng tường thành kiên cố bằng gạch, vôi vữa và đá. Đấu trường có khu khán đài dành cho vua, hoàng tộc, quan lại và binh lính; đối diện là hệ thống chuồng hổ cùng lối đưa voi vào sân đấu.",
+      "Hổ Quyền là công trình kiến trúc độc đáo, phản ánh một hình thức sinh hoạt cung đình dưới triều Nguyễn và có giá trị lịch sử, văn hóa đặc biệt."
     ],
-    architecture: "Đấu trường hình vành tròn hở ngoài đường kính rộng 168m, cấu trúc bậc cấp và đường thông ngầm kiên cố.",
-    history: "Khởi dựng năm 1830 dưới triều Minh Mạng, trận đấu cuối cùng diễn ra năm 1904 dưới thời vua Thành Thái.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
   },
   {
     id: "dien-hon-chen",
-    name: "Điện Hòn Chén",
+    name: "Điện Hòn Chén (Huệ Nam Điện)",
     vietnameseTitle: "Điện Hòn Chén (Huệ Nam Điện)",
     englishName: "Hon Chen Shrine",
     category: "di-tich-khac",
-    address: "Núi Ngọc Trản, Xã Hương Thọ, TP Huế",
-    mapUrl: "https://maps.google.com/?q=Hon+Chen+Temple+Hue",
+    address: "Phường Phú Xuân, TP Huế, Việt Nam",
+    mapUrl: "https://maps.app.goo.gl/FvQS6Vq3YwUoSJR96",
     priceAdult: 50000,
     priceChild: 0,
     thumbnail: "/images/hue/dien-hon-chen/dien-hon-chen-3.webp",
@@ -359,14 +359,14 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/dien-hon-chen/dien-hon-chen-3.webp",
       "/images/hue/dien-hon-chen/dien-hon-chen-main.jpg"
     ],
-    shortDesc: "Trung tâm tín ngưỡng Thờ Mẫu linh thiêng bậc nhất xứ Huế, tọa lạc trên vách đá ngắm nhìn làn nước xanh ngắt của sông Hương.",
+    shortDesc: "Điện Hòn Chén nổi bật bởi sự kết hợp giữa tín ngưỡng Chăm và tín ngưỡng dân gian Việt Nam, đồng thời là trung tâm thờ Mẫu quan trọng của người dân Huế.",
     fullDesc: [
-      "Điện Hòn Chén nằm trên sườn núi Ngọc Trản dựng đứng, soi bóng bên bờ sông Hương. Ban đầu, nơi đây là đền thờ nữ thần Po Nagar của đồng bào Chăm. Về sau, tín ngưỡng này được người Việt tiếp thu và gắn với việc phụng thờ Thánh mẫu Thiên Y A Na.",
-      "Quần thể điện gồm khoảng 10 công trình, trong đó nổi bật là Minh Kính Đài, cùng các điện thờ, am và miếu nhỏ. Minh Kính Đài là nơi tổ chức các kỳ tế lễ long trọng, gồm ba cung thờ thần linh và thực hiện nghi lễ dâng hương hát văn hầu đồng.",
-      "Điện Hòn Chén nổi bật bởi sự giao lưu văn hóa Chăm - Việt và là tâm điểm của các lễ hội rước sắc rực rỡ sắc màu trên sông Hương vào tháng 3 và tháng 7 âm lịch hàng năm."
+      "Điện Hòn Chén nằm trên sườn núi Ngọc Trản, bên bờ sông Hương, thuộc khu vực Hương Thọ, thành phố Huế. Ban đầu, nơi đây là đền thờ nữ thần Po Nagar của người Chăm. Sau đó, tín ngưỡng này được người Việt tiếp nhận và gắn với việc thờ Thánh mẫu Thiên Y A Na.",
+      "Quần thể điện gồm khoảng 10 công trình, trong đó nổi bật là Minh Kính Đài, cùng các điện thờ, am và miếu nhỏ. Minh Kính Đài là nơi tổ chức tế lễ, gồm ba cung thờ các vị thần và phục vụ nghi thức dâng hương.",
+      "Điện Hòn Chén nổi bật bởi sự kết hợp giữa tín ngưỡng Chăm và tín ngưỡng dân gian Việt Nam, đồng thời là trung tâm thờ Mẫu quan trọng, gắn với lễ hội truyền thống và đời sống tâm linh của người dân Huế."
     ],
-    architecture: "Minh Kính Đài nguy nga trên triền đá dốc, hoa văn long phụng ghép sành sứ tinh xảo.",
-    history: "Có từ thời cổ Chămpa, được vua Đồng Khánh đại trùng tu và ban tên Huệ Nam Điện năm 1886.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
   },
@@ -376,8 +376,8 @@ export const HERITAGE_SITES: HeritageSite[] = [
     vietnameseTitle: "Đàn Nam Giao",
     englishName: "Nam Giao Esplanade",
     category: "di-tich-khac",
-    address: "Phường Thuận Hóa, TP Huế",
-    mapUrl: "https://maps.google.com/?q=Nam+Giao+Esplanade",
+    address: "Đàn Nam Giao, Phường Thuận Hóa, TP Huế",
+    mapUrl: "https://maps.app.goo.gl/GyhZhVA7CS8faukZ9",
     priceAdult: 50000,
     priceChild: 0,
     thumbnail: "/images/hue/dan-nam-giao/img_0600.jpg",
@@ -386,25 +386,25 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/dan-nam-giao/img_0602.jpg",
       "/images/hue/dan-nam-giao/img_0603.jpg"
     ],
-    shortDesc: "Nơi tôn nghiêm các bậc hoàng đế cử hành đại lễ tế Trời Đất, tượng trưng cho quan niệm vũ trụ Thiên – Địa – Nhân của bậc Thiên tử.",
+    shortDesc: "Đàn Nam Giao là di tích tiêu biểu cho nghi lễ cung đình và quan niệm vũ trụ Thiên – Địa – Nhân của triều Nguyễn.",
     fullDesc: [
-      "Đàn Nam Giao là nơi các vua Nguyễn tổ chức lễ tế trời đất long trọng, được vua Gia Long cho xây dựng năm 1803 và dời về vị trí hiện nay vào năm 1806.",
-      "Công trình gồm ba tầng đàn tượng trưng cho Thiên – Địa – Nhân (Trời – Đất – Người). Tầng trên cùng hình tròn (Viên Đàn) sơn xanh tượng trưng cho Trời; tầng giữa và tầng dưới hình vuông (Phương Đàn) sơn vàng và đỏ tượng trưng cho Đất và Con người. Bao quanh đàn tế là rừng thông xanh rì rào cùng Trai Cung, Thần Trù và Thần Khố.",
-      "Lễ tế Giao đầu tiên dưới triều Nguyễn diễn ra năm 1807 để cầu quốc thái dân an, mưa thuận gió hòa và khẳng định thiên mệnh cai trị của vương triều."
+      "Đàn Nam Giao là nơi các vua Nguyễn tổ chức lễ tế trời đất, được vua Gia Long cho xây dựng năm 1803 và chuyển đến vị trí hiện nay vào năm 1806.",
+      "Công trình gồm ba tầng đàn tượng trưng cho Thiên – Địa – Nhân (Trời – Đất – Người). Tầng trên cùng hình tròn tượng trưng cho trời; tầng giữa và tầng dưới hình vuông tượng trưng cho đất và con người. Xung quanh có các công trình phụ trợ như Trai Cung, Thần Trù và Thần Khố.",
+      "Lễ tế Giao đầu tiên dưới triều Nguyễn diễn ra năm 1807, nhằm cầu mong mưa thuận gió hòa, quốc thái dân an và thể hiện quyền lực thiêng liêng của nhà vua. Đàn Nam Giao là di tích tiêu biểu cho nghi lễ cung đình và quan niệm vũ trụ của triều Nguyễn."
     ],
-    architecture: "Kiến trúc đàn lộ thiên 3 tầng độc đáo thể hiện triết lý âm dương dịch học uyên thâm, bao bọc bởi tường hoa và thông cổ.",
-    history: "Xây dựng năm 1806, là đàn tế Trời duy nhất còn nguyên vẹn tại Việt Nam.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
   },
   {
     id: "chua-thien-mu",
-    name: "Chùa Thiên Mụ (Linh Mụ)",
-    vietnameseTitle: "Chùa Thiên Mụ (Linh Mụ Tự)",
+    name: "Chùa Thiên Mụ (chùa Linh Mụ)",
+    vietnameseTitle: "Chùa Thiên Mụ (chùa Linh Mụ)",
     englishName: "Thien Mu Pagoda",
     category: "di-tich-khac",
-    address: "Đồi Hà Khê, Phường Kim Long, TP Huế",
-    mapUrl: "https://maps.google.com/?q=Thien+Mu+Pagoda",
+    address: "Phường Kim Long, TP Huế",
+    mapUrl: "https://maps.app.goo.gl/sbmYAEsEwCTvzuQZ6",
     priceAdult: 0,
     priceChild: 0,
     thumbnail: "/images/hue/chua-thien-mu/khung-canh-tho-mong-ben-chua-thien-mu_1750782094.jpg",
@@ -412,25 +412,25 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/chua-thien-mu/khung-canh-tho-mong-ben-chua-thien-mu_1750782094.jpg",
       "/images/hue/chua-thien-mu/dien-dai-hung-chua-thien-mu_1750782012.jpg"
     ],
-    shortDesc: "Biểu tượng tâm linh ngàn đời của xứ Huế mộng mơ, soi bóng tháp Phước Duyên 7 tầng lung linh xuống dòng sông Hương êm đềm.",
+    shortDesc: "Chùa Thiên Mụ có giá trị lớn về lịch sử, kiến trúc và tín ngưỡng Phật giáo, trở thành biểu tượng văn hóa, tâm linh nổi tiếng của Huế.",
     fullDesc: [
-      "Chùa Thiên Mụ nằm trên đồi Hà Khê, bên bờ sông Hương, cách trung tâm thành phố Huế khoảng 5 km. Chùa được chúa Nguyễn Hoàng cho xây dựng năm 1601 và trở thành một trong những trung tâm Phật giáo quan trọng nhất của xứ Đàng Trong.",
-      "Công trình nổi bật với tháp Phước Duyên hình bát giác cao bảy tầng sừng sững, được xây dựng năm 1844 dưới thời vua Thiệu Trị. Ngoài ra, chùa còn có điện Đại Hùng linh thiêng, điện Địa Tạng, điện Quan Âm, lầu chuông, lầu trống và chuông Đại Hồng Chung đúc năm 1710 nặng hơn 2 tấn âm vang khắp chốn kinh kỳ.",
-      "Chùa Thiên Mụ có giá trị vô giá về văn hóa, lịch sử và tâm linh, là thắng cảnh thi ca bất hủ gắn liền với linh hồn người dân xứ Huế."
+      "Chùa Thiên Mụ nằm trên đồi Hà Khê, bên bờ sông Hương, cách trung tâm thành phố Huế khoảng 5 km. Chùa được chúa Nguyễn Hoàng cho xây dựng năm 1601 và trở thành một trong những trung tâm Phật giáo quan trọng của xứ Đàng Trong.",
+      "Công trình nổi bật với tháp Phước Duyên cao bảy tầng, được xây dựng năm 1844 dưới thời vua Thiệu Trị. Ngoài ra, chùa còn có điện Đại Hùng, điện Địa Tạng, điện Quan Âm, lầu chuông, lầu trống và chuông Đại Hồng Chung đúc năm 1710.",
+      "Chùa Thiên Mụ có giá trị lớn về lịch sử, kiến trúc và tín ngưỡng Phật giáo. Với cảnh quan hài hòa giữa chùa cổ, cây xanh và sông Hương, nơi đây đã trở thành biểu tượng văn hóa, tâm linh nổi tiếng của Huế."
     ],
-    architecture: "Tháp bát giác Phước Duyên 7 tầng cao 21m, cổng Tam quan cổ kính và các tẩm điện thanh tịnh bên bóng thông và hoa sen.",
-    history: "Xây dựng năm 1601 bởi chúa Tiên Nguyễn Hoàng, là ngôi chùa cổ nhất xứ Huế.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)",
     featured: true
   },
   {
     id: "van-mieu",
-    name: "Văn Miếu Huế (Văn Thánh)",
-    vietnameseTitle: "Văn Miếu Huế (Văn Thánh)",
+    name: "Văn Miếu Huế",
+    vietnameseTitle: "Văn Miếu Huế",
     englishName: "Hue Temple of Literature",
     category: "di-tich-khac",
-    address: "Phường Kim Long, TP Huế (bờ Bắc sông Hương)",
+    address: "Phường Kim Long, TP Huế",
     mapUrl: "https://maps.app.goo.gl/zb23cMGiFXNRNnoZA",
     priceAdult: 0,
     priceChild: 0,
@@ -439,14 +439,15 @@ export const HERITAGE_SITES: HeritageSite[] = [
       "/images/hue/van-mieu/van-thanh-12.jpg",
       "/images/hue/van-mieu/van-thanh-hue.jpg"
     ],
-    shortDesc: "Nơi tôn vinh đạo học và hiền tài dân tộc, lưu giữ 32 tấm bia Tiến sĩ triều Nguyễn dựng trên lưng rùa đá trang nghiêm.",
+    shortDesc: "Văn Miếu Huế là nơi thờ Khổng Tử, biểu tượng cho truyền thống hiếu học, tôn sư trọng đạo và đề cao nhân tài của dân tộc Việt Nam.",
     fullDesc: [
-      "Văn Miếu Huế là nơi phụng thờ Khổng Tử cùng các bậc tiên hiền Nho học, biểu tượng cho truyền thống hiếu học, tôn sư trọng đạo của dân tộc. Văn Miếu được vua Gia Long khởi dựng tại vị trí hiện nay vào năm 1808 bên bờ sông Hương.",
-      "Khuôn viên có mặt bằng hình vuông mỗi cạnh khoảng 160m, gồm các kiến trúc tiêu biểu như Đại Thành Môn, Đại Thành Điện, Đông Vu, Tây Vu, Hữu Văn Đường và Dị Lễ Đường.",
-      "Điểm đặc biệt và quý giá nhất tại đây là 32 tấm bia đá đặt trên lưng rùa, khắc tên 293 vị Tiến sĩ đỗ đạt qua các khoa thi đình thời Nguyễn từ năm 1822 đến năm 1919."
+      "Văn Miếu Huế là nơi thờ Khổng Tử, biểu tượng cho truyền thống hiếu học và tôn sư trọng đạo. Văn Miếu được xây dựng từ thời các chúa Nguyễn, trải qua ba lần thay đổi địa điểm và được vua Gia Long xây dựng tại vị trí hiện nay vào năm 1808.",
+      "Công trình có mặt bằng hình vuông, mỗi cạnh khoảng 160 m, gồm các kiến trúc tiêu biểu như Đại Thành Môn, Đại Thành Điện, Đông Vu, Tây Vu, Hữu Văn Đường và Dị Lễ Đường.",
+      "Điểm nổi bật là 32 tấm bia Tiến sĩ đặt trên lưng rùa đá, ghi danh 293 vị Tiến sĩ triều Nguyễn qua các khoa thi từ năm 1822 đến năm 1919.",
+      "Văn Miếu Huế có giá trị lịch sử, văn hóa và giáo dục, thể hiện sự tôn trọng tri thức, đề cao nhân tài và truyền thống hiếu học của dân tộc Việt Nam."
     ],
-    architecture: "Kiến trúc theo lối 'trùng thiềm điệp ốc' truyền thống, hệ thống 32 bia tiến sĩ bằng đá thanh cẩm thạch.",
-    history: "Khởi dựng năm 1808 thời vua Gia Long, đánh dấu thời kỳ thịnh vượng của khoa cử Nho học triều Nguyễn.",
+    architecture: "",
+    history: "",
     summerHours: "06:30 – 17:30 (Đóng cửa 18:30)",
     winterHours: "07:00 – 17:00 (Đóng cửa 18:00)"
   }

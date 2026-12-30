@@ -143,24 +143,26 @@ export const MonumentDetailModal: React.FC<MonumentDetailModalProps> = ({
           {/* Description paragraphs */}
           <div className="space-y-3 leading-relaxed">
             <h3 className="font-serif font-bold text-base text-stone-900 border-b border-stone-200 pb-1">
-              Giới thiệu lịch sử & Tổng quan
+              Thông tin di tích
             </h3>
             {site.fullDesc.map((p, idx) => (
-              <p key={idx} className="text-stone-600 text-xs sm:text-sm">
+              <p key={idx} className="text-stone-600 text-sm leading-relaxed">
                 {p}
               </p>
             ))}
           </div>
 
-          {/* Architecture & Highlights */}
-          <div className="space-y-2">
-            <h3 className="font-serif font-bold text-base text-stone-900 border-b border-stone-200 pb-1">
-              Đặc trưng kiến trúc nổi bật
-            </h3>
-            <p className="text-stone-600 text-xs sm:text-sm leading-relaxed bg-stone-50 p-3 rounded-lg border border-stone-200/60">
-              {site.architecture}
-            </p>
-          </div>
+          {/* Architecture & Highlights (chỉ hiện nếu có dữ liệu) */}
+          {site.architecture && (
+            <div className="space-y-2">
+              <h3 className="font-serif font-bold text-base text-stone-900 border-b border-stone-200 pb-1">
+                Đặc trưng kiến trúc nổi bật
+              </h3>
+              <p className="text-stone-600 text-sm leading-relaxed bg-stone-50 p-3 rounded-lg border border-stone-200/60">
+                {site.architecture}
+              </p>
+            </div>
+          )}
 
           {/* Rules highlight */}
           <div className="flex items-start gap-2 text-xs bg-red-50/70 border border-red-200 p-3 rounded-lg text-red-950">
