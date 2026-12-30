@@ -277,9 +277,6 @@ export default function HomePage() {
           <h2 className="font-serif font-black text-2xl sm:text-3xl lg:text-[34px] text-stone-900 lg:whitespace-nowrap">
             Khám Phá Di Tích Cố Đô Nổi Bật
           </h2>
-          <p className="text-[15px] sm:text-base text-stone-600 max-w-3xl mx-auto leading-relaxed">
-            Tìm hiểu chi tiết từng công trình lịch sử tráng lệ, từ Đại Nội uy nghiêm, hệ thống lăng tẩm hoàng gia đến các cung điện giao thoa văn hóa Đông – Tây.
-          </p>
         </div>
 
         {/* Monument Cards Grid (6 di tích nổi bật) */}

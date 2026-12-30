@@ -26,7 +26,8 @@ export default function ThongTinHoTroPage() {
   };
 
   return (
-    <div className="space-y-16 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative overflow-x-clip">
+    <div className="overflow-x-clip">
+    <div className="space-y-16 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
       {/* Title */}
       <div className="text-center max-w-4xl mx-auto space-y-4 relative">
         <img
@@ -168,7 +169,17 @@ export default function ThongTinHoTroPage() {
       </div>
 
       {/* Booking Guide & QR Usage */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 relative">
+        <img
+          src="/images/kham-su/may-2.png"
+          alt=""
+          className="hidden xl:block absolute -top-10 -left-28 2xl:-left-36 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <img
+          src="/images/kham-su/may-6.png"
+          alt=""
+          className="hidden xl:block absolute -bottom-10 -right-28 2xl:-right-36 w-32 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+        />
         {/* 5-step booking */}
         <div className="bg-white rounded-3xl p-8 shadow-xl border border-[#60276F]/15 space-y-4">
           <div className="flex items-center gap-2.5 text-[#60276F] border-b border-stone-100 pb-3">
@@ -265,6 +276,7 @@ export default function ThongTinHoTroPage() {
           </ol>
         </div>
       </div>
+    </div>
     </div>
   );
 }

@@ -17,7 +17,8 @@ import {
 
 export default function HanhTrinhPage() {
   return (
-    <div className="space-y-16 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative overflow-x-clip">
+    <div className="overflow-x-clip">
+    <div className="space-y-16 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
       {/* Page Title */}
       <div className="text-center max-w-5xl mx-auto space-y-4 relative">
         <img
@@ -43,12 +44,24 @@ export default function HanhTrinhPage() {
       </div>
 
       {/* Journeys List */}
-      <div className="space-y-12">
-        {TOUR_JOURNEYS.map((journey) => (
-          <div
-            key={journey.id}
-            className="bg-white rounded-3xl overflow-hidden shadow-xl border border-amber-200/80 p-6 sm:p-10 space-y-8"
-          >
+      <div className="space-y-12 relative">
+        {TOUR_JOURNEYS.map((journey, jIdx) => {
+          const leftCloud = jIdx === 0 ? "/images/kham-su/may-5.png" : jIdx === 1 ? "/images/kham-su/may-1.png" : "/images/kham-su/may-2.png";
+          const rightCloud = jIdx === 0 ? "/images/kham-su/may-3.png" : jIdx === 1 ? "/images/kham-su/may-6.png" : "/images/kham-su/may-4.png";
+          return (
+          <div key={journey.id} className="relative">
+            {/* Mây khảm sành sứ hai bên lề từng lộ trình */}
+            <img
+              src={leftCloud}
+              alt=""
+              className="hidden xl:block absolute -left-28 2xl:-left-36 bottom-6 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+            />
+            <img
+              src={rightCloud}
+              alt=""
+              className="hidden xl:block absolute -right-28 2xl:-right-36 top-8 w-32 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+            />
+            <div className="bg-white rounded-3xl overflow-hidden shadow-xl border border-amber-200/80 p-6 sm:p-10 space-y-8 relative z-10">
             {/* Header info */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-stone-200 pb-6">
               <div>
@@ -126,9 +139,12 @@ export default function HanhTrinhPage() {
                 </ul>
               </div>
             )}
+            </div>
           </div>
-        ))}
+          );
+        })}
       </div>
+    </div>
     </div>
   );
 }

@@ -110,8 +110,23 @@ export default function KhamPhaPage() {
       </section>
 
       {/* Monuments Cards Grid */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <img
+          src="/images/kham-su/may-1.png"
+          alt=""
+          className="hidden xl:block absolute top-16 -left-24 2xl:-left-32 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <img
+          src="/images/kham-su/may-4.png"
+          alt=""
+          className="hidden xl:block absolute top-[46%] -right-24 2xl:-right-32 w-36 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+        />
+        <img
+          src="/images/kham-su/may-6.png"
+          alt=""
+          className="hidden xl:block absolute bottom-20 -left-24 2xl:-left-32 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">
           {filteredSites.map((site) => (
             <div
               key={site.id}
