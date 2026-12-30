@@ -821,25 +821,6 @@ export const DesktopBookingSection: React.FC<DesktopBookingSectionProps> = ({
                 </a>
               </div>
             </div>
-
-            {/* Mây khảm sành sứ trang trí khoảng trống dưới cột phải */}
-            <div className="hidden lg:flex flex-col items-center justify-center gap-10 pt-8 pb-4 pointer-events-none select-none">
-              <img
-                src="/images/kham-su/may-2.png"
-                alt=""
-                className="w-40 opacity-85 self-start ml-2 animate-cloud-float drop-shadow-sm"
-              />
-              <img
-                src="/images/kham-su/may-4.png"
-                alt=""
-                className="w-36 opacity-80 self-end mr-2 animate-cloud-reverse drop-shadow-sm"
-              />
-              <img
-                src="/images/kham-su/may-5.png"
-                alt=""
-                className="w-32 opacity-75 self-center animate-cloud-float drop-shadow-sm"
-              />
-            </div>
           </div>
         </div>
       )}

@@ -12,7 +12,8 @@ export default function DatVePage({
   const initialRouteId = searchParams?.route || "tuyen-6";
 
   return (
-    <div className="space-y-12 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative overflow-x-clip">
+    <div className="overflow-x-clip">
+    <div className="space-y-12 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
       {/* Page Title */}
       <div className="text-center max-w-4xl mx-auto space-y-4 relative">
         <img
@@ -57,17 +58,29 @@ export default function DatVePage({
       </div>
 
       {/* Main Interactive Booking Component */}
-      <Suspense fallback={<div className="py-20 text-center font-bold">Đang tải biểu mẫu đặt vé...</div>}>
-        <DesktopBookingSection initialSiteId={initialSiteId} initialRouteId={initialRouteId} />
-      </Suspense>
+      <div className="relative">
+        <img
+          src="/images/kham-su/may-2.png"
+          alt=""
+          className="hidden xl:block absolute top-[34%] -left-28 2xl:-left-36 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <img
+          src="/images/kham-su/may-4.png"
+          alt=""
+          className="hidden xl:block absolute top-[62%] -right-28 2xl:-right-36 w-32 opacity-80 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+        />
+        <img
+          src="/images/kham-su/may-3.png"
+          alt=""
+          className="hidden xl:block absolute bottom-12 -left-28 2xl:-left-36 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+        />
+        <Suspense fallback={<div className="py-20 text-center font-bold">Đang tải biểu mẫu đặt vé...</div>}>
+          <DesktopBookingSection initialSiteId={initialSiteId} initialRouteId={initialRouteId} />
+        </Suspense>
+      </div>
 
       {/* Visiting Regulations & Times */}
       <div className="bg-amber-50/70 border border-amber-200 rounded-3xl p-8 space-y-6 relative">
-        <img
-          src="/images/kham-su/may-5.png"
-          alt=""
-          className="hidden md:block absolute -top-10 -right-8 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
-        />
         <div className="flex items-center gap-2">
           <Clock className="w-5 h-5 text-amber-800" />
           <h3 className="font-serif font-bold text-lg text-stone-900">
@@ -107,6 +120,7 @@ export default function DatVePage({
           </ol>
         </div>
       </div>
+    </div>
     </div>
   );
 }
