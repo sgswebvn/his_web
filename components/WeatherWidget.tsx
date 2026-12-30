@@ -63,16 +63,16 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ selectedDate }) =>
 
   return (
     <div className="h-full bg-amber-50/70 border border-amber-200/80 rounded-2xl p-4 text-sm text-stone-700 shadow-sm transition-all flex flex-col justify-between gap-3">
-      <div className="flex items-center justify-between gap-3">
-        <div className="flex items-center gap-3 min-w-0">
-          <div className="w-12 h-12 rounded-xl bg-white/90 border border-amber-200/70 flex items-center justify-center flex-shrink-0 shadow-xs">
-            <IconComponent className={`w-8 h-8 ${weatherInfo.color}`} />
+      <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2.5 min-w-0">
+          <div className="w-11 h-11 rounded-xl bg-white/90 border border-amber-200/70 flex items-center justify-center flex-shrink-0 shadow-xs">
+            <IconComponent className={`w-7 h-7 ${weatherInfo.color}`} />
           </div>
-          <div className="text-xs font-bold uppercase tracking-wider text-amber-800 leading-snug">
+          <div className="text-[11px] xl:text-xs font-bold uppercase tracking-normal text-amber-800 whitespace-nowrap">
             Dự báo thời tiết Huế
           </div>
         </div>
-        <div className="flex items-center gap-1 font-bold text-xs text-amber-800 bg-amber-100/90 px-2.5 py-1 rounded-full whitespace-nowrap flex-shrink-0">
+        <div className="flex items-center gap-1 font-bold text-[11px] text-amber-800 bg-amber-100/90 px-2 py-1 rounded-full whitespace-nowrap flex-shrink-0">
           <Thermometer className="w-3.5 h-3.5 text-amber-700" />
           <span>{weatherInfo.temp}</span>
         </div>

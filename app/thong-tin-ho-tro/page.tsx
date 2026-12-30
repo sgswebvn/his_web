@@ -43,10 +43,10 @@ export default function ThongTinHoTroPage() {
           <HelpCircle className="w-4 h-4 text-[#60276F]" />
           Trung Tâm Hỗ Trợ Khách Tham Quan
         </span>
-        <h1 className="font-serif font-black text-3xl sm:text-5xl text-stone-900 tracking-tight">
+        <h1 className="font-serif font-black text-3xl sm:text-[44px] leading-tight text-stone-900 tracking-tight">
           Thông Tin & Hỗ Trợ Du Khách
         </h1>
-        <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-3xl mx-auto">
+        <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-[860px] mx-auto [text-wrap:balance]">
           Tất cả thông tin về đơn vị vận hành, hướng dẫn đặt vé, hướng dẫn sử dụng vé điện tử QR, bảng giờ mở cửa và nội quy tham quan di tích Huế.
         </p>
       </div>

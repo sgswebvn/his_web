@@ -34,10 +34,10 @@ export default function HanhTrinhPage() {
           <Compass className="w-4 h-4 text-amber-700" />
           Chạm Bước Chân – Khám Phá Cố Đô
         </span>
-        <h1 className="font-serif font-black text-2xl sm:text-4xl lg:text-[42px] text-stone-900 tracking-tight lg:whitespace-nowrap">
+        <h1 className="font-serif font-black text-3xl sm:text-[44px] leading-tight text-stone-900 tracking-tight lg:whitespace-nowrap">
           Hành Trình Tham Quan Di Sản Huế
         </h1>
-        <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-3xl mx-auto">
+        <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-[860px] mx-auto [text-wrap:balance]">
           Gợi ý các lộ trình nửa ngày và trọn vẹn một ngày tối ưu thời gian, kết nối các di tích biểu tượng và trải nghiệm trọn vẹn văn hóa, ẩm thực vùng đất sông Hương núi Ngự.
         </p>
       </div>
@@ -73,7 +73,7 @@ export default function HanhTrinhPage() {
               </Link>
             </div>
 
-            <p className="text-[15px] text-stone-600 leading-relaxed max-w-4xl">
+            <p className="text-[15px] text-stone-600 leading-relaxed">
               {journey.description}
             </p>
 

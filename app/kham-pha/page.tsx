@@ -61,7 +61,7 @@ export default function KhamPhaPage() {
             <Compass className="w-4 h-4 text-amber-700" />
             Khám Phá Di Sản Huế
           </span>
-          <h1 className="font-serif font-black text-3xl sm:text-5xl text-stone-900 tracking-tight">
+          <h1 className="font-serif font-black text-3xl sm:text-[44px] leading-tight text-stone-900 tracking-tight">
             Quần Thể Di Tích Cố Đô Huế
           </h1>
           <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-[860px] mx-auto [text-wrap:balance]">

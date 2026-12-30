@@ -12,27 +12,27 @@ export default function DatVePage({
   const initialRouteId = searchParams?.route || "tuyen-6";
 
   return (
-    <div className="space-y-12 py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative overflow-x-clip">
+    <div className="space-y-12 py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative overflow-x-clip">
       {/* Page Title */}
-      <div className="text-center max-w-3xl mx-auto space-y-3 relative">
+      <div className="text-center max-w-4xl mx-auto space-y-4 relative">
         <img
           src="/images/kham-su/may-1.png"
           alt=""
-          className="hidden md:block absolute -top-6 -left-36 lg:-left-44 w-32 opacity-85 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
+          className="hidden md:block absolute -top-6 -left-24 lg:-left-32 w-32 opacity-85 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <img
           src="/images/kham-su/may-6.png"
           alt=""
-          className="hidden md:block absolute -top-4 -right-32 lg:-right-40 w-32 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
+          className="hidden md:block absolute -top-4 -right-20 lg:-right-28 w-32 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
         />
-        <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3 py-1 rounded-full">
-          <Ticket className="w-3.5 h-3.5 text-amber-700" />
+        <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
+          <Ticket className="w-4 h-4 text-amber-700" />
           Hệ Thống Đặt Vé Trực Tuyến
         </span>
-        <h1 className="font-serif font-black text-3xl sm:text-5xl text-stone-900 tracking-tight">
+        <h1 className="font-serif font-black text-3xl sm:text-[44px] leading-tight text-stone-900 tracking-tight">
           Đặt Vé Tham Quan Cố Đô Huế
         </h1>
-        <p className="text-base text-stone-600 leading-relaxed">
+        <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-[860px] mx-auto [text-wrap:balance]">
           Lựa chọn vé đơn điểm hoặc vé tuyến ưu đãi, thanh toán trực tuyến tiện lợi và nhận ngay vé điện tử có mã QR soát vé tự động tại cổng.
         </p>
       </div>
