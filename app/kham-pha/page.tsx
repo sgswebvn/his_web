@@ -65,7 +65,7 @@ export default function KhamPhaPage() {
             Quần Thể Di Tích Cố Đô Huế
           </h1>
           <p className="text-base sm:text-[17px] text-stone-600 leading-relaxed max-w-4xl mx-auto [text-wrap:pretty]">
-            Quần thể di tích Cố đô Huế là kinh đô của triều đại nhà Nguyễn (1802–1945) và là di sản văn hóa thế giới đầu tiên của Việt Nam được UNESCO công nhận vào năm 1993. Tọa lạc dọc bờ sông Hương thơ mộng, quần thể nổi bật với quy hoạch phong thủy đỉnh cao gồm Kinh thành, Hoàng thành, Tử Cấm thành cùng hệ thống lăng tẩm mang kiến trúc độc đáo. Nơi đây là trung tâm lưu giữ kho tàng văn hóa vô giá, tiêu biểu như Nhã nhạc cung đình Huế, Châu bản và Mộc bản triều Nguyễn. Mỗi công trình kiến trúc tại Huế không chỉ chứng kiến giai đoạn chuyển biến lịch sử quan trọng mà còn phản ánh trọn vẹn đời sống nghệ thuật và tinh thần phong kiến cuối cùng. Trải nghiệm không gian hoài niệm nơi đây mang lại cho du khách một hành trình khám phá di sản đầy sâu sắc và khác biệt.
+            Quần thể di tích Cố đô Huế là kinh đô của triều đại nhà Nguyễn (1802–1945) và là di sản văn hóa thế giới đầu tiên của Việt Nam được UNESCO công nhận vào năm 1993.
           </p>
         </div>
       </section>
@@ -97,11 +97,10 @@ export default function KhamPhaPage() {
               <button
                 key={cat.id}
                 onClick={() => setCategoryFilter(cat.id)}
-                className={`px-4 py-2 rounded-xl text-sm font-bold transition-all ${
-                  categoryFilter === cat.id
-                    ? "bg-red-950 text-amber-300 shadow ring-1 ring-amber-500"
-                    : "bg-stone-100 text-stone-600 hover:bg-stone-200"
-                }`}
+                className={`px-4 py-2 rounded-xl text-sm font-bold transition-all ${categoryFilter === cat.id
+                  ? "bg-red-950 text-amber-300 shadow ring-1 ring-amber-500"
+                  : "bg-stone-100 text-stone-600 hover:bg-stone-200"
+                  }`}
               >
                 {cat.label}
               </button>
