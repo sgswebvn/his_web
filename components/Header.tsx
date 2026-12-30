@@ -61,13 +61,11 @@ export const Header: React.FC = () => {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ease-in-out will-change-transform ${
-        isVisible ? "translate-y-0" : "-translate-y-full"
-      } ${
-        isTransparent
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ease-in-out will-change-transform ${isVisible ? "translate-y-0" : "-translate-y-full"
+        } ${isTransparent
           ? "bg-transparent text-[#312048] shadow-none border-b border-transparent"
           : "bg-[#312048]/95 backdrop-blur-md text-[#FFF1D9] shadow-lg shadow-[#312048]/20 border-b border-[#F7C8D0]/20"
-      }`}
+        }`}
     >
       {/* Top micro bar - only show when scrolled or on subpages */}
       {!isTransparent && (
@@ -120,15 +118,14 @@ export const Header: React.FC = () => {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`px-3.5 py-2 rounded-xl text-sm transition-all ${
-                    isTransparent
+                  className={`px-3.5 py-2 rounded-xl text-sm transition-all ${isTransparent
                       ? isActive
                         ? "bg-[#312048] text-[#FFF1D9] font-bold shadow-sm"
                         : "text-[#312048]/90 hover:text-black hover:bg-black/5 font-bold"
                       : isActive
-                      ? "bg-white/15 text-[#FFF1D9] font-bold border border-[#F7C8D0]/30 shadow-sm"
-                      : "text-[#FFF1D9]/80 hover:text-white hover:bg-white/10 font-medium"
-                  }`}
+                        ? "bg-white/15 text-[#FFF1D9] font-bold border border-[#F7C8D0]/30 shadow-sm"
+                        : "text-[#FFF1D9]/80 hover:text-white hover:bg-white/10 font-medium"
+                    }`}
                 >
                   {item.label}
                 </Link>
@@ -140,11 +137,10 @@ export const Header: React.FC = () => {
           <div className="hidden sm:flex items-center gap-3">
             <Link
               href="/dat-ve"
-              className={`px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider shadow-md active:scale-95 transition-all flex items-center gap-2 ${
-                isTransparent
+              className={`px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider shadow-md active:scale-95 transition-all flex items-center gap-2 ${isTransparent
                   ? "bg-[#312048] hover:bg-[#452763] text-[#FFF1D9] border border-[#F7C8D0]/40 shadow-lg"
                   : "bg-gradient-to-r from-[#7A2A44] via-[#652036] to-[#4F1628] hover:from-[#8F3351] hover:to-[#601E33] text-[#FFF1D9] border border-[#CA9764]/40"
-              }`}
+                }`}
             >
               <Ticket className="w-4 h-4 text-[#F7C8D0]" />
               <span>Đặt vé ngay</span>
@@ -155,11 +151,10 @@ export const Header: React.FC = () => {
           <div className="lg:hidden flex items-center">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`w-10 h-10 rounded-xl flex items-center justify-center border transition-colors ${
-                isTransparent
+              className={`w-10 h-10 rounded-xl flex items-center justify-center border transition-colors ${isTransparent
                   ? "bg-white/20 hover:bg-white/40 text-[#312048] border-[#312048]/20"
                   : "bg-white/10 hover:bg-white/20 text-[#FFF1D9] border-[#F7C8D0]/20"
-              }`}
+                }`}
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -177,11 +172,10 @@ export const Header: React.FC = () => {
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`block px-4 py-2.5 rounded-xl text-sm transition-colors ${
-                  isActive
+                className={`block px-4 py-2.5 rounded-xl text-sm transition-colors ${isActive
                     ? "bg-white/15 text-[#FFF1D9] font-bold border border-[#F7C8D0]/30"
                     : "text-[#FFF1D9]/80 hover:bg-white/10 hover:text-white font-medium"
-                }`}
+                  }`}
               >
                 {item.label}
               </Link>

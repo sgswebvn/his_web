@@ -39,8 +39,8 @@ export default function ThongTinHoTroPage() {
           alt=""
           className="hidden md:block absolute -top-4 -right-20 lg:-right-28 w-32 opacity-85 pointer-events-none select-none animate-cloud-reverse drop-shadow-sm"
         />
-        <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
-          <HelpCircle className="w-4 h-4 text-amber-700" />
+        <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#60276F] bg-[#60276F]/10 px-3.5 py-1 rounded-full">
+          <HelpCircle className="w-4 h-4 text-[#60276F]" />
           Trung Tâm Hỗ Trợ Khách Tham Quan
         </span>
         <h1 className="font-serif font-black text-3xl sm:text-5xl text-stone-900 tracking-tight">
@@ -54,15 +54,15 @@ export default function ThongTinHoTroPage() {
       {/* Grid: Company Intro & Contact */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         {/* Intro */}
-        <div className="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-amber-200/80 space-y-6">
+        <div className="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-[#60276F]/15 space-y-6">
           <div className="space-y-2">
-            <span className="text-xs font-bold text-amber-800 uppercase tracking-widest">
+            <span className="text-xs font-bold text-[#60276F] uppercase tracking-widest">
               Đơn Vị Xây Dựng & Vận Hành
             </span>
             <h2 className="font-serif font-bold text-2xl sm:text-3xl text-stone-900">
               {COMPANY_INFO.name}
             </h2>
-            <div className="text-sm text-amber-800 font-semibold">
+            <div className="text-sm text-[#60276F] font-semibold">
               Bộ nhận diện thương hiệu: "{COMPANY_INFO.brand}"
             </div>
           </div>
@@ -71,8 +71,8 @@ export default function ThongTinHoTroPage() {
             {COMPANY_INFO.aboutMission}
           </p>
 
-          <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 text-sm text-stone-700 space-y-2">
-            <div className="font-bold text-stone-900">Tầm nhìn & Định hướng:</div>
+          <div className="bg-[#60276F]/[0.04] p-5 rounded-2xl border border-[#60276F]/15 text-sm text-stone-700 space-y-2">
+            <div className="font-bold text-[#60276F]">Tầm nhìn & Định hướng:</div>
             <p className="leading-relaxed text-stone-600">
               Chuyển đổi số mạnh mẽ trong trải nghiệm du lịch văn hóa, số hóa quy trình bán vé và soát vé qua mã QR, nâng tầm vẻ đẹp di sản văn hóa Việt Nam vươn xa trên bản đồ quốc tế.
             </p>
@@ -83,10 +83,10 @@ export default function ThongTinHoTroPage() {
               href={COMPANY_INFO.facebook}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#60276F] hover:bg-[#4B1D57] text-white font-bold text-xs transition-colors shadow-sm"
             >
               <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
               </svg>
               <span>Theo dõi Fanpage chính thức</span>
             </a>
@@ -95,32 +95,32 @@ export default function ThongTinHoTroPage() {
 
         {/* Contact info cards */}
         <div className="lg:col-span-5 space-y-4">
-          <div className="bg-stone-900 text-white rounded-3xl p-8 shadow-xl border border-amber-500/30 space-y-6">
-            <h3 className="font-serif font-bold text-xl text-amber-200 border-b border-white/10 pb-3">
+          <div className="bg-[#60276F] text-white rounded-3xl p-8 shadow-xl border border-[#FCCCB7]/25 space-y-6">
+            <h3 className="font-serif font-bold text-xl text-[#FDFBF7] border-b border-white/15 pb-3">
               Kênh Liên Hệ & Trợ Giúp
             </h3>
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#FCCCB7] flex-shrink-0 mt-0.5" />
                 <div>
-                  <div className="text-stone-400">Trụ sở chính:</div>
-                  <div className="font-semibold text-stone-200 mt-0.5">{COMPANY_INFO.address}</div>
+                  <div className="text-white/70">Trụ sở chính:</div>
+                  <div className="font-semibold text-white mt-0.5">{COMPANY_INFO.address}</div>
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Phone className="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5" />
+                <Phone className="w-5 h-5 text-[#FCCCB7] flex-shrink-0 mt-0.5" />
                 <div>
-                  <div className="text-stone-400">Đường dây nóng hỗ trợ (Hotline):</div>
-                  <a href={`tel:${COMPANY_INFO.hotline}`} className="font-bold text-base text-amber-300 hover:underline">
+                  <div className="text-white/70">Đường dây nóng hỗ trợ (Hotline):</div>
+                  <a href={`tel:${COMPANY_INFO.hotline}`} className="font-semibold text-white mt-0.5">
                     {COMPANY_INFO.hotline}
                   </a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5" />
+                <Mail className="w-5 h-5 text-[#FCCCB7] flex-shrink-0 mt-0.5" />
                 <div>
-                  <div className="text-stone-400">Hòm thư điện tử:</div>
-                  <a href={`mailto:${COMPANY_INFO.email}`} className="font-semibold text-amber-200 hover:underline">
+                  <div className="text-white/70">Hòm thư điện tử:</div>
+                  <a href={`mailto:${COMPANY_INFO.email}`} className="font-semibold text-white mt-0.5">
                     {COMPANY_INFO.email}
                   </a>
                 </div>
@@ -129,13 +129,13 @@ export default function ThongTinHoTroPage() {
           </div>
 
           {/* Quick contact form */}
-          <div className="bg-white rounded-3xl p-6 shadow-md border border-stone-200 space-y-4">
+          <div className="bg-white rounded-3xl p-6 shadow-md border border-[#60276F]/15 space-y-4">
             <h4 className="font-serif font-bold text-base text-stone-900">
               Gửi tin nhắn cho chúng tôi
             </h4>
             {sentMessage ? (
-              <div className="p-4 bg-emerald-50 text-emerald-800 rounded-xl text-xs font-semibold flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+              <div className="p-4 bg-[#60276F]/10 text-[#60276F] rounded-xl text-xs font-semibold flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-[#60276F]" />
                 Tin nhắn của bạn đã được gửi thành công! Chúng tôi sẽ phản hồi trong thời gian sớm nhất.
               </div>
             ) : (
@@ -144,25 +144,25 @@ export default function ThongTinHoTroPage() {
                   type="text"
                   required
                   placeholder="Họ và tên của bạn"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-[#60276F]/40"
                 />
                 <input
                   type="email"
                   required
                   placeholder="Email của bạn"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-amber-500"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-[#60276F]/40"
                 />
                 <textarea
                   required
                   rows={3}
                   placeholder="Nội dung cần hỗ trợ (đặt vé, lộ trình, dịch vụ,...)"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-amber-500 resize-none"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 text-stone-900 focus:outline-none focus:ring-2 focus:ring-[#60276F]/40 resize-none"
                 />
                 <button
                   type="submit"
-                  className="w-full py-2.5 rounded-xl bg-red-950 hover:bg-red-900 text-white font-bold text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-1.5"
+                  className="w-full py-2.5 rounded-xl bg-[#60276F] hover:bg-[#4B1D57] text-white font-bold text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-1.5"
                 >
-                  <Send className="w-3.5 h-3.5 text-amber-300" />
+                  <Send className="w-3.5 h-3.5 text-[#FCCCB7]" />
                   <span>Gửi tin nhắn</span>
                 </button>
               </form>
@@ -174,9 +174,9 @@ export default function ThongTinHoTroPage() {
       {/* Booking Guide & QR Usage */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {/* 5-step booking */}
-        <div className="bg-white rounded-3xl p-8 shadow-xl border border-amber-200/80 space-y-4">
-          <div className="flex items-center gap-2.5 text-amber-800 border-b border-stone-100 pb-3">
-            <CheckCircle2 className="w-5 h-5 text-amber-700" />
+        <div className="bg-white rounded-3xl p-8 shadow-xl border border-[#60276F]/15 space-y-4">
+          <div className="flex items-center gap-2.5 text-[#60276F] border-b border-stone-100 pb-3">
+            <CheckCircle2 className="w-5 h-5 text-[#60276F]" />
             <h3 className="font-serif font-bold text-lg text-stone-900">
               Hướng Dẫn Đặt Vé & Thanh Toán (5 Bước)
             </h3>
@@ -191,9 +191,9 @@ export default function ThongTinHoTroPage() {
         </div>
 
         {/* QR Usage Guide */}
-        <div className="bg-white rounded-3xl p-8 shadow-xl border border-amber-200/80 space-y-4">
-          <div className="flex items-center gap-2.5 text-amber-800 border-b border-stone-100 pb-3">
-            <QrCode className="w-5 h-5 text-amber-700" />
+        <div className="bg-white rounded-3xl p-8 shadow-xl border border-[#60276F]/15 space-y-4">
+          <div className="flex items-center gap-2.5 text-[#60276F] border-b border-stone-100 pb-3">
+            <QrCode className="w-5 h-5 text-[#60276F]" />
             <h3 className="font-serif font-bold text-lg text-stone-900">
               Hướng Dẫn Sử Dụng Vé Điện Tử QR Tại Cổng
             </h3>
@@ -209,14 +209,14 @@ export default function ThongTinHoTroPage() {
       </div>
 
       {/* Opening Hours & 10 Regulations */}
-      <div className="bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-amber-200/80 space-y-8 relative">
+      <div className="bg-white rounded-3xl p-8 sm:p-10 shadow-xl border border-[#60276F]/15 space-y-8 relative">
         <img
           src="/images/kham-su/may-1.png"
           alt=""
           className="hidden md:block absolute -top-10 -right-6 w-32 opacity-80 pointer-events-none select-none animate-cloud-float drop-shadow-sm"
         />
         <div>
-          <span className="text-xs font-bold text-amber-800 uppercase tracking-widest">
+          <span className="text-xs font-bold text-[#60276F] uppercase tracking-widest">
             Quy Định Chung
           </span>
           <h2 className="font-serif font-black text-2xl sm:text-3xl text-stone-900 mt-1">
@@ -226,8 +226,8 @@ export default function ThongTinHoTroPage() {
 
         {/* Hours */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-          <div className="bg-amber-50/70 p-5 rounded-2xl border border-amber-200 space-y-1.5">
-            <span className="font-bold text-red-950 text-base block">Thời gian mở cửa bán vé:</span>
+          <div className="bg-[#60276F]/[0.04] p-5 rounded-2xl border border-[#60276F]/15 space-y-1.5">
+            <span className="font-bold text-[#60276F] text-base block">Thời gian mở cửa bán vé:</span>
             <p>• <strong>Mùa hè (16/03 đến 15/10):</strong> 06h30 đến 17h30 (Đóng cửa ngừng đón khách: 18h30)</p>
             <p>• <strong>Mùa đông (16/10 đến 15/03 năm sau):</strong> 07h00 đến 17h00 (Đóng cửa ngừng đón khách: 18h00)</p>
           </div>
@@ -239,7 +239,7 @@ export default function ThongTinHoTroPage() {
 
         {/* 10 Regulations Full */}
         <div className="space-y-3">
-          <h3 className="font-serif font-bold text-lg text-stone-900 border-l-4 border-red-800 pl-3">
+          <h3 className="font-serif font-bold text-lg text-stone-900 border-l-4 border-[#60276F] pl-3">
             Nội quy tham quan di tích:
           </h3>
           <ol className="space-y-2.5 text-sm text-stone-600 leading-relaxed list-decimal list-inside">

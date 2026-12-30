@@ -9,7 +9,7 @@ export const MistoryHeroBanner: React.FC = () => {
 
   useEffect(() => {
     // 1. Fetch animated SVG banner (Ngọ Môn + Cô gái + Phượng Hoàng + Sóng & Mây khảm sành sứ)
-    fetch("/images/mistory/mistory-hero-hue.svg?v=4")
+    fetch("/images/mistory/mistory-hero-hue.svg?v=5")
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.text();
@@ -44,44 +44,40 @@ export const MistoryHeroBanner: React.FC = () => {
           <img
             src="/images/mistory/may-intro.png"
             alt="Mây hoàng cung"
-            className={`fixed top-[-22vh] left-[-48vw] w-[max(1600px,120vw)] max-w-none transition-all duration-[1700ms] ease-[cubic-bezier(0.65,0,0.35,1)] will-change-transform ${
-              cloudsOpen
+            className={`fixed top-[-22vh] left-[-48vw] w-[max(1600px,120vw)] max-w-none transition-all duration-[1700ms] ease-[cubic-bezier(0.65,0,0.35,1)] will-change-transform ${cloudsOpen
                 ? "translate-x-[-110vw] translate-y-[-70vh] opacity-0"
                 : "translate-x-0 translate-y-0 opacity-100"
-            }`}
+              }`}
           />
 
           {/* Top-Right Cloud */}
           <img
             src="/images/mistory/may-intro.png"
             alt="Mây hoàng cung"
-            className={`fixed top-[-22vh] right-[-48vw] w-[max(1600px,120vw)] max-w-none transition-all duration-[1700ms] ease-[cubic-bezier(0.65,0,0.35,1)] will-change-transform scale-x-[-1] ${
-              cloudsOpen
+            className={`fixed top-[-22vh] right-[-48vw] w-[max(1600px,120vw)] max-w-none transition-all duration-[1700ms] ease-[cubic-bezier(0.65,0,0.35,1)] will-change-transform scale-x-[-1] ${cloudsOpen
                 ? "translate-x-[110vw] translate-y-[-70vh] opacity-0"
                 : "translate-x-0 translate-y-0 opacity-100"
-            }`}
+              }`}
           />
 
           {/* Bottom-Left Cloud */}
           <img
             src="/images/mistory/may-intro.png"
             alt="Mây hoàng cung"
-            className={`fixed bottom-[-22vh] left-[-50vw] w-[max(1700px,128vw)] max-w-none transition-all duration-[1700ms] ease-[cubic-bezier(0.65,0,0.35,1)] will-change-transform ${
-              cloudsOpen
+            className={`fixed bottom-[-22vh] left-[-50vw] w-[max(1700px,128vw)] max-w-none transition-all duration-[1700ms] ease-[cubic-bezier(0.65,0,0.35,1)] will-change-transform ${cloudsOpen
                 ? "translate-x-[-110vw] translate-y-[70vh] opacity-0"
                 : "translate-x-0 translate-y-0 opacity-100"
-            }`}
+              }`}
           />
 
           {/* Bottom-Right Cloud */}
           <img
             src="/images/mistory/may-intro.png"
             alt="Mây hoàng cung"
-            className={`fixed bottom-[-22vh] right-[-50vw] w-[max(1700px,128vw)] max-w-none transition-all duration-[1700ms] ease-[cubic-bezier(0.65,0,0.35,1)] will-change-transform scale-x-[-1] ${
-              cloudsOpen
+            className={`fixed bottom-[-22vh] right-[-50vw] w-[max(1700px,128vw)] max-w-none transition-all duration-[1700ms] ease-[cubic-bezier(0.65,0,0.35,1)] will-change-transform scale-x-[-1] ${cloudsOpen
                 ? "translate-x-[110vw] translate-y-[70vh] opacity-0"
                 : "translate-x-0 translate-y-0 opacity-100"
-            }`}
+              }`}
           />
         </div>
       )}
@@ -104,7 +100,7 @@ export const MistoryHeroBanner: React.FC = () => {
             />
           ) : (
             <img
-              src="/images/mistory/mistory-hero-hue.svg?v=4"
+              src="/images/mistory/mistory-hero-hue.svg?v=5"
               alt="Cố đô Huế - Khảm Sắc Cố Đô"
               className="w-full h-full object-cover"
             />

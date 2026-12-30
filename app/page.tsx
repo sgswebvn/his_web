@@ -95,10 +95,10 @@ export default function HomePage() {
 
           <a
             href="#gia-tri-van-hoa"
-            className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-white hover:bg-stone-50 border border-amber-300 text-amber-900 font-bold text-xs sm:text-sm tracking-wide shadow-sm transition-all flex items-center justify-center gap-2"
+            className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-gradient-to-r from-red-950 via-amber-800 to-red-900 hover:from-red-900 hover:to-amber-700 text-white font-bold text-xs sm:text-sm tracking-wider uppercase shadow-lg border border-amber-400/40 transition-all active:scale-95 flex items-center justify-center gap-2 group"
           >
-            <Sparkles className="w-4 h-4 text-amber-700" />
-            <span>Khảm sắc cố đô</span>
+            <Sparkles className="w-4 h-4 text-amber-300 group-hover:scale-110 transition-transform" />
+            <span>Khảm Sắc Cố Đô</span>
           </a>
         </div>
       </section>
@@ -305,8 +305,8 @@ export default function HomePage() {
               key={cat.id}
               onClick={() => setCategoryFilter(cat.id)}
               className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${categoryFilter === cat.id
-                  ? "bg-red-950 text-amber-300 shadow-md ring-2 ring-amber-500"
-                  : "bg-white text-stone-600 hover:bg-stone-100 border border-stone-200"
+                ? "bg-red-950 text-amber-300 shadow-md ring-2 ring-amber-500"
+                : "bg-white text-stone-600 hover:bg-stone-100 border border-stone-200"
                 }`}
             >
               {cat.label}
@@ -436,7 +436,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. SỰ KIỆN RA MẮT BỘ NHẬN DIỆN MỚI: KHẢM SẮC CỐ ĐÔ */}
+      {/* 6. SỰ KIỆN RA MẮT BỘ NHẬN DIỆN MỚI: Khảm Sắc Cố Đô */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <img
           src="/images/kham-su/may-6.png"

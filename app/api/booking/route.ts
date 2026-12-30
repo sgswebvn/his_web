@@ -80,7 +80,7 @@ export async function POST(req: NextRequest) {
         <div style="max-w: 600px; margin: 0 auto; background: #ffffff; border-radius: 16px; overflow: hidden; border: 1px solid #e7d8c5; box-shadow: 0 6px 20px rgba(0,0,0,0.08);">
           <div style="background: linear-gradient(135deg, #7f1d1d 0%, #450a0a 100%); color: #ffffff; padding: 28px; text-align: center;">
             <h1 style="margin: 0; font-size: 22px; letter-spacing: 1px; color: #fef08a;">QUẦN THỂ DI TÍCH CỐ ĐÔ HUẾ</h1>
-            <p style="margin: 6px 0 0 0; font-size: 14px; opacity: 0.9; color: #fde68a;">KHẢM SẮC CỐ ĐÔ – VÉ THAM QUAN ĐIỆN TỬ CHÍNH THỨC</p>
+            <p style="margin: 6px 0 0 0; font-size: 14px; opacity: 0.9; color: #fde68a;">Khảm Sắc Cố Đô – VÉ THAM QUAN ĐIỆN TỬ CHÍNH THỨC</p>
           </div>
           
           <div style="padding: 28px;">
